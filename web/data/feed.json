@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-03T15:30:43.925435+00:00",
+ "generated": "2026-12-04T21:22:18.447028+00:00",
  "counts": {
   "total": 60,
-  "critical": 1,
-  "high": 2,
-  "medium": 40,
-  "info": 17,
-  "canada": 6,
-  "kev": 1,
-  "security": 56,
-  "tech": 4
+  "critical": 3,
+  "high": 5,
+  "medium": 30,
+  "info": 22,
+  "canada": 9,
+  "kev": 3,
+  "security": 57,
+  "tech": 3
  },
  "sources": [
   {
@@ -213,6 +213,587 @@
  ],
  "stories": [
   {
+   "id": "e5bffe57f495b981",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "kind": "security",
+   "tier": "advisory",
+   "image": null,
+   "published": "2026-12-04T19:26:37+00:00",
+   "severity": "critical",
+   "heat": 102.31,
+   "canada": true,
+   "cves": [
+    "CVE-2026-125160",
+    "CVE-2026-139934",
+    "CVE-2026-61500",
+    "CVE-2026-80325",
+    "CVE-2026-80326",
+    "CVE-2026-87887"
+   ],
+   "kev": [
+    "CVE-2026-125160",
+    "CVE-2026-139934",
+    "CVE-2026-61500",
+    "CVE-2026-80325",
+    "CVE-2026-80326",
+    "CVE-2026-87887"
+   ],
+   "epss": 0.553,
+   "vendors": [
+    "Azure",
+    "Microsoft"
+   ],
+   "sources": [
+    {
+     "name": "CISA",
+     "site": "cisa.gov",
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "name": "CISA",
+     "site": "cisa.gov",
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"
+    },
+    {
+     "name": "CISA",
+     "site": "cisa.gov",
+     "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "name": "Cyber Centre",
+     "site": "cyber.gc.ca",
+     "link": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1232"
+    }
+   ],
+   "abstract": "CISA has added six vulnerabilities to its Known Exploited Vulnerabilities catalog, including flaws in Microsoft Azure API Management, Ping Identity PingIDM, and Acronis Backup. These entries reflect active exploitation in the wild, necessitating immediate attention for affected systems.",
+   "why": "These vulnerabilities are currently being exploited by threat actors to gain unauthorized access or escalate privileges, posing a high risk to enterprise environments.",
+   "action": "Review CISA KEV and apply all available security patches for the identified products immediately.",
+   "confidence": "high"
+  },
+  {
+   "id": "00eb51171ea8a03c",
+   "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+   "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDD6BdNH7e2q5jexDQ9WE-T-hPAQsYtBrNnGBKgXv1ycsAAiVN-z_nnAZBbB-nMR5ZUKg5eBqjjWFZVNdh9EGuXwZ4Ejte0DXrW4eaVNoCjZlV49XWsu51RIvWi7HtviL7amVWF4kLk8ZfxZmH0g3HoZ0d3E0lgGwHLgCrmxHGFpY31BnSvxQo3C0bImTF/s1600/ACRONIS-CPANEL.jpg",
+   "published": "2026-12-04T14:59:35+00:00",
+   "severity": "critical",
+   "heat": 93.59,
+   "canada": true,
+   "cves": [
+    "CVE-2026-87887"
+   ],
+   "kev": [
+    "CVE-2026-87887"
+   ],
+   "epss": 0.018,
+   "vendors": [
+    "Linux"
+   ],
+   "sources": [
+    {
+     "name": "Cyber Centre",
+     "site": "cyber.gc.ca",
+     "link": "https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1230"
+    },
+    {
+     "name": "BleepingComputer",
+     "site": "bleepingcomputer.com",
+     "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
+    },
+    {
+     "name": "The Hacker News",
+     "site": "thehackernews.com",
+     "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+    }
+   ],
+   "abstract": "Acronis has patched an authorization flaw, CVE-2026-87887, affecting its backup extensions for cPanel, WHM, and Plesk on Linux. CISA has confirmed active exploitation of this vulnerability, which allows unauthorized parties to access sensitive information.",
+   "why": "The vulnerability is currently being exploited in the wild, posing a direct risk to server data integrity and confidentiality.",
+   "action": "Update Acronis Backup extensions to version 1.9.4 for cPanel/WHM and 1.8.12.659 for Plesk immediately.",
+   "confidence": "high"
+  },
+  {
+   "id": "1390fd428f673aca",
+   "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+   "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz053Z0j1HYC3U-JjMjpcBPw3dwvu6Rxw5xCzBEP4dwm9gXC2z0POpJ3amAYFi7vByABF6d-JdnNHu7mHjZOHx_UPvqxQEoKva9ncXlynDcCwQu1HHyhxXQvS5uejhDMiy3ZpPM5Q_QLZAKWsnCzzj6q2Lb_Bz1AATxCjXIM9JFsktjwgW2NdIu81qX5T4/s1600/teamcity.jpg",
+   "published": "2026-12-04T19:18:19+00:00",
+   "severity": "high",
+   "heat": 81.68,
+   "canada": true,
+   "cves": [
+    "CVE-2026-136858",
+    "CVE-2026-58072",
+    "CVE-2026-58073"
+   ],
+   "kev": [],
+   "epss": 0.014,
+   "vendors": [
+    "Veeam"
+   ],
+   "sources": [
+    {
+     "name": "Cyber Centre",
+     "site": "cyber.gc.ca",
+     "link": "https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224"
+    },
+    {
+     "name": "Cyber Centre",
+     "site": "cyber.gc.ca",
+     "link": "https://cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777"
+    },
+    {
+     "name": "BleepingComputer",
+     "site": "bleepingcomputer.com",
+     "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+    },
+    {
+     "name": "The Hacker News",
+     "site": "thehackernews.com",
+     "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+    },
+    {
+     "name": "SecurityWeek",
+     "site": "securityweek.com",
+     "link": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
+    }
+   ],
+   "abstract": "Attackers are actively exploiting a critical vulnerability in JetBrains TeamCity, identified as CVE-2026-136858. The flaw enables unauthorized actors to impersonate build agents, allowing them to intercept and manipulate build processes within on-premises environments.",
+   "why": "Compromised build agents provide a direct path for attackers to inject malicious code into software supply chains and steal sensitive build artifacts.",
+   "action": "Update TeamCity to version 2026.3, 2026.2.3, or 2026.1.7 Update 1 immediately.",
+   "confidence": "high"
+  },
+  {
+   "id": "8d50f433820ea2af",
+   "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+   "link": "https://isc.sans.edu/diary/rss/33576",
+   "kind": "security",
+   "tier": "advisory",
+   "image": null,
+   "published": "2026-12-04T17:26:31+00:00",
+   "severity": "high",
+   "heat": 71.8,
+   "canada": false,
+   "cves": [
+    "CVE-2026-114938"
+   ],
+   "kev": [],
+   "epss": 0.725,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "SANS ISC",
+     "site": "isc.sans.edu",
+     "link": "https://isc.sans.edu/diary/rss/33576"
+    }
+   ],
+   "abstract": "Researchers deployed an intentionally vulnerable Keycloak instance to monitor exploitation attempts following the disclosure of CVE-2026-114938. This memory corruption flaw in Java's BASE64 decoder allows attackers to trigger crashes or potentially execute arbitrary code by submitting malicious strings to exposed web applications.",
+   "why": "The vulnerability affects a core Java component, making any exposed application relying on standard BASE64 decoding a potential target for remote exploitation.",
+   "action": "Update Java environments to the latest patched version immediately.",
+   "confidence": "high"
+  },
+  {
+   "id": "c7c62d4ce62d0947",
+   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "kind": "security",
+   "tier": "security",
+   "image": null,
+   "published": "2026-12-04T15:00:00+00:00",
+   "severity": "medium",
+   "heat": 55.16,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "site": "bleepingcomputer.com",
+     "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+    },
+    {
+     "name": "The Verge",
+     "site": "theverge.com",
+     "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+    },
+    {
+     "name": "Infosecurity Magazine",
+     "site": "infosecurity-magazine.com",
+     "link": "https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/"
+    }
+   ],
+   "abstract": "DoorDash confirmed a data breach involving customer contact details and delivery addresses. Attackers leveraged automated AI-driven tools to bypass security measures and gain unauthorized access to internal systems during the November incident.",
+   "why": "The use of automated AI tools to facilitate initial access highlights evolving threats to corporate infrastructure and customer data privacy.",
+   "action": "",
+   "confidence": "high"
+  },
+  {
+   "id": "05b2285dfdce93b4",
+   "title": "Hackers now exploiting critical Veeam flaws patched in August",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+   "kind": "security",
+   "tier": "security",
+   "image": null,
+   "published": "2026-12-04T10:50:25+00:00",
+   "severity": "high",
+   "heat": 51.5,
+   "canada": true,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [
+    "Veeam"
+   ],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "site": "bleepingcomputer.com",
+     "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
+    }
+   ],
+   "abstract": "Threat actors are actively exploiting two critical vulnerabilities in Veeam Backup & Replication software that were originally addressed in an August security update. The Canadian Centre for Cyber Security warns that these flaws are now being leveraged in real-world attacks.",
+   "why": "Unpatched Veeam instances provide attackers with a direct path to compromise backup data and gain administrative control over enterprise infrastructure.",
+   "action": "Update Veeam Backup & Replication to the latest patched version immediately.",
+   "confidence": "high"
+  },
+  {
+   "id": "1e6bab83f990ca0c",
+   "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+   "link": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+   "kind": "security",
+   "tier": "security",
+   "image": null,
+   "published": "2026-12-04T08:02:45+00:00",
+   "severity": "high",
+   "heat": 46.97,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "site": "securityweek.com",
+     "link": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/"
+    }
+   ],
+   "abstract": "Attackers are actively exploiting a high-severity authorization vulnerability within an Acronis backup plugin. This security flaw allows unauthorized parties to access sensitive information stored or managed by the backup system.",
+   "why": "Exploited backup infrastructure provides adversaries with direct access to critical data, potentially facilitating further lateral movement or ransomware deployment.",
+   "action": "Update Acronis backup plugins to the latest patched version immediately.",
+   "confidence": "medium"
+  },
+  {
+   "id": "ee7a726909462928",
+   "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+   "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAUAwYTyuQ6tFeY10Yrxn72_bN7DsrrLJcTi8hIlskE3ipF1pXdp_-07O9zxs9BXS7WBIgrotcjPewdZFuf1I_qXfi1uNDUaqcf7XI1a_p9p146fhwP7S_b3vMZARZAQWjeIuCHDxIlPgZkSAmCo8-KmL1AA489-bJbXiaGh6CKMXM7iU1-sULrwO7zEA/s1600/chinese-github.png",
+   "published": "2026-12-04T12:02:04+00:00",
+   "severity": "medium",
+   "heat": 45.62,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [
+    "Github"
+   ],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "site": "thehackernews.com",
+     "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+    },
+    {
+     "name": "SecurityWeek",
+     "site": "securityweek.com",
+     "link": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/"
+    }
+   ],
+   "abstract": "Researchers identified Operation ShadowCloud, a two-year espionage campaign targeting government entities across Asia and Africa. The threat actors utilized public GitHub repositories to host command-and-control infrastructure, deploying custom backdoors like GitDoor and GraphDoor to maintain persistence on compromised systems.",
+   "why": "It highlights the ongoing abuse of legitimate developer platforms for stealthy C2 operations and persistent remote access.",
+   "action": "",
+   "confidence": "high"
+  },
+  {
+   "id": "bad1ff8f8e4f5561",
+   "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+   "link": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+   "kind": "security",
+   "tier": "security",
+   "image": "http://cms.therecord.media/uploads/aba_logo_969f7e0831.jpg",
+   "published": "2026-12-04T21:00:00+00:00",
+   "severity": "medium",
+   "heat": 44.94,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "site": "bleepingcomputer.com",
+     "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/"
+    },
+    {
+     "name": "The Record",
+     "site": "therecord.media",
+     "link": "https://therecord.media/american-bar-extended-website-outage-ai-attacks"
+    }
+   ],
+   "abstract": "The American Bar Association has kept its primary website offline for over ten days following a sustained surge of automated, AI-driven malicious traffic. The organization has not provided a timeline for when services will be restored.",
+   "why": "This highlights the increasing efficacy of automated, high-volume attacks in forcing prolonged service outages for large, non-technical organizations.",
+   "action": "",
+   "confidence": "high"
+  },
+  {
+   "id": "182c13588595839b",
+   "title": "Mitel security advisory (AV26-1227)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227",
+   "kind": "security",
+   "tier": "advisory",
+   "image": null,
+   "published": "2026-12-03T18:43:38+00:00",
+   "severity": "high",
+   "heat": 43.09,
+   "canada": true,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "Cyber Centre",
+     "site": "cyber.gc.ca",
+     "link": "https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227"
+    }
+   ],
+   "abstract": "Mitel has confirmed active exploitation of vulnerabilities affecting MiCollab versions 10.3 and earlier, as well as MiVoice Business Solution Virtual Instance versions R2.1.0.9-2 and earlier. Administrators should review the official security advisory for remediation steps.",
+   "why": "Active exploitation of enterprise communication infrastructure poses a significant risk of unauthorized access or system compromise.",
+   "action": "Review MISA-2026-0015 and apply the recommended patches for MiCollab and MiVoice Business Solution Virtual Instance.",
+   "confidence": "high"
+  },
+  {
+   "id": "8c7df99845ca3be9",
+   "title": "DoorDash says AI tools used to steal user data",
+   "link": "https://therecord.media/doordash-data-breach-used-ai-tools",
+   "kind": "security",
+   "tier": "security",
+   "image": "http://cms.therecord.media/uploads/doordash_grocery_delivery_7b55e2b9a7.jpg",
+   "published": "2026-12-04T16:47:00+00:00",
+   "severity": "medium",
+   "heat": 42.49,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "The Record",
+     "site": "therecord.media",
+     "link": "https://therecord.media/doordash-data-breach-used-ai-tools"
+    },
+    {
+     "name": "SecurityWeek",
+     "site": "securityweek.com",
+     "link": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/"
+    }
+   ],
+   "abstract": "DoorDash confirmed that attackers utilized automated tools to scrape customer data, including names, email addresses, phone numbers, and delivery locations. The company stated that sensitive financial information, such as full bank details and passwords, remained secure during the incident.",
+   "why": "Credential stuffing and automated scraping attacks against consumer platforms frequently lead to downstream phishing campaigns targeting the exposed user base.",
+   "action": "",
+   "confidence": "high"
+  },
+  {
+   "id": "7314e865e7f2cbe8",
+   "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+   "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3apRNyYb2cMBgnQafGkG3Oh2wKZJhXG1AwHGS6XWck6pPGKIUdPXSrXJL6DVTdUZyc8-bBoaHwJPVlrQPsDDYDA-7WuQ3kvVNR2josD3T-3QNkYMVtrpmAKyJ6JqxwMhRDX61FVyiPGTcAcak1oJjeFAT3ny2wz2-ZdZoCWuAVM51EvZqJbPfLwDhAGo/s1600/vbulletin.jpg",
+   "published": "2026-12-03T21:04:26+00:00",
+   "severity": "medium",
+   "heat": 41.67,
+   "canada": false,
+   "cves": [
+    "CVE-2026-137330"
+   ],
+   "kev": [],
+   "epss": 0.019,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "site": "bleepingcomputer.com",
+     "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/"
+    },
+    {
+     "name": "The Hacker News",
+     "site": "thehackernews.com",
+     "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+    }
+   ],
+   "abstract": "A critical remote code execution vulnerability, dubbed vBulletin2Shell, allows unauthenticated attackers to execute arbitrary OS commands or PHP functions on vulnerable vBulletin forum servers. A proof-of-concept exploit is publicly available, increasing the risk of exploitation for unpatched installations.",
+   "why": "Unauthenticated RCE provides attackers full control over the underlying server, facilitating data theft, lateral movement, or complete system compromise.",
+   "action": "Update vBulletin to the latest version released on November 19.",
+   "confidence": "high"
+  },
+  {
+   "id": "2ce1bfce29ede572",
+   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+   "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgczSftYv401DpiIjdny_9cqjVpNHCO7HH9vfHvW8EJTDYJOSYeYT7qgIZaDTF0HsTdPnNo5CLYtChhjXREwmuSMxGXuvjCW9VvLzqKU22X0Oqt-R9usAVbcE7Y-qTHpzB5YRW-auOj_o_1rwl0HnSSGDQ7YBDUmGaMHBKKXNR2X39EaPBDF1Feq_TknWU/s1600/chrome-tls.jpg",
+   "published": "2026-12-04T20:09:20+00:00",
+   "severity": "info",
+   "heat": 41.34,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [
+    "Chrome",
+    "Google"
+   ],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "site": "bleepingcomputer.com",
+     "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
+    },
+    {
+     "name": "The Hacker News",
+     "site": "thehackernews.com",
+     "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+    },
+    {
+     "name": "Ars Technica Security",
+     "site": "arstechnica.com",
+     "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
+    }
+   ],
+   "abstract": "Google announced that Chrome will cease trusting digital certificates backed by ECDSA P-256 keys starting March 15, 2027. This shift aims to force the web ecosystem toward post-quantum cryptographic standards, potentially breaking sites that fail to update their certificate authority chains.",
+   "why": "Organizations must prepare for a major cryptographic migration to avoid widespread service outages and browser-level security warnings for their web infrastructure.",
+   "action": "",
+   "confidence": "high"
+  },
+  {
+   "id": "bfc8b50758ad7c26",
+   "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+   "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyzkqit10wnjIYN9r2jj3RvuNP8d3isRXMgr9nPD-ZHV4W_5vCTzlNQkaQsAhR06lHw_YlmKeO0KqY0oGn7DHRFMRo-6CHfN5W__7a-SvOr-c5lvNoRphlpAEyIgqcy3Ba29CZbhwMa5KtaMEDqhd0KmKqb_yITC88XTz5cXPoA8c-l07zKmZ1HXw2_ds/s1600/linux-hack.jpg",
+   "published": "2026-12-03T19:21:39+00:00",
+   "severity": "medium",
+   "heat": 40.96,
+   "canada": false,
+   "cves": [
+    "CVE-2026-139281"
+   ],
+   "kev": [],
+   "epss": 0.017,
+   "vendors": [
+    "Linux"
+   ],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "site": "bleepingcomputer.com",
+     "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+    },
+    {
+     "name": "The Hacker News",
+     "site": "thehackernews.com",
+     "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
+    }
+   ],
+   "abstract": "A long-standing Linux kernel vulnerability allows remote attackers to circumvent stateful firewall protections. By sending specifically formatted fragmented IPv6 packets, unauthorized actors can bypass Netfilter rules to reach services that should otherwise be inaccessible.",
+   "why": "This flaw enables remote, unauthenticated access to restricted services, effectively neutralizing network-level security controls.",
+   "action": "Apply the latest Linux kernel security patches immediately.",
+   "confidence": "high"
+  },
+  {
+   "id": "e4c28b463b9e6f42",
+   "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+   "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+   "kind": "security",
+   "tier": "security",
+   "image": null,
+   "published": "2026-12-04T11:00:00+00:00",
+   "severity": "medium",
+   "heat": 40.81,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "site": "bleepingcomputer.com",
+     "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"
+    },
+    {
+     "name": "Infosecurity Magazine",
+     "site": "infosecurity-magazine.com",
+     "link": "https://www.infosecurity-magazine.com/news/woolworths-attack-personal/"
+    },
+    {
+     "name": "Infosecurity Magazine",
+     "site": "infosecurity-magazine.com",
+     "link": "https://www.infosecurity-magazine.com/news/new-balance-japan-breach/"
+    }
+   ],
+   "abstract": "Woolworths Group confirmed a data breach involving a customer database that exposed the personal information and rewards account details of approximately 14 million Australians. The incident follows a separate supply chain compromise at New Balance Japan impacting 3.7 million records.",
+   "why": "Large-scale retail breaches provide threat actors with extensive datasets for phishing, identity theft, and credential stuffing attacks against consumers.",
+   "action": "",
+   "confidence": "high"
+  },
+  {
+   "id": "6e430d660a7a7bd7",
+   "title": "UK Advances Targeted Ransomware Payment Ban",
+   "link": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+   "kind": "security",
+   "tier": "security",
+   "image": null,
+   "published": "2026-12-04T10:42:06+00:00",
+   "severity": "medium",
+   "heat": 38.89,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "site": "securityweek.com",
+     "link": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/"
+    },
+    {
+     "name": "Infosecurity Magazine",
+     "site": "infosecurity-magazine.com",
+     "link": "https://www.infosecurity-magazine.com/news/uk-ransomware-payment-ban-1/"
+    }
+   ],
+   "abstract": "The UK government is moving to prohibit public sector entities and critical infrastructure operators from issuing ransom payments. Additionally, new regulations will mandate that medium and large-sized businesses formally report all cyberattack incidents to authorities.",
+   "why": "This policy shift forces organizations to prioritize incident response and resilience over extortion payments, potentially altering the financial landscape for ransomware operators.",
+   "action": "",
+   "confidence": "high"
+  },
+  {
    "id": "a514f13b09a4650f",
    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
    "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
@@ -221,130 +802,130 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhduix_BoU74-W3_CAP_JZj6x8gpCgJE_PasM8nMrlWGeyS3Ocuo5QuJZdIO6LWWbAUP-kZI9rWUzBBwQefs8if9RGkKf1mrTCcKTUg403Nisnr5ro7KkqTHLkG1bqiPqGcrpx5St7lwhJ1Qg37Cd16AAOedrK33dMuwM4oIwHO6C_9ZJfXWdQqXQfmuUPf/s1600/cisa.png",
    "published": "2026-12-01T05:10:24+00:00",
    "severity": "critical",
-   "heat": 59.45,
+   "heat": 38.66,
    "canada": false,
    "cves": [
-    "CVE-2026-125160",
     "CVE-2026-61500"
    ],
    "kev": [
-    "CVE-2026-125160",
     "CVE-2026-61500"
    ],
    "epss": 0.553,
    "vendors": [],
    "sources": [
     {
-     "name": "CISA",
-     "site": "cisa.gov",
-     "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
-    },
-    {
      "name": "The Hacker News",
      "site": "thehackernews.com",
      "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
     }
    ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
+   "abstract": "CISA has added two vulnerabilities to its Known Exploited Vulnerabilities catalog, including a critical flaw in Rejetto HTTP File Server and an issue in TYPO3. Both are currently being leveraged by threat actors in active cyberattacks.",
+   "why": "Active exploitation of these vulnerabilities indicates they are high-priority targets for attackers seeking initial access or remote code execution.",
+   "action": "Review CISA KEV catalog and patch Rejetto HFS and TYPO3 instances immediately.",
+   "confidence": "high"
   },
   {
-   "id": "0aa6a6e9021cb4a4",
-   "title": "Veeam security advisory (AV26-777) – Update 1",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777",
-   "kind": "security",
-   "tier": "advisory",
-   "image": null,
-   "published": "2026-12-02T18:28:52+00:00",
-   "severity": "high",
-   "heat": 51.46,
-   "canada": true,
-   "cves": [
-    "CVE-2026-58072",
-    "CVE-2026-58073"
-   ],
-   "kev": [],
-   "epss": 0.005,
-   "vendors": [
-    "Veeam"
-   ],
-   "sources": [
-    {
-     "name": "Cyber Centre",
-     "site": "cyber.gc.ca",
-     "link": "https://cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "be3ee2adc242329a",
-   "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-   "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+   "id": "958f70a8eb98c649",
+   "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+   "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
    "kind": "security",
    "tier": "security",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVgFewmIkUcw91U7CoOOvwFsNyWbK51sNGSsXeroJAGOG56CQuC3x2wzM-PVMFmSwQOrL-Cy9aOp-oITblLjWtKnVzW1IPBWDvRy-5eX9k6MsfILIwv6bY0VnJ8As0NdosPa26UWTmmGABpTp8gxlLeJJ2MT3DCoUw76IkVQvo44y-A-1sC4NJ_yyHSPfd/s1600/hpe.jpg",
-   "published": "2026-12-03T10:54:19+00:00",
-   "severity": "medium",
-   "heat": 50.16,
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEix8Ig7r0TqBGEuWxq9zvl9R_J_6uk11m1PtHoA8dUTyszn_U7G7rrWmvfdeKln900CYbjGFh_oJ4KFr_YObq87Ype9_9uA0SMA-FRJO31xec54M6nrzdK901ZFRlE6y6751ohY3J5wfxz2oEmPVGP2ckobpP0Sh5mRlbfAUyrpJaPHvXgzqkmYoP9MpQY/s1600/plc2shell.jpg",
+   "published": "2026-12-04T20:39:25+00:00",
+   "severity": "info",
+   "heat": 38.43,
    "canada": false,
-   "cves": [
-    "CVE-2026-137285"
-   ],
+   "cves": [],
    "kev": [],
-   "epss": 0.006,
+   "epss": 0.0,
    "vendors": [],
    "sources": [
     {
      "name": "The Hacker News",
      "site": "thehackernews.com",
-     "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
+     "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
     },
     {
-     "name": "SecurityWeek",
-     "site": "securityweek.com",
-     "link": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"
+     "name": "Dark Reading",
+     "site": "darkreading.com",
+     "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs"
     }
    ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
+   "abstract": "Researchers identified 40 vulnerabilities within the CODESYS runtime environment, which powers numerous industrial programmable logic controllers. Several flaws permit unauthenticated remote code execution, potentially allowing attackers to seize control of safety-critical machinery if they can reach the device's management interface over the network.",
+   "why": "Compromised PLCs can lead to physical damage, operational downtime, or safety hazards in industrial environments.",
+   "action": "Audit CODESYS-based controllers and apply available vendor patches for the 13 affected products.",
+   "confidence": "high"
   },
   {
-   "id": "3aeacfa9a82191ed",
-   "title": "JetBrains security advisory (AV26-1224)",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224",
+   "id": "a9b98b135ed1f393",
+   "title": "Google security advisory (AV26-1231)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1231",
    "kind": "security",
    "tier": "advisory",
    "image": null,
-   "published": "2026-12-03T15:01:38+00:00",
+   "published": "2026-12-04T15:18:38+00:00",
    "severity": "medium",
-   "heat": 47.05,
+   "heat": 37.42,
+   "canada": true,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [
+    "Chrome",
+    "Google",
+    "Linux",
+    "Windows"
+   ],
+   "sources": [
+    {
+     "name": "Cyber Centre",
+     "site": "cyber.gc.ca",
+     "link": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1231"
+    }
+   ],
+   "abstract": "Google has released security updates for the Chrome desktop browser to address vulnerabilities affecting Windows, macOS, and Linux platforms. Users running versions earlier than 158.0.8127.107 or 158.0.8127.108 are impacted by these flaws.",
+   "why": "Unpatched browser vulnerabilities are primary vectors for remote code execution and system compromise.",
+   "action": "Update Chrome to version 158.0.8127.107 or later.",
+   "confidence": "high"
+  },
+  {
+   "id": "2b70018774e93082",
+   "title": "Fortra security advisory (AV26-1228)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1228",
+   "kind": "security",
+   "tier": "advisory",
+   "image": null,
+   "published": "2026-12-03T20:09:41+00:00",
+   "severity": "medium",
+   "heat": 36.99,
    "canada": true,
    "cves": [
     "CVE-2026-119781",
     "CVE-2026-119782",
-    "CVE-2026-133637",
+    "CVE-2026-125924",
     "CVE-2026-137709",
     "CVE-2026-138716"
    ],
    "kev": [],
-   "epss": 0.021,
+   "epss": 0.015,
    "vendors": [
-    "Apache",
     "Citrix"
    ],
    "sources": [
     {
      "name": "Cyber Centre",
      "site": "cyber.gc.ca",
-     "link": "https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224"
+     "link": "https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1228"
+    },
+    {
+     "name": "Cyber Centre",
+     "site": "cyber.gc.ca",
+     "link": "https://cyber.gc.ca/en/alerts-advisories/vbulletin-security-advisory-av26-1226"
+    },
+    {
+     "name": "Cyber Centre",
+     "site": "cyber.gc.ca",
+     "link": "https://cyber.gc.ca/en/alerts-advisories/opentext-security-advisory-av26-1225"
     },
     {
      "name": "Cyber Centre",
@@ -374,29 +955,112 @@
     {
      "name": "Cyber Centre",
      "site": "cyber.gc.ca",
-     "link": "https://cyber.gc.ca/en/alerts-advisories/apache-struts-security-advisory-av26-1218"
-    },
-    {
-     "name": "Cyber Centre",
-     "site": "cyber.gc.ca",
      "link": "https://cyber.gc.ca/en/alerts-advisories/control-systems-abb-security-advisory-av26-1215"
     }
    ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
+   "abstract": "Multiple vendors have released security updates addressing various vulnerabilities. Affected products include Fortra GoAnywhere MFT, vBulletin forum software, and OpenText Operations Agent. Administrators should review the respective vendor advisories to determine the impact on their specific environments and apply necessary patches.",
+   "why": "Unpatched vulnerabilities in MFT and server software are frequent targets for initial access and data exfiltration.",
+   "action": "Update GoAnywhere MFT to 7.10.3, vBulletin to the latest patch level, and Operations Agent to CHF_OA_251126.",
+   "confidence": "high"
   },
   {
-   "id": "9472d10c195f1fb6",
-   "title": "UK tells public services to stop paying the ransomware racket",
-   "link": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266",
+   "id": "a16a22d0776552f0",
+   "title": "Texas investigating cyberattack on state environmental agency",
+   "link": "https://therecord.media/texas-cyberattack-environmental-outage",
    "kind": "security",
    "tier": "security",
-   "image": "https://image.theregister.com/?imageId=248400&width=800",
-   "published": "2026-12-03T14:44:00+00:00",
+   "image": "http://cms.therecord.media/uploads/Texas_flag_db543fbc20.jpg",
+   "published": "2026-12-04T15:00:00+00:00",
    "severity": "medium",
-   "heat": 43.49,
+   "heat": 35.62,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "The Record",
+     "site": "therecord.media",
+     "link": "https://therecord.media/texas-cyberattack-environmental-outage"
+    }
+   ],
+   "abstract": "The Texas Commission on Environmental Quality is currently managing system outages following a confirmed cyberattack. State cybersecurity teams are investigating the incident to determine the scope and impact of the disruption on agency operations.",
+   "why": "State-level environmental infrastructure is a critical target for disruption, potentially impacting regulatory oversight and public utility management.",
+   "action": "",
+   "confidence": "medium"
+  },
+  {
+   "id": "ad4268a66b6ac9d3",
+   "title": "Foxconn confirms cyberattack as extortion crew demands $15M",
+   "link": "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://image.theregister.com/?imageId=230744&width=800",
+   "published": "2026-12-03T16:51:28+00:00",
+   "severity": "medium",
+   "heat": 32.67,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [
+    "Apple"
+   ],
+   "sources": [
+    {
+     "name": "The Register Security",
+     "site": "theregister.com",
+     "link": "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238"
+    },
+    {
+     "name": "SecurityWeek",
+     "site": "securityweek.com",
+     "link": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/"
+    }
+   ],
+   "abstract": "The WhiteArmor ransomware gang claims to have exfiltrated 55 gigabytes of sensitive employee and recruitment data from Foxconn. The attackers are demanding a $15 million ransom, though the manufacturer maintains that its operations remain unaffected by the incident.",
+   "why": "Supply chain integrity is at risk when major manufacturing partners suffer data breaches involving internal personnel records.",
+   "action": "",
+   "confidence": "high"
+  },
+  {
+   "id": "f826bc33c8c8176e",
+   "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+   "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZQqU6b1iqH4-VsBg1RwK7oAiQBbY9bg-TBfZK5xFCoEUTtqwgYYjvaCtKNs6gysNk3vwi_-G7mzsNXWhlaaN331jcfPby9oHoTpFThFyk31cgbxd9EQ47L6LdIzZgEBmVOXSr4T_szYFQiBKK4lw-Yvo0UnT62kwwhyXwNeT4hYyPDrBCkeplDkK2exgL/s1600/uk-ransomware.png",
+   "published": "2026-12-04T07:08:57+00:00",
+   "severity": "medium",
+   "heat": 32.24,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "site": "thehackernews.com",
+     "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
+    }
+   ],
+   "abstract": "The United Kingdom is preparing to prohibit public sector organizations and critical infrastructure providers from paying ransomware demands. This policy aims to dismantle the financial incentives driving cybercriminal groups by cutting off their primary revenue stream from essential services.",
+   "why": "This shift in policy forces organizations to prioritize robust offline backups and incident response capabilities over reliance on ransom payments for recovery.",
+   "action": "",
+   "confidence": "high"
+  },
+  {
+   "id": "ac95da57db285714",
+   "title": "Woolworths suspends loyalty program as 14 million members’ PII compromised",
+   "link": "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://image.theregister.com/?imageId=263064&width=800",
+   "published": "2026-12-04T07:03:00+00:00",
+   "severity": "medium",
+   "heat": 31.77,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -406,47 +1070,43 @@
     {
      "name": "The Register Security",
      "site": "theregister.com",
-     "link": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266"
-    },
-    {
-     "name": "Infosecurity Magazine",
-     "site": "infosecurity-magazine.com",
-     "link": "https://www.infosecurity-magazine.com/news/uk-ransomware-payment-ban-1/"
+     "link": "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540"
     }
    ],
-   "abstract": "The UK government is introducing legislation to prohibit public sector organizations and critical infrastructure operators from paying ransomware demands. Additionally, medium and large businesses will face new mandatory requirements to report cyberattacks to authorities.",
-   "why": "This policy shift aims to disrupt the ransomware business model by removing the financial incentive for attackers targeting essential services.",
+   "abstract": "Australian retailer Woolworths has halted its loyalty program following a cyberattack. The incident potentially exposed the personal information of 14 million members, raising significant concerns regarding the security of customer data and the integrity of accumulated rewards points.",
+   "why": "Large-scale PII exposure increases the risk of targeted phishing and identity theft for millions of users.",
    "action": "",
    "confidence": "high"
   },
   {
-   "id": "7314e865e7f2cbe8",
-   "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-   "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+   "id": "ae0035a09837449c",
+   "title": "TeamViewer security advisory (AV26-1229)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1229",
    "kind": "security",
-   "tier": "security",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3apRNyYb2cMBgnQafGkG3Oh2wKZJhXG1AwHGS6XWck6pPGKIUdPXSrXJL6DVTdUZyc8-bBoaHwJPVlrQPsDDYDA-7WuQ3kvVNR2josD3T-3QNkYMVtrpmAKyJ6JqxwMhRDX61FVyiPGTcAcak1oJjeFAT3ny2wz2-ZdZoCWuAVM51EvZqJbPfLwDhAGo/s1600/vbulletin.jpg",
-   "published": "2026-12-03T09:33:45+00:00",
+   "tier": "advisory",
+   "image": null,
+   "published": "2026-12-03T20:20:50+00:00",
    "severity": "medium",
-   "heat": 41.15,
-   "canada": false,
-   "cves": [
-    "CVE-2026-137330"
-   ],
+   "heat": 31.17,
+   "canada": true,
+   "cves": [],
    "kev": [],
-   "epss": 0.01,
-   "vendors": [],
+   "epss": 0.0,
+   "vendors": [
+    "Linux",
+    "Windows"
+   ],
    "sources": [
     {
-     "name": "The Hacker News",
-     "site": "thehackernews.com",
-     "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+     "name": "Cyber Centre",
+     "site": "cyber.gc.ca",
+     "link": "https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1229"
     }
    ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
+   "abstract": "TeamViewer has released security updates addressing multiple vulnerabilities across its Full Client, Host, and Portable software versions on Windows, Linux, and macOS. Users running versions prior to 15.84, or specific legacy builds, are affected by these flaws.",
+   "why": "Remote access software is a high-value target for initial access; unpatched vulnerabilities can lead to unauthorized system control and lateral movement.",
+   "action": "Update all TeamViewer installations to version 15.84 or the latest available release.",
+   "confidence": "high"
   },
   {
    "id": "7713251e8a62058a",
@@ -457,7 +1117,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi04wGsOJTMIwKTOmQH5by1t0x9TzcdnaQ6X6eYV332OTXq7HI5GbANSatMxd73imbuFQsIFFY0epLe4_3ePSzAYbTM6WoAHWrgBJs5kAMuHWua3M-HcD_N21k5KcC2xB_wAwP15R9WV4KEGasR5SYKxOyUPmhcqBpuEAexCTg4FyngLQSXov-ajiwVufKk/s1600/iran-hackers.png",
    "published": "2026-12-03T05:44:47+00:00",
    "severity": "medium",
-   "heat": 41.07,
+   "heat": 30.79,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -477,10 +1137,37 @@
      "link": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/"
     }
    ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
+   "abstract": "A state-aligned threat actor, identified as TGR-STA-1128, is conducting a persistent campaign against internet-facing industrial control systems. The group is actively targeting critical infrastructure, specifically water, wastewater, and energy facilities across the United States and the United Kingdom.",
+   "why": "Targeting ICS infrastructure poses significant risks to public safety and operational continuity, indicating a shift toward disruptive cyber-physical attacks.",
+   "action": "Audit and restrict public internet access to all industrial control systems and operational technology assets.",
+   "confidence": "high"
+  },
+  {
+   "id": "82a2c6db012cbbd8",
+   "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+   "link": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+   "kind": "security",
+   "tier": "security",
+   "image": null,
+   "published": "2026-12-04T11:34:01+00:00",
+   "severity": "medium",
+   "heat": 30.35,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "site": "securityweek.com",
+     "link": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/"
+    }
+   ],
+   "abstract": "Acquia has confirmed a security incident involving unauthorized access to its systems. The company is advising all customers to immediately rotate any credentials, including API keys and secrets, that were stored within their Acquia environments or deployment pipelines.",
+   "why": "Compromised credentials in development pipelines can lead to supply chain attacks, unauthorized code deployment, and broader lateral movement within cloud infrastructure.",
+   "action": "Revoke and reissue all credentials stored in Acquia environments and pipelines.",
+   "confidence": "high"
   },
   {
    "id": "ce0c4fb6008b8270",
@@ -491,7 +1178,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHmf_T2kHgojmro9wbhd56yDlNSrjFCupyCTJ3XtO4L6B1TpNXXUIhNFyS_TBxyKV6nq6E3I-MNYsl-QAL-AIi_7JRRemx7EojAnWReCo9WZUILb4Jxz69fjQI0chjQ0b6EcRml6cztWE92dCGOaxb19WbR4WNEweeAgBzrBA4SXpyUjHl6jRWnUJh_As/s1600/picus.png",
    "published": "2026-12-03T12:03:32+00:00",
    "severity": "medium",
-   "heat": 40.42,
+   "heat": 30.3,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -504,8 +1191,84 @@
      "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html"
     }
    ],
-   "abstract": "",
-   "why": "",
+   "abstract": "Recent industry data indicates that exploiting software vulnerabilities has become the primary method for initial network access. Organizations frequently remain exposed for weeks while awaiting vendor patches, creating a significant window of opportunity for threat actors to compromise systems.",
+   "why": "Vulnerability exploitation is now the leading attack vector, making reliance on vendor patch cycles a critical security failure point.",
+   "action": "",
+   "confidence": "high"
+  },
+  {
+   "id": "91ce0a264489b2ee",
+   "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+   "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3WzYoVcQRKRALMfy8PnWRc45Z4SZ14c5PUr3Pb6TzZgFQKknKziqr9ze599ulyzqE_2VBa3Z2tsF0_N_9VZ8wrVSNX3ClctZywlbairoI8gErUej-JVi5wmZhlLknapHs_LmmdiU2HQN7oYwDekp-6hXOr_9GeBdPvQjcODWIJnP-vXfenqhQtTbl1mrq/s1600/firms.png",
+   "published": "2026-12-03T17:00:00+00:00",
+   "severity": "info",
+   "heat": 30.04,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [
+    "Google"
+   ],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "site": "thehackernews.com",
+     "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html"
+    },
+    {
+     "name": "Infosecurity Magazine",
+     "site": "infosecurity-magazine.com",
+     "link": "https://www.infosecurity-magazine.com/news/lunex-stealer-hospitality-script/"
+    }
+   ],
+   "abstract": "Attackers are distributing the Lunex information stealer via a complex five-stage script chain targeting European hospitality firms. The campaign replaces traditional MSI installers with obfuscated JScript files that execute PowerShell stagers to deploy the malware-as-a-service platform.",
+   "why": "This shift to multi-stage script-based delivery complicates detection for traditional signature-based security tools and highlights evolving evasion tactics.",
+   "action": "",
+   "confidence": "high"
+  },
+  {
+   "id": "4f71df926cda5635",
+   "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
+   "link": "https://isc.sans.edu/diary/rss/33574",
+   "kind": "security",
+   "tier": "advisory",
+   "image": null,
+   "published": "2026-12-04T02:30:12+00:00",
+   "severity": "medium",
+   "heat": 29.9,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "SANS ISC",
+     "site": "isc.sans.edu",
+     "link": "https://isc.sans.edu/diary/rss/33574"
+    },
+    {
+     "name": "SANS ISC",
+     "site": "isc.sans.edu",
+     "link": "https://isc.sans.edu/diary/rss/33572"
+    },
+    {
+     "name": "SANS ISC",
+     "site": "isc.sans.edu",
+     "link": "https://isc.sans.edu/diary/rss/33566"
+    },
+    {
+     "name": "SANS ISC",
+     "site": "isc.sans.edu",
+     "link": "https://isc.sans.edu/diary/rss/33560"
+    }
+   ],
+   "abstract": "The SANS Internet Storm Center's latest daily briefing provides a summary of current cybersecurity developments and threat intelligence updates for December 4th, 2026.",
+   "why": "Regularly monitoring threat intelligence briefings helps security professionals stay informed about emerging vulnerabilities and active exploitation trends.",
    "action": "",
    "confidence": "low"
   },
@@ -516,9 +1279,9 @@
    "kind": "security",
    "tier": "security",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDZJVNwZN3up4JMVl8DkpLz0hYj_iebr6J4am14ryyyWWiFLihY2M_2QpHygQ3XMao68MPO-wzjIzyZlua1e88JG1UQJHNoezfJ1sT1atx9sNTK2NDneCXbRZ3c1gvG4FiizP8BTRDb5OTwtjCt1iwKZpchGIRRQVSemypxBPISWZkn5Hrg0I2Dt2iAUo/s1600/nsa.jpg",
-   "published": "2026-12-03T13:51:00+00:00",
+   "published": "2026-12-03T12:25:37+00:00",
    "severity": "info",
-   "heat": 40.39,
+   "heat": 29.86,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -531,9 +1294,9 @@
      "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
     },
     {
-     "name": "SecurityWeek",
-     "site": "securityweek.com",
-     "link": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/"
+     "name": "Schneier on Security",
+     "site": "schneier.com",
+     "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"
     },
     {
      "name": "Infosecurity Magazine",
@@ -541,227 +1304,290 @@
      "link": "https://www.infosecurity-magazine.com/news/nsa-immediate-postquantum/"
     }
    ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
+   "abstract": "The NSA is mandating an urgent shift to post-quantum cryptography for national security systems. This directive follows private disclosures from AI firms regarding new vulnerabilities in current cryptographic standards, compounded by the ongoing risk of adversaries harvesting encrypted data for future decryption.",
+   "why": "Quantum-capable adversaries threaten the long-term confidentiality of sensitive data, necessitating a transition to algorithms resistant to future decryption capabilities.",
+   "action": "Accelerate the migration to quantum-resistant cryptographic standards for all sensitive infrastructure.",
+   "confidence": "high"
   },
   {
-   "id": "1390fd428f673aca",
-   "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-   "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+   "id": "a2bf04cb1348a148",
+   "title": "OpenEMR healthcare software bugs exploited for credential theft",
+   "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
    "kind": "security",
    "tier": "security",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz053Z0j1HYC3U-JjMjpcBPw3dwvu6Rxw5xCzBEP4dwm9gXC2z0POpJ3amAYFi7vByABF6d-JdnNHu7mHjZOHx_UPvqxQEoKva9ncXlynDcCwQu1HHyhxXQvS5uejhDMiy3ZpPM5Q_QLZAKWsnCzzj6q2Lb_Bz1AATxCjXIM9JFsktjwgW2NdIu81qX5T4/s1600/teamcity.jpg",
-   "published": "2026-12-03T06:44:42+00:00",
-   "severity": "medium",
-   "heat": 40.13,
+   "image": null,
+   "published": "2026-12-04T13:05:24+00:00",
+   "severity": "info",
+   "heat": 29.69,
    "canada": false,
-   "cves": [
-    "CVE-2026-136858"
-   ],
+   "cves": [],
    "kev": [],
-   "epss": 0.015,
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "site": "bleepingcomputer.com",
+     "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
+    }
+   ],
+   "abstract": "Attackers are actively targeting multiple security flaws in the OpenEMR electronic health record platform. Exploitation attempts were observed within a day of the vulnerabilities being publicly disclosed, putting sensitive patient data and system credentials at significant risk.",
+   "why": "Rapid exploitation cycles indicate that healthcare infrastructure remains a high-priority target for attackers seeking to harvest credentials and sensitive medical records.",
+   "action": "Audit OpenEMR instances for unauthorized access and apply all available security patches immediately.",
+   "confidence": "high"
+  },
+  {
+   "id": "7609e1ac9654ef9f",
+   "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+   "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaC7l3zA0QzkGwodAHQgzT6NMqeEm2uF7E4P4c9OqyQCF8gx1clVdhobOGbmJ_BDuIXt7m6z23lpbE5L4UQrcfqwy9PP8lYp1DCyIkmCTeZ1-bWc9Vu3OGe3-qS-iE5K1sj25KZT5ru6ZF7X18IP4vudY_2Hm1XMGhS89z2mpQngAmRTrE9a07fYFOE520/s1600/malware-here.png",
+   "published": "2026-12-04T16:16:11+00:00",
+   "severity": "info",
+   "heat": 29.09,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
    "vendors": [],
    "sources": [
     {
      "name": "The Hacker News",
      "site": "thehackernews.com",
-     "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+     "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
     }
    ],
-   "abstract": "",
+   "abstract": "A newly identified plugin named HiveMind has been linked to the EAGERBEE backdoor, which is currently targeting organizations in Russia and Belarus. This modular component provides attackers with over 50 distinct commands for espionage and system control.",
+   "why": "It highlights the evolution of custom, modular malware toolsets used in targeted regional cyber-espionage campaigns.",
+   "action": "",
+   "confidence": "high"
+  },
+  {
+   "id": "7689f1d56a2e238c",
+   "title": "'Yes&#x21;': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
+   "link": "https://isc.sans.edu/diary/rss/33568",
+   "kind": "security",
+   "tier": "advisory",
+   "image": null,
+   "published": "2026-12-03T22:54:45+00:00",
+   "severity": "medium",
+   "heat": 28.88,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "SANS ISC",
+     "site": "isc.sans.edu",
+     "link": "https://isc.sans.edu/diary/rss/33568"
+    }
+   ],
+   "abstract": "A new contributor to the Internet Storm Center reflects on their initial introduction to the organization, highlighting their early experiences analyzing honeypot data and engaging with the center's various security research services.",
    "why": "",
    "action": "",
    "confidence": "low"
   },
   {
-   "id": "a496ac4bfbd02c26",
-   "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+   "id": "23bfdd1f01f90530",
+   "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+   "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
    "kind": "security",
    "tier": "security",
    "image": null,
-   "published": "2026-12-02T19:30:57+00:00",
+   "published": "2026-12-04T15:00:10+00:00",
+   "severity": "info",
+   "heat": 28.74,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "site": "bleepingcomputer.com",
+     "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/"
+    }
+   ],
+   "abstract": "Generative AI tools are significantly lowering the technical expertise required to modify hardware and execute cyberattacks. By automating complex tasks, these systems allow less skilled individuals to perform sophisticated security research or malicious activities with minimal effort.",
+   "why": "The democratization of exploit development increases the volume and velocity of potential threats, complicating defensive efforts against non-traditional attackers.",
+   "action": "",
+   "confidence": "medium"
+  },
+  {
+   "id": "1d8e19e4666eaa51",
+   "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+   "kind": "security",
+   "tier": "security",
+   "image": null,
+   "published": "2026-12-04T14:15:23+00:00",
+   "severity": "info",
+   "heat": 28.53,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [
+    "Chrome"
+   ],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "site": "bleepingcomputer.com",
+     "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/"
+    }
+   ],
+   "abstract": "Threat actors are leveraging hundreds of YouTube videos to distribute malicious Chrome extensions disguised as Roblox tools. These extensions function as information stealers, harvesting sensitive user data once installed on the victim's browser.",
+   "why": "This campaign demonstrates how attackers exploit gaming communities and browser extension ecosystems to facilitate credential theft and system compromise.",
+   "action": "Audit installed browser extensions and remove any unauthorized or suspicious add-ons.",
+   "confidence": "high"
+  },
+  {
+   "id": "6a6b96ec6255c1d1",
+   "title": "DoorDash confirms user data was lost in AI-enabled data breach",
+   "link": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
+   "kind": "tech",
+   "tier": "tech",
+   "image": "https://www.engadget.com/img/gallery/doordash-confirms-ai-assisted-data-breach/l-intro-1796375711.jpg",
+   "published": "2026-12-04T09:20:18+00:00",
    "severity": "medium",
-   "heat": 39.19,
+   "heat": 28.46,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "Engadget",
+     "site": "engadget.com",
+     "link": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/"
+    }
+   ],
+   "abstract": "DoorDash reported a data breach involving unauthorized access to user information. The company identified the incident as an AI-driven attack, marking another instance of large-scale organizations falling victim to automated exploitation techniques.",
+   "why": "It highlights the increasing efficacy of AI-powered automation in bypassing traditional security controls to exfiltrate sensitive customer data.",
+   "action": "",
+   "confidence": "medium"
+  },
+  {
+   "id": "4edf83fff5e5c78c",
+   "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+   "link": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+   "kind": "security",
+   "tier": "security",
+   "image": null,
+   "published": "2026-12-04T15:13:53+00:00",
+   "severity": "info",
+   "heat": 28.42,
    "canada": false,
    "cves": [],
    "kev": [],
    "epss": 0.0,
    "vendors": [
     "Linux",
-    "Microsoft"
+    "Veeam"
    ],
    "sources": [
     {
-     "name": "BleepingComputer",
-     "site": "bleepingcomputer.com",
-     "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/"
-    },
-    {
-     "name": "Infosecurity Magazine",
-     "site": "infosecurity-magazine.com",
-     "link": "https://www.infosecurity-magazine.com/news/cyberstrikeai-isp-customer-data/"
+     "name": "SecurityWeek",
+     "site": "securityweek.com",
+     "link": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/"
     }
    ],
-   "abstract": "",
-   "why": "",
+   "abstract": "Recent security reports highlight active exploitation of Veeam software vulnerabilities, emerging research on AI-driven techniques for Linux system compromise, and new PLC2Shell flaws affecting industrial control systems.",
+   "why": "These developments indicate evolving attack vectors against critical infrastructure and common enterprise backup software, necessitating increased monitoring of these specific attack surfaces.",
    "action": "",
    "confidence": "low"
   },
   {
-   "id": "dcf404bafbf05c03",
-   "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-   "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+   "id": "a6e8cbd7c6ce9b77",
+   "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+   "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
    "kind": "security",
    "tier": "security",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgJl3rM_bHtJyzcomS0uisFxCWh3NUs1IekcNq9hxNJWXaWj7Ci2dneo8zYcXBxDolyEloNdHFrE2AvqPj4V0ipQBbiiw6y71CxuYh5hr8P-nr8-sN7uKQ3SyqQEh8NTbiJ2jCaKb4YmLy7Um9OBK_Xv3tnk6Q4beCab_MCT2zXh0nXEigMfg_67n8yeq3/s1600/android-debug.jpg",
-   "published": "2026-12-02T20:57:23+00:00",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjsKZXZf1fBFdpwOjOmxFOto4WQ2oR_dMCxfX7A4q2E8F718AOsm-afRDHWZIDVlYKrFBsGtwDsYe7UUtfOHxF5VhaFxkKq4XlRwBIudqUeESVOOIL_y9DVp8wLcUDX-opYZczM_dAMGnHZsqLKVqm2X4WomHof2gks_3Isn557fZYrZCScVDDXjYsphHM/s1600/pypi.png",
+   "published": "2026-12-03T17:24:41+00:00",
    "severity": "info",
-   "heat": 36.33,
+   "heat": 28.32,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "site": "thehackernews.com",
+     "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
+    },
+    {
+     "name": "Infosecurity Magazine",
+     "site": "infosecurity-magazine.com",
+     "link": "https://www.infosecurity-magazine.com/news/devgating-pypi-malware-devs/"
+    }
+   ],
+   "abstract": "Threat actors are distributing malicious PyPI packages that remain dormant until they detect specific Python dependencies installed on a victim's machine. This environment-aware gating mechanism ensures the payload only executes when it confirms it is running within a legitimate developer's workspace.",
+   "why": "This technique bypasses automated sandbox analysis by requiring specific local environmental triggers to reveal the malicious code.",
+   "action": "",
+   "confidence": "high"
+  },
+  {
+   "id": "d90d73473f8a4743",
+   "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+   "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8o9fp1qseiQex27goemcSy12tMswG_U_6P5CyU6jFLFnKyucfmUuHX6Brjt0JW0Jja4vQEr31RJvojOcuFh5T8iPxFHwHdp2vazp54V93JJyaISuzleLQK6byeDaKhfaY0bCKv_Cx2ZWD9Ve99fBve5seQe4RKxqmpbQoEK4cAxsHjpUy7mpkHQmU13g/s1600/zimbra-hacking.png",
+   "published": "2026-12-04T07:26:58+00:00",
+   "severity": "info",
+   "heat": 28.12,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "site": "thehackernews.com",
+     "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
+    }
+   ],
+   "abstract": "Rapid7 identified a vulnerability in Zimbra Collaboration Suite allowing attackers to maintain persistent mailbox access even after a user resets their credentials. This is one of several newly disclosed flaws, some of which currently lack available security patches from the vendor.",
+   "why": "Persistence mechanisms that bypass password resets undermine standard incident response and account recovery procedures, complicating remediation efforts for compromised email environments.",
+   "action": "Review Zimbra release notes and apply version 10.1.22 if applicable to your environment.",
+   "confidence": "high"
+  },
+  {
+   "id": "b6b9a3276aa8ab3c",
+   "title": "What We Missed: 1Password Breached Via GitHub Account",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt19d196d95deb3a21/6b11e8a2d745ef3997767537/databreach-Just_Super-Getty-1472024368.jpg?width=720&quality=80&disable=upscale",
+   "published": "2026-12-03T20:50:06+00:00",
+   "severity": "medium",
+   "heat": 27.6,
    "canada": false,
    "cves": [],
    "kev": [],
    "epss": 0.0,
    "vendors": [
-    "Android"
+    "Github"
    ],
    "sources": [
-    {
-     "name": "BleepingComputer",
-     "site": "bleepingcomputer.com",
-     "link": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/"
-    },
-    {
-     "name": "The Hacker News",
-     "site": "thehackernews.com",
-     "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html"
-    },
-    {
-     "name": "Infosecurity Magazine",
-     "site": "infosecurity-magazine.com",
-     "link": "https://www.infosecurity-magazine.com/news/tzrat-android-malware-screen/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "1d57e0dd38fe28fb",
-   "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-   "kind": "security",
-   "tier": "security",
-   "image": null,
-   "published": "2026-12-03T09:08:34+00:00",
-   "severity": "medium",
-   "heat": 36.29,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "site": "bleepingcomputer.com",
-     "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "0042b773395af905",
-   "title": "UK announces ransomware payment ban for public sector orgs",
-   "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-   "kind": "security",
-   "tier": "security",
-   "image": null,
-   "published": "2026-12-03T11:33:14+00:00",
-   "severity": "medium",
-   "heat": 35.6,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "site": "bleepingcomputer.com",
-     "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "381eed988952007f",
-   "title": "UK moves forward on ransomware ban, waters down reporting requirements",
-   "link": "https://therecord.media/ransomware-united-kingdom-ban",
-   "kind": "security",
-   "tier": "security",
-   "image": "http://cms.therecord.media/uploads/London_electricity_9889741a93.jpg",
-   "published": "2026-12-03T13:30:00+00:00",
-   "severity": "medium",
-   "heat": 35.58,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "The Record",
-     "site": "therecord.media",
-     "link": "https://therecord.media/ransomware-united-kingdom-ban"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "31d74a7dcc44ed76",
-   "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-   "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-   "kind": "security",
-   "tier": "security",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5hSqO-gBKfO7KCmp4i33pQvmhaceN8D3w_jEj9K9QEwkfYmgBBcPf2PXpQgFTT6zwi1voex8hyphenhyphenMbm3mBRFG7BcXTPnrOFlDEvXgx_p80tja-oMxnkJ8Rt4zUJoex5NWCjiF-SQL4OzLHigDMLvK0X0-l_aKUXIdTSYY9hUas4VlKCfWhT_0sG7pledzY/s1600/hugging.jpg",
-   "published": "2026-12-02T21:57:23+00:00",
-   "severity": "info",
-   "heat": 34.71,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [
-    "Github",
-    "Windows"
-   ],
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "site": "thehackernews.com",
-     "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html"
-    },
     {
      "name": "Dark Reading",
      "site": "darkreading.com",
-     "link": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats"
+     "link": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account"
     }
    ],
-   "abstract": "",
-   "why": "",
+   "abstract": "The provided source material describes a general editorial discussion regarding recent high-profile breaches affecting U.S. government networks. It does not contain specific details or evidence regarding a 1Password breach linked to a GitHub account.",
+   "why": "Security professionals must verify threat intelligence claims against reliable sources before reacting to potentially inaccurate or misattributed reports.",
    "action": "",
    "confidence": "low"
   },
@@ -774,7 +1600,7 @@
    "image": null,
    "published": "2026-12-03T12:00:00+00:00",
    "severity": "medium",
-   "heat": 34.68,
+   "heat": 26.0,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -785,6 +1611,60 @@
      "name": "NCSC UK",
      "site": "ncsc.gov.uk",
      "link": "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration"
+    }
+   ],
+   "abstract": "The NCSC is advising organizations to prioritize cryptographic agility as they prepare for post-quantum computing. Rapid advancements in cryptographic standards necessitate flexible systems that can easily swap out algorithms without requiring extensive infrastructure overhauls or significant downtime.",
+   "why": "Hardcoded cryptographic implementations create technical debt that prevents timely transitions to quantum-resistant standards, leaving long-term data vulnerable to future decryption.",
+   "action": "",
+   "confidence": "high"
+  },
+  {
+   "id": "9472d10c195f1fb6",
+   "title": "UK tells public services to stop paying the ransomware racket",
+   "link": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://image.theregister.com/?imageId=248400&width=800",
+   "published": "2026-12-03T14:44:00+00:00",
+   "severity": "medium",
+   "heat": 25.95,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "The Register Security",
+     "site": "theregister.com",
+     "link": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
+   "id": "d11da8cbbe9cb677",
+   "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+   "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+   "kind": "tech",
+   "tier": "tech",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-500x500.jpg",
+   "published": "2026-12-04T20:37:49+00:00",
+   "severity": "info",
+   "heat": 25.86,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "Ars Technica",
+     "site": "arstechnica.com",
+     "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/"
     }
    ],
    "abstract": "",
@@ -801,7 +1681,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmz0DxsvHGpt8NCkvrRmF9Yl7UEnR1us6AyW67cBUnGFaT_gZFe03UfsXeb7WB-uR1ol03Tej61aeAeXmDXB_G2w5ab-8fON6L2ZN0CgxBSLslGfWgYHp7BNpL-eFkRCfMkmnK9b641-jKWpcggZgiYEkYVVB9V-I-7cOn00a_eLOk6pn644AebNDYTdg/s1600/codes.png",
    "published": "2026-12-03T12:34:55+00:00",
    "severity": "info",
-   "heat": 34.39,
+   "heat": 25.78,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -820,6 +1700,92 @@
    "confidence": "low"
   },
   {
+   "id": "015e86b1899a30bb",
+   "title": "Microsoft 365 phishers make themselves at home in hundreds of corporate networks",
+   "link": "https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://image.theregister.com/?imageId=225057&width=800",
+   "published": "2026-12-04T14:01:00+00:00",
+   "severity": "info",
+   "heat": 25.76,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [
+    "Entra",
+    "Microsoft"
+   ],
+   "sources": [
+    {
+     "name": "The Register Security",
+     "site": "theregister.com",
+     "link": "https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
+   "id": "be3ee2adc242329a",
+   "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+   "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVgFewmIkUcw91U7CoOOvwFsNyWbK51sNGSsXeroJAGOG56CQuC3x2wzM-PVMFmSwQOrL-Cy9aOp-oITblLjWtKnVzW1IPBWDvRy-5eX9k6MsfILIwv6bY0VnJ8As0NdosPa26UWTmmGABpTp8gxlLeJJ2MT3DCoUw76IkVQvo44y-A-1sC4NJ_yyHSPfd/s1600/hpe.jpg",
+   "published": "2026-12-02T14:57:04+00:00",
+   "severity": "medium",
+   "heat": 25.75,
+   "canada": false,
+   "cves": [
+    "CVE-2026-137285"
+   ],
+   "kev": [],
+   "epss": 0.007,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "site": "thehackernews.com",
+     "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
+   "id": "d5b6592f6215bbb0",
+   "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+   "link": "https://therecord.media/artificial-intelligence-doj-regulation",
+   "kind": "security",
+   "tier": "security",
+   "image": "http://cms.therecord.media/uploads/doj_seal_ebc5e5c5b7.png",
+   "published": "2026-12-04T17:30:00+00:00",
+   "severity": "info",
+   "heat": 25.67,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "The Record",
+     "site": "therecord.media",
+     "link": "https://therecord.media/artificial-intelligence-doj-regulation"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
    "id": "4eefd27f1967b1e2",
    "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
    "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
@@ -828,13 +1794,13 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIy3g4zppZ3WIYfHDNKS02uZ2poooY4pYG7z4FRq3GuPJTgwJor7OaS7M25JocxJElM_tx3PXstNtdF_q9toRWkooSr8nGnAAEbPitu7IBvG138-LO6ZzrU_0G3Qv3oeO_p9vCN_FduAfHkWM7WEXt2sLdwbC3Owb-7GOKD46flamu6v7lyd4steeE2b7e/s1600/4SHELL.jpg",
    "published": "2026-12-02T13:30:23+00:00",
    "severity": "medium",
-   "heat": 34.18,
+   "heat": 25.67,
    "canada": false,
    "cves": [
     "CVE-2026-124827"
    ],
    "kev": [],
-   "epss": 0.029,
+   "epss": 0.034,
    "vendors": [],
    "sources": [
     {
@@ -857,7 +1823,7 @@
    "image": null,
    "published": "2026-12-02T19:03:55+00:00",
    "severity": "medium",
-   "heat": 34.07,
+   "heat": 25.54,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -878,54 +1844,27 @@
    "confidence": "low"
   },
   {
-   "id": "eec77e5451bcd184",
-   "title": "pCloud confirms hackers accessed encrypted password vaults",
-   "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+   "id": "2bfe74fb19d503b2",
+   "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+   "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
    "kind": "security",
    "tier": "security",
-   "image": null,
-   "published": "2026-12-02T16:06:23+00:00",
-   "severity": "medium",
-   "heat": 33.99,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "site": "bleepingcomputer.com",
-     "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "ad4268a66b6ac9d3",
-   "title": "Foxconn confirms cyberattack as extortion crew demands $15M",
-   "link": "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238",
-   "kind": "security",
-   "tier": "security",
-   "image": "https://image.theregister.com/?imageId=230744&width=800",
-   "published": "2026-12-03T14:01:00+00:00",
-   "severity": "medium",
-   "heat": 33.59,
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1lhzM9gvAcqTP2VDEeMEavw4YIyevSCWgMsZXCPtHvQuusE_PuootsjsZD48hi1Ribh1612M50OlRLXxPMZfFgjo9DQhkKUQXa7TQ9lZFuBLe5AC9n8yTeTJB98Bu_cap2ks_WWC9TODtv1OtZXZwD-BD39uzkPgKumOvrCTErYt_T2vrNJggsBPZ75s/s1600/MAIN.jpg",
+   "published": "2026-12-04T11:01:47+00:00",
+   "severity": "info",
+   "heat": 24.76,
    "canada": false,
    "cves": [],
    "kev": [],
    "epss": 0.0,
    "vendors": [
-    "Apple"
+    "Github"
    ],
    "sources": [
     {
-     "name": "The Register Security",
-     "site": "theregister.com",
-     "link": "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238"
+     "name": "The Hacker News",
+     "site": "thehackernews.com",
+     "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html"
     }
    ],
    "abstract": "",
@@ -934,25 +1873,27 @@
    "confidence": "low"
   },
   {
-   "id": "dc79e70ac187063d",
-   "title": "UK social security system restores Universal Credit, but cyberattack recovery drags on",
-   "link": "https://www.theregister.com/public-sector/2026/12/03/uk-social-security-system-restores-universal-credit-but-cyberattack-recovery-drags-on/5314203",
+   "id": "977b13d55e777f24",
+   "title": "Claude still falls for old jailbreak exploits",
+   "link": "https://spectrum.ieee.org/anthropic-ipo-security",
    "kind": "tech",
    "tier": "tech",
-   "image": "https://image.theregister.com/?imageId=5314211&width=800",
-   "published": "2026-12-03T11:46:00+00:00",
-   "severity": "medium",
-   "heat": 32.96,
+   "image": null,
+   "published": "2026-12-04T18:03:19+00:00",
+   "severity": "info",
+   "heat": 24.65,
    "canada": false,
    "cves": [],
    "kev": [],
    "epss": 0.0,
-   "vendors": [],
+   "vendors": [
+    "Anthropic"
+   ],
    "sources": [
     {
-     "name": "The Register",
-     "site": "theregister.com",
-     "link": "https://www.theregister.com/public-sector/2026/12/03/uk-social-security-system-restores-universal-credit-but-cyberattack-recovery-drags-on/5314203"
+     "name": "Hacker News",
+     "site": "news.ycombinator.com",
+     "link": "https://spectrum.ieee.org/anthropic-ipo-security"
     }
    ],
    "abstract": "",
@@ -969,7 +1910,7 @@
    "image": null,
    "published": "2026-12-02T19:47:18+00:00",
    "severity": "medium",
-   "heat": 32.81,
+   "heat": 24.6,
    "canada": true,
    "cves": [],
    "kev": [],
@@ -990,6 +1931,91 @@
    "confidence": "low"
   },
   {
+   "id": "d8813608977e6364",
+   "title": "Behind the Blog: You Can Hear Everything",
+   "link": "https://www.404media.co/behind-the-blog-you-can-hear-everything/",
+   "kind": "security",
+   "tier": "security",
+   "image": null,
+   "published": "2026-12-04T16:29:13+00:00",
+   "severity": "info",
+   "heat": 24.57,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "404 Media",
+     "site": "404media.co",
+     "link": "https://www.404media.co/behind-the-blog-you-can-hear-everything/"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
+   "id": "973258931ec565e9",
+   "title": "Three Zero-Click Vulnerabilities Discovered in Microsoft 365 Copilot",
+   "link": "https://www.infosecurity-magazine.com/news/releak-vulnerabilities-microsoft/",
+   "kind": "security",
+   "tier": "security",
+   "image": null,
+   "published": "2026-12-04T14:10:00+00:00",
+   "severity": "info",
+   "heat": 24.49,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [
+    "Microsoft"
+   ],
+   "sources": [
+    {
+     "name": "Infosecurity Magazine",
+     "site": "infosecurity-magazine.com",
+     "link": "https://www.infosecurity-magazine.com/news/releak-vulnerabilities-microsoft/"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
+   "id": "f1026d54089f90ed",
+   "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+   "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+   "kind": "security",
+   "tier": "security",
+   "image": null,
+   "published": "2026-12-04T09:44:22+00:00",
+   "severity": "info",
+   "heat": 24.45,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [
+    "Meta"
+   ],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "site": "bleepingcomputer.com",
+     "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
    "id": "667fa7253ffc5db1",
    "title": "&#x5b;Guest Diary&#x5d; Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
    "link": "https://isc.sans.edu/diary/rss/33546",
@@ -998,7 +2024,7 @@
    "image": null,
    "published": "2026-12-03T03:17:01+00:00",
    "severity": "medium",
-   "heat": 32.6,
+   "heat": 24.44,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1017,61 +2043,27 @@
    "confidence": "low"
   },
   {
-   "id": "72366b3fa03c2c2b",
-   "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-   "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+   "id": "4b3aec135898504e",
+   "title": "November's Outages Are a Resilience Wake-up Call",
+   "link": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
    "kind": "security",
    "tier": "security",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6dE-AjuGs-UdwHKDhcCN7o_SgBGCEy9ikVpRu5SrzuOGUgL4nYFRrPjG4bk1UBufl9i-q5Kev7GQxxPncBGZQyrfFY9t3rHc0DiwZdOV9sayWT9H2GMJd3hAQKpBntSCCODa1BnC4atW8G50quVj7VYiI98iwyzDVrj2KP5xDzlQZO2Y83_Pw-ByypaTd/s1600/whatsapp-ios-exploit.jpg",
-   "published": "2026-12-02T13:05:42+00:00",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb829cbabdc2b8c60/6b11c66fe29fa87e84c3193e/Aircraft_landing_at_sunrise-Jetlinerimages-GettyImages-1303030943.jpg?width=720&quality=80&disable=upscale",
+   "published": "2026-12-04T16:25:19+00:00",
    "severity": "info",
-   "heat": 32.49,
+   "heat": 24.17,
    "canada": false,
    "cves": [],
    "kev": [],
    "epss": 0.0,
    "vendors": [
-    "Apple",
-    "Meta",
-    "Whatsapp"
+    "Microsoft"
    ],
    "sources": [
     {
-     "name": "BleepingComputer",
-     "site": "bleepingcomputer.com",
-     "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/"
-    },
-    {
-     "name": "The Hacker News",
-     "site": "thehackernews.com",
-     "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "f998a7d78b603624",
-   "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
-   "link": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
-   "kind": "security",
-   "tier": "security",
-   "image": null,
-   "published": "2026-12-03T12:01:49+00:00",
-   "severity": "medium",
-   "heat": 32.27,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "site": "securityweek.com",
-     "link": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/"
+     "name": "Dark Reading",
+     "site": "darkreading.com",
+     "link": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call"
     }
    ],
    "abstract": "",
@@ -1088,7 +2080,7 @@
    "image": null,
    "published": "2026-12-03T14:00:00+00:00",
    "severity": "medium",
-   "heat": 32.2,
+   "heat": 24.14,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1107,228 +2099,15 @@
    "confidence": "low"
   },
   {
-   "id": "57a9850fb89b46f6",
-   "title": "Foxconn confirms security breach after hackers demand $15 million",
-   "link": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+   "id": "53834d9718f74884",
+   "title": "The U.S. Government Wants to Mine the Moon and Make $300 Billion",
+   "link": "https://www.404media.co/the-u-s-government-wants-to-mine-the-moon-and-make-300-billion/",
    "kind": "security",
    "tier": "security",
    "image": null,
-   "published": "2026-12-02T19:28:48+00:00",
-   "severity": "medium",
-   "heat": 31.81,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "site": "bleepingcomputer.com",
-     "link": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "90ac76e5f96e3e84",
-   "title": "Lawmakers Probe Data Security at ID Verification Firms",
-   "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-   "kind": "security",
-   "tier": "security",
-   "image": null,
-   "published": "2026-12-02T15:17:48+00:00",
-   "severity": "medium",
-   "heat": 31.66,
-   "canada": true,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "Krebs on Security",
-     "site": "krebsonsecurity.com",
-     "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "c641259259003a4d",
-   "title": "Black Hat USA 2026 | Turning Enterprise Update Servers Into Backdoor Factories (0_o)",
-   "link": "https://www.youtube.com/watch?v=blajkSyrXfE",
-   "kind": "tech",
-   "tier": "video",
-   "image": "https://i3.ytimg.com/vi/blajkSyrXfE/hqdefault.jpg",
-   "published": "2026-12-01T15:00:02+00:00",
-   "severity": "high",
-   "heat": 31.58,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [
-    "Windows"
-   ],
-   "sources": [
-    {
-     "name": "Black Hat",
-     "site": "youtube.com",
-     "link": "https://www.youtube.com/watch?v=blajkSyrXfE"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "476df3175fa0401b",
-   "title": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
-   "link": "https://isc.sans.edu/diary/rss/33572",
-   "kind": "security",
-   "tier": "advisory",
-   "image": null,
-   "published": "2026-12-03T02:00:03+00:00",
-   "severity": "medium",
-   "heat": 31.49,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "SANS ISC",
-     "site": "isc.sans.edu",
-     "link": "https://isc.sans.edu/diary/rss/33572"
-    },
-    {
-     "name": "SANS ISC",
-     "site": "isc.sans.edu",
-     "link": "https://isc.sans.edu/diary/rss/33566"
-    },
-    {
-     "name": "SANS ISC",
-     "site": "isc.sans.edu",
-     "link": "https://isc.sans.edu/diary/rss/33560"
-    },
-    {
-     "name": "SANS ISC",
-     "site": "isc.sans.edu",
-     "link": "https://isc.sans.edu/diary/rss/33558"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "4dbdfaaab6ef7f34",
-   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-   "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-   "kind": "tech",
-   "tier": "tech",
-   "image": null,
-   "published": "2026-12-02T19:29:16+00:00",
-   "severity": "medium",
-   "heat": 31.48,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "site": "techcrunch.com",
-     "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "2319b562f8e886ec",
-   "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-   "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
-   "kind": "security",
-   "tier": "security",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuqNvzyG8EMb9y8dfQ6r3_UZ4Cn4uxU49w2sxcKzTf_WNXFY83OxFd10cvvYbwfENTgADaonT0B1jQlyqBGqXAMqNB4RvPb4DyFOa76OCM1RBdwW8fc6ydL-Jn1nN4WjtmVzC_etlvN4FszJPYXNIE7apZvJ9CsGPAr2dGqTC-oVZp37h2ozVhmzX2Iy8/s1600/canada.jpg",
-   "published": "2026-12-02T15:00:00+00:00",
+   "published": "2026-12-04T13:57:52+00:00",
    "severity": "info",
-   "heat": 31.19,
-   "canada": true,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "site": "thehackernews.com",
-     "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
-    },
-    {
-     "name": "Infosecurity Magazine",
-     "site": "infosecurity-magazine.com",
-     "link": "https://www.infosecurity-magazine.com/news/canada-nexcol-breach-125000-docs/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "cb83bb2e809169fe",
-   "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
-   "link": "https://isc.sans.edu/diary/rss/33570",
-   "kind": "security",
-   "tier": "advisory",
-   "image": null,
-   "published": "2026-12-02T20:15:39+00:00",
-   "severity": "medium",
-   "heat": 31.13,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [
-    "Linux"
-   ],
-   "sources": [
-    {
-     "name": "SANS ISC",
-     "site": "isc.sans.edu",
-     "link": "https://isc.sans.edu/diary/rss/33570"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "1264dbf91ab382fa",
-   "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
-   "link": "https://therecord.media/accenture-foxconn-ransomware-cyber",
-   "kind": "security",
-   "tier": "security",
-   "image": "http://cms.therecord.media/uploads/Fox_Conn_0ad03977a3.jpg",
-   "published": "2026-12-02T18:30:00+00:00",
-   "severity": "medium",
-   "heat": 30.93,
+   "heat": 23.98,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1336,698 +2115,9 @@
    "vendors": [],
    "sources": [
     {
-     "name": "The Record",
-     "site": "therecord.media",
-     "link": "https://therecord.media/accenture-foxconn-ransomware-cyber"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "2ac7b8431027f163",
-   "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-   "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-   "kind": "security",
-   "tier": "security",
-   "image": null,
-   "published": "2026-12-02T22:32:39+00:00",
-   "severity": "medium",
-   "heat": 30.71,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "site": "bleepingcomputer.com",
-     "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "e1ebf64ee2d037cb",
-   "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
-   "link": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
-   "kind": "security",
-   "tier": "security",
-   "image": null,
-   "published": "2026-12-02T19:08:06+00:00",
-   "severity": "medium",
-   "heat": 30.54,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "TechCrunch Security",
-     "site": "techcrunch.com",
-     "link": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "aee3105fdb0ad521",
-   "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-   "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-   "kind": "security",
-   "tier": "security",
-   "image": null,
-   "published": "2026-12-03T14:14:17+00:00",
-   "severity": "info",
-   "heat": 30.19,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [
-    "Entra",
-    "Microsoft",
-    "Windows"
-   ],
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "site": "bleepingcomputer.com",
-     "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "91ce0a264489b2ee",
-   "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-   "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-   "kind": "security",
-   "tier": "security",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3WzYoVcQRKRALMfy8PnWRc45Z4SZ14c5PUr3Pb6TzZgFQKknKziqr9ze599ulyzqE_2VBa3Z2tsF0_N_9VZ8wrVSNX3ClctZywlbairoI8gErUej-JVi5wmZhlLknapHs_LmmdiU2HQN7oYwDekp-6hXOr_9GeBdPvQjcODWIJnP-vXfenqhQtTbl1mrq/s1600/firms.png",
-   "published": "2026-12-03T14:13:09+00:00",
-   "severity": "info",
-   "heat": 30.18,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [
-    "Google"
-   ],
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "site": "thehackernews.com",
-     "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "22432daf09911222",
-   "title": "Defense Critical Infrastructure Community Coordination Guide",
-   "link": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
-   "kind": "security",
-   "tier": "advisory",
-   "image": null,
-   "published": "2026-12-02T12:00:00+00:00",
-   "severity": "medium",
-   "heat": 29.67,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "CISA",
-     "site": "cisa.gov",
-     "link": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "9620fa574c60c8bb",
-   "title": "Nextgen Healthcare Mirth Connect",
-   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
-   "kind": "security",
-   "tier": "advisory",
-   "image": null,
-   "published": "2026-12-01T12:00:00+00:00",
-   "severity": "medium",
-   "heat": 29.49,
-   "canada": false,
-   "cves": [
-    "CVE-2026-128050",
-    "CVE-2026-128061",
-    "CVE-2026-128062"
-   ],
-   "kev": [],
-   "epss": 0.009,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "CISA",
-     "site": "cisa.gov",
-     "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "9cd64834af79fb4e",
-   "title": "WAGO OS Linux",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
-   "kind": "security",
-   "tier": "advisory",
-   "image": null,
-   "published": "2026-12-01T12:00:00+00:00",
-   "severity": "medium",
-   "heat": 29.48,
-   "canada": false,
-   "cves": [
-    "CVE-2026-80466",
-    "CVE-2026-88850"
-   ],
-   "kev": [],
-   "epss": 0.008,
-   "vendors": [
-    "Linux"
-   ],
-   "sources": [
-    {
-     "name": "CISA",
-     "site": "cisa.gov",
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "a46c3832b06021f2",
-   "title": "OFFIS DCMTK (DICOM Toolkit)",
-   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
-   "kind": "security",
-   "tier": "advisory",
-   "image": null,
-   "published": "2026-12-01T12:00:00+00:00",
-   "severity": "medium",
-   "heat": 29.43,
-   "canada": false,
-   "cves": [
-    "CVE-2026-125130",
-    "CVE-2026-126500"
-   ],
-   "kev": [],
-   "epss": 0.004,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "CISA",
-     "site": "cisa.gov",
-     "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "5ff0b7e6e14b44a1",
-   "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
-   "link": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
-   "kind": "security",
-   "tier": "research",
-   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/AdobeStock_799983387-1-1-scaled.jpg",
-   "published": "2026-12-02T15:00:42+00:00",
-   "severity": "medium",
-   "heat": 29.27,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [
-    "Telegram",
-    "Windows"
-   ],
-   "sources": [
-    {
-     "name": "Unit 42",
-     "site": "unit42.paloaltonetworks.com",
-     "link": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "b504084c2aeb5af3",
-   "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-   "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-   "kind": "security",
-   "tier": "security",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAXfwWAk-QjLC3-8FMnL09cIHWm3Hjr7tMfDDrIxW_s2PuiLg8bUVH6HhvisSETLUiHGUtpO3q00H-JbSvehjL74HtkL32rtF_cgt6WO_y1mLjib2Ce6ykBmZXvwM1bhcu6ksHbv2wnFEigzuLf3ANdwbQMjeqUhXmAwxlxxoqtZNhQkU0sWvIeZFV3fY5/s1600/Perplexity-ai.jpg",
-   "published": "2026-12-03T08:56:46+00:00",
-   "severity": "info",
-   "heat": 28.69,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "site": "thehackernews.com",
-     "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "c91957f1152d9adb",
-   "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-   "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-   "kind": "security",
-   "tier": "security",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhayhBPUoGoNXbnUtL3rWKAyN3DzPoNzA3cPWdGNJjmUsvq5i6il1wlM93UM3NxcsKav5XwRx3ci1nPHRonAs8dN2q05dgclyd9TCL_DHrEmdEeAkPZiMmuI2JdpcH7DOhHwXkwe97yIHmeB0U7Q4Df7QZEiBpEEVDSYkU9if6N2GaTNabSXWLr3bLsMl8/s1600/uefi.png",
-   "published": "2026-12-01T16:31:45+00:00",
-   "severity": "medium",
-   "heat": 27.78,
-   "canada": false,
-   "cves": [
-    "CVE-2026-97631"
-   ],
-   "kev": [],
-   "epss": 0.017,
-   "vendors": [
-    "Anthropic",
-    "Google"
-   ],
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "site": "thehackernews.com",
-     "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "63552b4885e779a1",
-   "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-   "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-   "kind": "security",
-   "tier": "security",
-   "image": null,
-   "published": "2026-12-03T13:30:00+00:00",
-   "severity": "info",
-   "heat": 27.62,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [
-    "Microsoft"
-   ],
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "site": "bleepingcomputer.com",
-     "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "abe3f8fc81d92643",
-   "title": "Outsourced IT? Make Cyber Essentials easier",
-   "link": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
-   "kind": "security",
-   "tier": "advisory",
-   "image": null,
-   "published": "2026-12-02T12:00:00+00:00",
-   "severity": "medium",
-   "heat": 27.51,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "NCSC UK",
-     "site": "ncsc.gov.uk",
-     "link": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "c6f89aa6a7510e0e",
-   "title": "NCSC advises urgent action on migration to post-quantum cryptography",
-   "link": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
-   "kind": "security",
-   "tier": "advisory",
-   "image": null,
-   "published": "2026-12-02T12:00:00+00:00",
-   "severity": "medium",
-   "heat": 27.51,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "NCSC UK",
-     "site": "ncsc.gov.uk",
-     "link": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "dbeb687fabb4fee1",
-   "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
-   "link": "https://therecord.media/uk-cryptography-cyber-encryption",
-   "kind": "security",
-   "tier": "security",
-   "image": "http://cms.therecord.media/uploads/computer_chip_cbfae71fa7.jpg",
-   "published": "2026-12-03T15:15:00+00:00",
-   "severity": "info",
-   "heat": 27.39,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [
-    "Anthropic"
-   ],
-   "sources": [
-    {
-     "name": "The Record",
-     "site": "therecord.media",
-     "link": "https://therecord.media/uk-cryptography-cyber-encryption"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "14c4b966b8dc81e8",
-   "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
-   "link": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
-   "kind": "security",
-   "tier": "security",
-   "image": null,
-   "published": "2026-12-03T10:32:11+00:00",
-   "severity": "info",
-   "heat": 27.22,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [
-    "Android",
-    "Google"
-   ],
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "site": "securityweek.com",
-     "link": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "e93bdeeff39170f3",
-   "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
-   "link": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
-   "kind": "security",
-   "tier": "security",
-   "image": "https://media.wired.com/photos/6b1154bb28b0476d76c8ca70/master/pass/Untitled-1.jpg",
-   "published": "2026-12-03T12:00:00+00:00",
-   "severity": "info",
-   "heat": 26.54,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [
-    "Anthropic",
-    "Microsoft",
-    "Openai"
-   ],
-   "sources": [
-    {
-     "name": "WIRED Security",
-     "site": "wired.com",
-     "link": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "f2305a8a7ef05007",
-   "title": "IT guy emailed passwords to his wife, who promptly lost them in a phishing attack",
-   "link": "https://www.theregister.com/security/2026/12/03/it-guy-emailed-passwords-to-his-wife-who-promptly-lost-them-in-a-phishing-attack/5314101",
-   "kind": "security",
-   "tier": "security",
-   "image": "https://image.theregister.com/?imageId=5314106&width=800",
-   "published": "2026-12-03T10:30:00+00:00",
-   "severity": "info",
-   "heat": 26.35,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "The Register Security",
-     "site": "theregister.com",
-     "link": "https://www.theregister.com/security/2026/12/03/it-guy-emailed-passwords-to-his-wife-who-promptly-lost-them-in-a-phishing-attack/5314101"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "82c6ef593651a601",
-   "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
-   "link": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
-   "kind": "security",
-   "tier": "research",
-   "image": null,
-   "published": "2026-12-03T11:00:00+00:00",
-   "severity": "info",
-   "heat": 26.29,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "Cisco Talos",
-     "site": "blog.talosintelligence.com",
-     "link": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/"
-    }
-   ],
-   "abstract": "Cisco Talos researchers analyzed a campaign by threat actor UAT-10147 targeting Vietnamese government infrastructure. The operation involved systematic reconnaissance, credential harvesting, and targeted exploitation attempts against web applications and ArcGIS software services.",
-   "why": "Understanding the TTPs of state-aligned actors targeting government GIS infrastructure helps defenders harden public-facing web services against similar reconnaissance and exploitation patterns.",
-   "action": "",
-   "confidence": "medium"
-  },
-  {
-   "id": "3a51881186ac34b4",
-   "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-   "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-   "kind": "security",
-   "tier": "security",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhMTC6GoMGs9f2H8jgdBIP_vj6GiPGhlzg5xVRasYDoxiVXEAooE3BR7IxndN50ZH4G6dZ-o1_ihKBJPNcGSgLikD4NdqFRMTLF4zLXfAR3FSs9rbSIYaobeGv9TEmjy-dGKll2D8OueZoGcaEcWpm4ZZnCeOeZSFjBkUR1SlLr2TgCVeaFpDoMSuOD60D/s1600/ms-ai.jpg",
-   "published": "2026-12-02T06:22:12+00:00",
-   "severity": "medium",
-   "heat": 26.27,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [
-    "Microsoft"
-   ],
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "site": "thehackernews.com",
-     "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "fea0d78ec0b51ae4",
-   "title": "Flock's cameras are everywhere. Its customers are starting to disappear",
-   "link": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/",
-   "kind": "tech",
-   "tier": "tech",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/flockprotest-500x500.jpg",
-   "published": "2026-12-03T14:50:20+00:00",
-   "severity": "info",
-   "heat": 25.88,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "Ars Technica",
-     "site": "arstechnica.com",
-     "link": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "840e4585369de56c",
-   "title": "Zyxel security advisory (AV26-1217)",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/zyxel-security-advisory-av26-1217",
-   "kind": "security",
-   "tier": "advisory",
-   "image": null,
-   "published": "2026-12-01T16:58:56+00:00",
-   "severity": "medium",
-   "heat": 25.84,
-   "canada": true,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "Cyber Centre",
-     "site": "cyber.gc.ca",
-     "link": "https://cyber.gc.ca/en/alerts-advisories/zyxel-security-advisory-av26-1217"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "ce6b0e4dd120da97",
-   "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
-   "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
-   "kind": "security",
-   "tier": "security",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQ8Gqcc-LJKQiuJzZ0y2tjBe9-S3iARnuDjopG63cfJniLMOvn0fBJiy9g4lkDvEhFXvTHHmrzIIM_jd6lfNV4Bo8pnD6o_TYPdrioKdsXxb1raPl36nwRbdWbliVmxsTjlCW-qF-hXcokJs0xv6BV2QdsgzXJ9Ep_jDVYPJ4mVn7Um1h48yu8kxz7qF0D/s1600/wp-rocket.png",
-   "published": "2026-12-01T06:20:22+00:00",
-   "severity": "medium",
-   "heat": 25.76,
-   "canada": false,
-   "cves": [
-    "CVE-2026-125812"
-   ],
-   "kev": [],
-   "epss": 0.073,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "site": "thehackernews.com",
-     "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "47ce23f970db817c",
-   "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-   "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-   "kind": "security",
-   "tier": "security",
-   "image": null,
-   "published": "2026-12-03T15:01:11+00:00",
-   "severity": "info",
-   "heat": 25.63,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "site": "bleepingcomputer.com",
-     "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/"
+     "name": "404 Media",
+     "site": "404media.co",
+     "link": "https://www.404media.co/the-u-s-government-wants-to-mine-the-moon-and-make-300-billion/"
     }
    ],
    "abstract": "",
