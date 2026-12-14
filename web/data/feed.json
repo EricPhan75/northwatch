@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-13T05:02:02.594778+00:00",
+ "generated": "2026-12-14T04:04:27.571936+00:00",
  "counts": {
   "total": 60,
   "critical": 7,
-  "high": 9,
+  "high": 6,
   "medium": 32,
-  "info": 12,
-  "canada": 12,
+  "info": 15,
+  "canada": 9,
   "kev": 7,
-  "security": 59,
-  "tech": 1
+  "security": 53,
+  "tech": 7
  },
  "sources": [
   {
@@ -221,7 +221,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0Cj8SE-sjfhYYrAFk7M_C2UdvXFNRAUzcHcDTB0fSjUdUiMFQqTO0Itz1ZniRESQV2xq50m-dBawmTR263eNmLyNO6XNL7nsRsofYxBHLgrTXlSMNAjUdNNZ88VgM90J1WdtamWql9JcUA6N_O9QEH_bMDOyfDL6ctlAzsswWGr2jRs9gkkhF8X9OPsDs/s1600/iis2bleed-hack.jpg",
    "published": "2026-12-11T18:38:29+00:00",
    "severity": "critical",
-   "heat": 99.63,
+   "heat": 79.79,
    "canada": true,
    "cves": [
     "CVE-2026-0342",
@@ -343,8 +343,8 @@
     }
    ],
    "abstract": "Multiple critical vulnerabilities in Microsoft IIS and the HTTP.sys driver, collectively dubbed NemesIIS and IIS2Bleed, are currently under active exploitation. These flaws allow for remote code execution and sensitive memory disclosure, prompting urgent security updates from Microsoft to address the ongoing threat.",
-   "why": "These vulnerabilities provide unauthenticated attackers with remote code execution capabilities against widely deployed web infrastructure, posing a high risk of system compromise.",
-   "action": "Apply the latest Microsoft security updates immediately to all affected IIS and Windows server environments.",
+   "why": "These vulnerabilities provide unauthenticated attackers with high-impact access to web servers, and their active exploitation in the wild poses an immediate risk.",
+   "action": "Apply the latest Microsoft security updates for IIS and Windows immediately.",
    "confidence": "high"
   },
   {
@@ -356,7 +356,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHzLccaeMiFEydMi0zcLp1kFH1LYL2oJzw_RRfkejoztyiwIV68HPOBY46o3ixtGhyphenhyphenp3EUWGt8JJmFX4HZlfkBBWuIasCil4J_X7IVVSPVGx2qApUlLtgPuaVIu3wy2SMVibz_FBY_c2O_iclrSlTG7i-QHIYECES9LfpKP9mm3t2QcDnNiQEKBfYGxVzF/s1600/vite.jpg",
    "published": "2026-12-11T16:41:37+00:00",
    "severity": "critical",
-   "heat": 67.0,
+   "heat": 53.62,
    "canada": false,
    "cves": [
     "CVE-2026-140097"
@@ -364,7 +364,7 @@
    "kev": [
     "CVE-2026-140097"
    ],
-   "epss": 0.046,
+   "epss": 0.043,
    "vendors": [],
    "sources": [
     {
@@ -378,8 +378,8 @@
      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
     }
    ],
-   "abstract": "Attackers are actively exploiting a critical improper escaping vulnerability in the Vite build tool, tracked as CVE-2026-140097. The flaw allows remote code execution, enabling threat actors to deploy Havoc C2 frameworks by embedding malicious shellcode within seemingly benign project data.",
-   "why": "This vulnerability grants attackers full control over development environments, posing a severe risk to software supply chain integrity and internal infrastructure.",
+   "abstract": "Attackers are actively exploiting a critical improper escaping vulnerability in the Vite build tool, identified as CVE-2026-140097. The flaw allows remote code execution, enabling threat actors to deploy the Havoc command-and-control framework on compromised development environments.",
+   "why": "This vulnerability grants attackers full control over build servers, potentially leading to supply chain compromises through malicious code injection in production builds.",
    "action": "Update Vite to the latest patched version immediately.",
    "confidence": "high"
   },
@@ -392,7 +392,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0jh2qbdHi_zh2PzPJPFgc3IVuzd2xTIL4MR5XNlk3MUzAT2niAodyGoHSrZZ_ORanXI_Ilo8pz_3TqnIt45onrlIO5-iGWYGjBWq90iQ-Q0mEY_AkhXUM5J8Kx9tT7V7IWcAPNdd2cwvdKh6TqaGYja1dXCfEV-8FlS4BBCAecQkOGLVKbrIlN96Ovtuc/s1600/f5-malware.jpg",
    "published": "2026-12-11T09:34:17+00:00",
    "severity": "critical",
-   "heat": 66.73,
+   "heat": 53.44,
    "canada": true,
    "cves": [
     "CVE-2026-129557",
@@ -422,9 +422,9 @@
      "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
     }
    ],
-   "abstract": "F5 has disclosed three critical vulnerabilities affecting BIG-IP APM, NGINX Gateway Fabric, and its AI security suite. Threat actors are actively exploiting two of these flaws, specifically targeting the AI Guardrails and Red Team components, necessitating immediate attention from administrators.",
-   "why": "Active exploitation of edge infrastructure and AI-specific security tools poses a high risk of unauthorized access and potential system compromise.",
-   "action": "Update BIG-IP, NGINX Gateway Fabric, and AI Guardrails to the latest patched versions immediately.",
+   "abstract": "F5 has disclosed three critical vulnerabilities affecting BIG-IP APM, NGINX Gateway Fabric, and its AI security suite. Two of these flaws, impacting AI Guardrails, AI Red Team, and BIG-IP APM, are currently being exploited in the wild by malicious actors.",
+   "why": "Active exploitation of edge infrastructure and AI security tools poses a significant risk of unauthorized access and system compromise.",
+   "action": "Update BIG-IP, NGINX Gateway Fabric, and AI security products to the latest patched versions immediately.",
    "confidence": "high"
   },
   {
@@ -436,7 +436,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj48H28WYrEKBb0bxDdo8zArSZx7yHVix4G8d-r8dIOc-fYXVt37XAbpxfuuH3v9rvMV4rq3_Jeg9hrnWfHT_qpgNAN_h30pDSFLOwnlFeOEgOwMmcdb_bd5Jn2v9UO_BKtOlFC7WD3sNLSqxiTn4_FIrTx-up2zNumkcFt0w_apJtQS1SlorHifmHEBFIk/s1600/paloalto-net.jpg",
    "published": "2026-12-11T10:42:05+00:00",
    "severity": "critical",
-   "heat": 66.16,
+   "heat": 52.99,
    "canada": true,
    "cves": [
     "CVE-2026-0342",
@@ -467,7 +467,7 @@
     }
    ],
    "abstract": "Palo Alto Networks has patched a critical SAML authentication flaw in PAN-OS, identified as CVE-2026-0342. This improper signature validation vulnerability is currently being exploited in the wild and has been added to CISA's Known Exploited Vulnerabilities catalog.",
-   "why": "Active exploitation of authentication bypass or DoS flaws in perimeter security appliances poses a significant risk to network integrity and access control.",
+   "why": "Active exploitation of authentication bypass or DoS vulnerabilities in perimeter security appliances poses a significant risk to network integrity and access control.",
    "action": "Update PAN-OS and Prisma Access to the latest patched versions immediately.",
    "confidence": "high"
   },
@@ -480,7 +480,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZoJhobYJQkVJXSqArpK25o5AlCHYMEJEKr46Y41tIa8nz-Y_1BOA7W3O2dfcoar9kfnbJDu0W0h7DEUV8Zfr5O8qemU4m1ATf4CW0gRkQHPxhGD4ZjbqowXz2oAHyC2-iHfdEIonwyAgCOJp8BLyy8TSA4OQ4u5KSwnlDDSfwKjiCmcMpttCV9WlfT2Td/s1600/cisco-email.jpg",
    "published": "2026-12-10T17:10:00+00:00",
    "severity": "critical",
-   "heat": 59.49,
+   "heat": 47.64,
    "canada": true,
    "cves": [
     "CVE-2026-131530"
@@ -515,8 +515,8 @@
     }
    ],
    "abstract": "Cisco has confirmed active exploitation of a critical code injection vulnerability in the Anti-Spam engine of its Secure Email Gateway. Unauthenticated remote attackers can leverage this flaw to execute arbitrary commands with root privileges by sending specially crafted emails to vulnerable appliances.",
-   "why": "This allows full system compromise via remote code execution, and attackers are already actively targeting the vulnerability in the wild.",
-   "action": "Update the Cisco Secure Email Gateway Anti-Spam engine to the latest patched version immediately.",
+   "why": "This vulnerability grants attackers full root-level control over email infrastructure, facilitating persistent access, data exfiltration, and potential lateral movement within the network.",
+   "action": "Update Cisco Secure Email Gateway to the latest patched version immediately.",
    "confidence": "high"
   },
   {
@@ -528,7 +528,7 @@
    "image": null,
    "published": "2026-12-11T12:37:07+00:00",
    "severity": "high",
-   "heat": 49.06,
+   "heat": 39.29,
    "canada": false,
    "cves": [
     "CVE-2024-12847"
@@ -544,8 +544,8 @@
     }
    ],
    "abstract": "A critical vulnerability in legacy Netgear routers, recently assigned CVE-2024-12847, is being actively exploited to deploy cryptocurrency miners. Despite the flaw existing for over a decade, it only received formal tracking in early 2025 due to ongoing exploitation in the wild.",
-   "why": "Unpatched, end-of-life networking hardware remains a primary entry point for botnets and unauthorized resource hijacking.",
-   "action": "Update router firmware or replace end-of-life networking hardware immediately.",
+   "why": "Unpatched legacy networking hardware remains a primary target for botnet operators and cryptojacking campaigns, posing significant risks to home and small office networks.",
+   "action": "Update your router firmware to the latest available version immediately.",
    "confidence": "high"
   },
   {
@@ -557,7 +557,7 @@
    "image": null,
    "published": "2026-12-10T18:16:11+00:00",
    "severity": "critical",
-   "heat": 48.75,
+   "heat": 39.04,
    "canada": true,
    "cves": [
     "CVE-2026-136858"
@@ -580,6 +580,35 @@
    "confidence": "high"
   },
   {
+   "id": "292fc8532a3172e1",
+   "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+   "link": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+   "kind": "tech",
+   "tier": "tech",
+   "image": null,
+   "published": "2026-12-14T00:31:21+00:00",
+   "severity": "medium",
+   "heat": 38.7,
+   "canada": false,
+   "cves": [
+    "CVE-2026-146431"
+   ],
+   "kev": [],
+   "epss": 0.011,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "Hacker News",
+     "site": "news.ycombinator.com",
+     "link": "https://nvd.nist.gov/vuln/detail/cve-2026-146431"
+    }
+   ],
+   "abstract": "A timing side-channel vulnerability in Dropbear SSH allows attackers to reconstruct ECDSA private keys. By measuring the time taken for cryptographic operations during the handshake, an adversary can extract sensitive key material, compromising the security of the encrypted connection.",
+   "why": "Private key exposure allows for unauthorized access, impersonation, and decryption of traffic, rendering the primary authentication mechanism for SSH entirely ineffective.",
+   "action": "Update Dropbear SSH to the latest patched version immediately.",
+   "confidence": "high"
+  },
+  {
    "id": "1108d4cb65c7c097",
    "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
    "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
@@ -588,7 +617,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnNnVZJAGcN8TOA2z18vNhSUL7IhvsGffXomrIfnVV-ZzgKhwK0vJcnr3KLMTqeaACorBdslPuzgivCImWgl0a2BJHpUOFr4hb9EaXPFDcAkP5i9wnAgfPYIb3yIN4AbuO4qRQi2uaVupLhlS5MMAUjIOkaj27ABfgyouQhFQ9pDH5GxbcfqVBciRcU23y/s1600/sharepoint-citrix.jpg",
    "published": "2026-12-11T13:15:00+00:00",
    "severity": "high",
-   "heat": 46.57,
+   "heat": 37.3,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -609,8 +638,8 @@
      "link": "https://www.infosecurity-magazine.com/news/china-hackers-exploit-microsoft/"
     }
    ],
-   "abstract": "The threat actor Plume Castle exploited a zero-day vulnerability in Microsoft SharePoint Server to conduct long-term espionage against organizations in North America and Europe. Google researchers identified these intrusions occurring two months prior to Microsoft releasing a security update for the flaw.",
-   "why": "This highlights the risk of sophisticated state-sponsored actors leveraging undisclosed vulnerabilities to maintain persistent access within enterprise environments.",
+   "abstract": "A Chinese espionage group identified as Plume Castle leveraged a zero-day vulnerability in Microsoft SharePoint Server to infiltrate organizations across North America and Europe. The threat actors maintained access for months before Microsoft released a security update to address the flaw.",
+   "why": "This highlights the persistent risk of sophisticated state-sponsored actors utilizing undisclosed vulnerabilities to conduct long-term intelligence gathering against enterprise infrastructure.",
    "action": "",
    "confidence": "high"
   },
@@ -623,7 +652,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJtjpJkItEOOfW_eIoZxHaHMo3JyUIb8XNeAJ5oGRn-pOVdr6x7GOiG0e_lcbYVEjxybKm9J5oXAZ5qxKlCHTdZ0prvzRDK_JYTHFMDOkeSzHNwnMsezPH3Ibqcthf5PC_IIyZ8tltlaScDckMl0gKCkW-zVT52afn14aGd4Zap-7mwkkOlhYp-pKj50O7/s1600/forti.jpg",
    "published": "2026-12-10T18:44:25+00:00",
    "severity": "critical",
-   "heat": 46.27,
+   "heat": 37.06,
    "canada": false,
    "cves": [
     "CVE-2026-147577"
@@ -642,9 +671,157 @@
      "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
     }
    ],
-   "abstract": "Fortinet has confirmed active exploitation of a critical authentication bypass vulnerability, CVE-2026-147577, affecting its FortiManager and FortiAnalyzer platforms. This flaw allows unauthenticated remote attackers to execute arbitrary code or commands via the administrative interface.",
-   "why": "The vulnerability carries a 9.6 CVSS score and is currently being leveraged by threat actors to compromise enterprise network management infrastructure.",
-   "action": "Apply the latest security patches provided by Fortinet immediately.",
+   "abstract": "Fortinet has confirmed active exploitation of a critical authentication bypass vulnerability, CVE-2026-147577, affecting FortiManager and FortiAnalyzer. The flaw allows unauthenticated remote attackers to execute arbitrary code or commands through the administrative interface, posing a severe risk to network infrastructure.",
+   "why": "This vulnerability grants unauthenticated access to centralized management platforms, providing attackers a direct path to compromise entire enterprise network environments.",
+   "action": "Apply the latest security patches for FortiManager and FortiAnalyzer immediately.",
+   "confidence": "high"
+  },
+  {
+   "id": "12d89a5bb6f319a7",
+   "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
+   "link": "https://isc.sans.edu/diary/rss/33620",
+   "kind": "security",
+   "tier": "advisory",
+   "image": null,
+   "published": "2026-12-14T02:00:02+00:00",
+   "severity": "medium",
+   "heat": 35.15,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "SANS ISC",
+     "site": "isc.sans.edu",
+     "link": "https://isc.sans.edu/diary/rss/33620"
+    },
+    {
+     "name": "SANS ISC",
+     "site": "isc.sans.edu",
+     "link": "https://isc.sans.edu/diary/rss/33606"
+    },
+    {
+     "name": "SANS ISC",
+     "site": "isc.sans.edu",
+     "link": "https://isc.sans.edu/diary/rss/33598"
+    }
+   ],
+   "abstract": "The SANS Internet Storm Center podcast for December 14th, 2026, provides a daily summary of current cybersecurity events and emerging threats. The episode covers recent technical developments and security observations relevant to network defenders and security practitioners.",
+   "why": "Staying informed on daily threat intelligence and operational trends is critical for identifying and mitigating emerging risks in enterprise environments.",
+   "action": "",
+   "confidence": "low"
+  },
+  {
+   "id": "81887e640ed78024",
+   "title": "What's the difference between malware, spyware and ransomware?",
+   "link": "https://www.engadget.com/2338989/malware-spyware-ransomware-differences/",
+   "kind": "tech",
+   "tier": "tech",
+   "image": "https://www.engadget.com/img/gallery/whats-the-difference-between-malware-spyware-and-ransomware/l-intro-1796716810.jpg",
+   "published": "2026-12-13T20:00:00+00:00",
+   "severity": "medium",
+   "heat": 34.01,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "Engadget",
+     "site": "engadget.com",
+     "link": "https://www.engadget.com/2338989/malware-spyware-ransomware-differences/"
+    }
+   ],
+   "abstract": "This article provides a foundational overview of common digital threats, distinguishing between the general category of malware and specific variants like spyware and ransomware. It includes guidance on identifying infections and performing remediation steps for compromised systems.",
+   "why": "Understanding threat classifications is essential for accurate incident response, risk assessment, and implementing effective defensive controls.",
+   "action": "",
+   "confidence": "high"
+  },
+  {
+   "id": "32293f17b78a9578",
+   "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+   "link": "https://isc.sans.edu/diary/rss/33618",
+   "kind": "security",
+   "tier": "advisory",
+   "image": null,
+   "published": "2026-12-13T15:02:32+00:00",
+   "severity": "medium",
+   "heat": 33.74,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "SANS ISC",
+     "site": "isc.sans.edu",
+     "link": "https://isc.sans.edu/diary/rss/33618"
+    }
+   ],
+   "abstract": "Security researchers are highlighting the rise of ARTEX, an AI-driven framework capable of automating the entire attack lifecycle. By orchestrating reconnaissance and exploitation without human input, this technology forces defenders to rethink how they detect and neutralize adaptive threats before they breach production environments.",
+   "why": "Automated, AI-orchestrated attack chains significantly reduce the time between initial reconnaissance and system compromise, rendering traditional static defenses less effective.",
+   "action": "",
+   "confidence": "high"
+  },
+  {
+   "id": "b44a9bacc2f2465c",
+   "title": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
+   "link": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+   "kind": "tech",
+   "tier": "tech",
+   "image": "https://image.theregister.com/?imageId=257741&width=800",
+   "published": "2026-12-13T22:22:10+00:00",
+   "severity": "medium",
+   "heat": 31.57,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [
+    "Azure",
+    "Microsoft"
+   ],
+   "sources": [
+    {
+     "name": "The Register",
+     "site": "theregister.com",
+     "link": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
+    }
+   ],
+   "abstract": "A faulty software update deployed by Microsoft triggered a widespread outage across Azure storage and several dependent cloud services. The disruption impacted multiple regions, though the company confirmed the incident resulted from internal configuration errors rather than malicious cyber activity.",
+   "why": "Cloud infrastructure instability disrupts business continuity and highlights the risks associated with centralized service dependencies.",
+   "action": "",
+   "confidence": "high"
+  },
+  {
+   "id": "56a924eb7a65c88e",
+   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPC6u4vOwsk9BhT2hvoh4709QHIc6_3io-JyRkAC2jgL2SgbXHGyzpOmmYV9e674P6GvMgKS5hY5bG3_j0TQkniuNxtSRUXvAMao0lLf_cYgRsVPU2Es62YgvqTdPO-F03UBXqmROOOHXo1XstJC5rznpR4U2B3Yg6gBGUWnJGakuu_8ExGgSOJczbMMdJ/s1600/chinese-nepal.jpg",
+   "published": "2026-12-13T06:14:43+00:00",
+   "severity": "medium",
+   "heat": 31.25,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "site": "thehackernews.com",
+     "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+    }
+   ],
+   "abstract": "The threat group StormBamboo is conducting spear-phishing operations against Tibetan organizations. By exploiting interest in the August 2026 Nepal-Tibet floods, attackers are distributing the Sliver post-exploitation framework to facilitate long-term cyber espionage and unauthorized system access.",
+   "why": "This campaign demonstrates how state-aligned actors weaponize regional humanitarian crises to deploy sophisticated, modular command-and-control implants against specific political targets.",
+   "action": "",
    "confidence": "high"
   },
   {
@@ -656,7 +833,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4opYCdqfXjieQEtLjsJBpvC2K29VypU6cZeFkbUh_vJ5cqsabKXmFOYcDcCaXsr35RkjsOCGNQkgqOiV0OvymK2J3BQamoIQPD8wvcGMjLmzNrJfj1qdztMH9gV_orHfkmd8L6LmnX-qZ2gJdn6zNOGCCmICfsAXEsq2o4JVr3EW-Yi37TwoeqgUNPYYR/s1600/citrix-flaws.png",
    "published": "2026-12-11T07:06:30+00:00",
    "severity": "medium",
-   "heat": 38.06,
+   "heat": 30.48,
    "canada": true,
    "cves": [
     "CVE-2026-141122",
@@ -686,9 +863,9 @@
      "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"
     }
    ],
-   "abstract": "Citrix released security updates for NetScaler ADC, Gateway, SVM, and Console, along with EPA and Secure Access clients. The patches address twelve vulnerabilities, including four critical flaws that could enable remote code execution, authentication bypass, privilege escalation, and denial-of-service attacks.",
-   "why": "NetScaler appliances are high-value targets for initial access; critical RCE and auth bypass flaws in edge infrastructure pose significant compromise risks.",
-   "action": "Update NetScaler ADC, Gateway, SVM, Console, and associated clients to the versions specified in the security bulletins.",
+   "abstract": "Citrix released security updates for NetScaler ADC, Gateway, SVM, and Console, alongside EPA and Secure Access clients. The patches address twelve vulnerabilities, including four critical flaws that could enable remote code execution, authentication bypass, privilege escalation, and denial-of-service attacks.",
+   "why": "NetScaler appliances are high-value targets for initial access; critical RCE and auth bypass vulnerabilities pose significant risks to perimeter security.",
+   "action": "Update NetScaler ADC, Gateway, SVM, Console, and associated clients to the latest patched versions immediately.",
    "confidence": "high"
   },
   {
@@ -700,7 +877,7 @@
    "image": "https://image.theregister.com/?imageId=5314340&width=800",
    "published": "2026-12-11T19:31:02+00:00",
    "severity": "high",
-   "heat": 38.0,
+   "heat": 30.43,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -715,8 +892,8 @@
      "link": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222"
     }
    ],
-   "abstract": "A severe zero-day vulnerability affecting Microsoft Internet Information Services is currently being exploited in the wild. Security researchers have characterized the flaw as exceptionally dangerous, noting active exploitation campaigns targeting the web server software.",
-   "why": "Unpatched IIS vulnerabilities provide attackers with direct entry points into enterprise infrastructure, often facilitating remote code execution and lateral movement.",
+   "abstract": "A critical zero-day vulnerability affecting Microsoft Internet Information Services is currently being exploited in the wild. Security researchers have characterized the flaw as exceptionally dangerous, though specific technical details regarding the exploit mechanism remain limited at this time.",
+   "why": "Unpatched IIS vulnerabilities provide attackers with direct entry points into web servers, facilitating potential data breaches and unauthorized remote code execution.",
    "action": "",
    "confidence": "medium"
   },
@@ -729,7 +906,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNHRRt27Z-yMlM0-hW4ADMrEfEL8kWTxRpqCcKrbo41rdmikNPBzCbc7lXodMo-HgfENbloFg8lMZDb7PwFu8_Kn-fXZerCOmLAT_DGenKfpnHrjyzetm9oUeSbwjt6WEoW6C-NIhVRkiW9zN9dAQZMHtqH0yt-kkeJ0Z7_WAjsLYpqjqsXnhMaoIVRqU/s1600/github-breach.jpg",
    "published": "2026-12-11T13:32:50+00:00",
    "severity": "medium",
-   "heat": 36.8,
+   "heat": 29.47,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -756,7 +933,7 @@
     }
    ],
    "abstract": "GitHub concluded its investigation into a May security breach, confirming that unauthorized actors accessed approximately 4,300 internal repositories. The stolen data includes business contact information and account details belonging to enterprise customers, who have since been notified of the exposure.",
-   "why": "Supply chain compromises involving major development platforms pose significant risks to downstream enterprise environments through potential credential or source code exposure.",
+   "why": "Supply chain compromises of developer platforms pose significant risks to downstream customers through potential credential theft and proprietary code exposure.",
    "action": "",
    "confidence": "high"
   },
@@ -769,7 +946,7 @@
    "image": null,
    "published": "2026-12-11T20:19:21+00:00",
    "severity": "medium",
-   "heat": 34.59,
+   "heat": 27.7,
    "canada": true,
    "cves": [
     "CVE-2026-127238",
@@ -779,10 +956,10 @@
    "kev": [],
    "epss": 0.029,
    "vendors": [
-    "Android",
     "Apache",
     "Github",
-    "Solarwinds"
+    "Solarwinds",
+    "Windows"
    ],
    "sources": [
     {
@@ -819,21 +996,11 @@
      "name": "Cyber Centre",
      "site": "cyber.gc.ca",
      "link": "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1245"
-    },
-    {
-     "name": "Cyber Centre",
-     "site": "cyber.gc.ca",
-     "link": "https://cyber.gc.ca/en/alerts-advisories/qualcomm-security-advisory-av26-1241"
-    },
-    {
-     "name": "Cyber Centre",
-     "site": "cyber.gc.ca",
-     "link": "https://cyber.gc.ca/en/alerts-advisories/android-security-advisory-december-2026-monthly-rollup-av26-1240"
     }
    ],
-   "abstract": "Multiple vendors have released security updates addressing critical vulnerabilities. Affected products include pgAdmin 4 (prior to 9.20), MongoDB Python Driver (4.20.2 and earlier), and SolarWinds Web Help Desk (2026.2.1 and earlier), which faces remote code execution and access control risks.",
-   "why": "These vulnerabilities expose database management tools and help desk infrastructure to unauthorized access and potential remote code execution.",
-   "action": "Update pgAdmin to 9.20, MongoDB Python Driver, and SolarWinds Web Help Desk to the latest versions.",
+   "abstract": "Multiple vendors have released security updates addressing critical flaws. SolarWinds Web Help Desk contains remote code execution and access control vulnerabilities, pgAdmin 4 versions before 9.20 are impacted by unspecified issues, and the MongoDB Python driver requires patching to fix an out-of-bounds read.",
+   "why": "These vulnerabilities expose critical infrastructure and database management tools to potential remote exploitation, unauthorized access, and memory corruption attacks.",
+   "action": "Update SolarWinds Web Help Desk, pgAdmin to 9.20, and the MongoDB Python driver to the latest versions.",
    "confidence": "high"
   },
   {
@@ -845,7 +1012,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIWHRolW6VYP-ASE7_1pX5zTQyBV2aJUtmoYZudzBBODqG1Y9Bk53Z23jiwKmXiP9UN_Ax_Lj6Ip1268nELmrbKNtWurMzW-TDS97NdfVciOVgIMYvqeRBZM7h_WwUT-37iZr1d5Ewozw7zQqvUeGQUTKvfbZwmqPopbnog7m-RzCtJHLFVpQ2K-i-T3Y/s1600/hash-corp.jpg",
    "published": "2026-12-12T10:53:27+00:00",
    "severity": "info",
-   "heat": 33.16,
+   "heat": 26.55,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -863,40 +1030,8 @@
      "link": "https://www.infosecurity-magazine.com/news/hashicorp-hcp-terraform-suspended/"
     }
    ],
-   "abstract": "HashiCorp has taken its HCP Terraform platform offline following unauthorized access to the service. The company confirmed that a limited number of customers were impacted by the breach and has initiated direct notifications to those affected while the investigation continues.",
+   "abstract": "HashiCorp has taken its HCP Terraform platform offline following unauthorized access. The company confirmed that a limited number of customers were impacted by the breach and has initiated direct notifications to those affected while the investigation continues.",
    "why": "Compromised infrastructure-as-code platforms can expose sensitive secrets, cloud credentials, and environment configurations, potentially leading to widespread downstream supply chain attacks.",
-   "action": "Review audit logs for unauthorized activity and rotate any secrets stored within HCP Terraform.",
-   "confidence": "high"
-  },
-  {
-   "id": "7576f24162a61003",
-   "title": "International Police Take Down Chaos Ransomware, Arrest 4",
-   "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-   "kind": "security",
-   "tier": "security",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt486b8a4a3c6780be/6b1c576a5d1fbe67bf6348a3/Handcuffs-Devonyu-Getty.jpg?width=720&quality=80&disable=upscale",
-   "published": "2026-12-11T21:13:30+00:00",
-   "severity": "medium",
-   "heat": 32.9,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "Dark Reading",
-     "site": "darkreading.com",
-     "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4"
-    },
-    {
-     "name": "SecurityWeek",
-     "site": "securityweek.com",
-     "link": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/"
-    }
-   ],
-   "abstract": "Law enforcement agencies in Ukraine have dismantled the infrastructure behind the Chaos ransomware operation. Authorities seized the group's Tor-based domains and successfully apprehended four individuals suspected of involvement in the cybercriminal enterprise.",
-   "why": "This takedown disrupts a known ransomware strain, though the group's history of re-emerging suggests the threat landscape remains dynamic.",
    "action": "",
    "confidence": "high"
   },
@@ -909,7 +1044,7 @@
    "image": null,
    "published": "2026-12-11T00:04:25+00:00",
    "severity": "high",
-   "heat": 32.59,
+   "heat": 26.1,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -924,9 +1059,9 @@
      "link": "https://isc.sans.edu/diary/rss/33602"
     }
    ],
-   "abstract": "A new malware sample identified as NemesiIIS was captured by SANS ISC honeypots. The discovery follows recent emergency security updates released by Microsoft, suggesting the malicious activity may be related to the vulnerabilities addressed in those patches.",
-   "why": "It indicates active exploitation attempts targeting systems that may not have applied the latest emergency Microsoft security updates.",
-   "action": "Apply the latest emergency Microsoft security patches immediately.",
+   "abstract": "A new strain of malware identified as NemesiIIS was captured by SANS ISC honeypots. The discovery follows recent emergency security updates released by Microsoft, suggesting the malicious activity may be targeting vulnerabilities addressed in the company's latest patch cycle.",
+   "why": "Early detection of new malware variants allows security teams to update detection signatures and monitor for indicators of compromise within their environments.",
+   "action": "",
    "confidence": "medium"
   },
   {
@@ -938,7 +1073,7 @@
    "image": null,
    "published": "2026-12-12T17:50:56+00:00",
    "severity": "medium",
-   "heat": 32.47,
+   "heat": 26.0,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -951,10 +1086,37 @@
      "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
     }
    ],
-   "abstract": "Developer Fenris Creations confirmed a security incident involving EVE Online that potentially links player in-game personas with their actual identities. The breach exposes sensitive user data, creating significant privacy risks for the game's community.",
-   "why": "Doxing risks for high-profile players and potential spear-phishing campaigns targeting users based on their known in-game assets and history.",
+   "abstract": "Developer Fenris Creations confirmed a security incident involving EVE Online that compromised user data. The breach enables unauthorized parties to correlate specific in-game personas with the actual real-world identities of players, posing significant privacy and doxxing risks to the gaming community.",
+   "why": "Linking pseudonymous accounts to real-world identities facilitates targeted harassment, social engineering, and potential physical security risks for high-profile or vulnerable users.",
    "action": "",
    "confidence": "high"
+  },
+  {
+   "id": "81d6ea07747ea20d",
+   "title": "Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks",
+   "link": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://image.theregister.com/?imageId=5316296&width=800",
+   "published": "2026-12-14T01:08:39+00:00",
+   "severity": "info",
+   "heat": 25.32,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "The Register Security",
+     "site": "theregister.com",
+     "link": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
    "id": "47cfcce55aebdc67",
@@ -965,7 +1127,7 @@
    "image": null,
    "published": "2026-12-10T14:35:33+00:00",
    "severity": "high",
-   "heat": 31.17,
+   "heat": 24.96,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -978,10 +1140,10 @@
      "link": "https://cert.europa.eu/publications/security-advisories/2026-025/"
     }
    ],
-   "abstract": "F5 disclosed a critical remote code execution vulnerability in BIG-IP Access Policy Manager instances utilizing VDI profiles. Unauthenticated attackers are actively exploiting this flaw in the wild to execute arbitrary code on vulnerable systems.",
-   "why": "This is a critical, actively exploited RCE vulnerability in an edge device, providing attackers with a direct path to internal network compromise.",
-   "action": "Apply the F5 engineering hotfix immediately and audit internet-facing APM instances for signs of unauthorized access.",
-   "confidence": "high"
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
    "id": "a998381d83f78eed",
@@ -992,7 +1154,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAszTB_IqzyfMVgHSOlR9ygU44T0cVQF1FfTxlisII3cdR5HBN9_Z5QY9FpRA5ZWKotKLXSbv4ewWiXE94ImiI6sTtQEfjCRtplDfMU8vNymWidJHN5xhD3lJe_DYQaDfd6i3PWbZNrAWr1AP128T_7aBoQNK8DuKN_MjgfQbsmdqKDlTjNGZc-VDEqGM/s1600/artex-iis.jpg",
    "published": "2026-12-12T10:10:06+00:00",
    "severity": "info",
-   "heat": 30.92,
+   "heat": 24.76,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1012,10 +1174,10 @@
      "link": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys"
     }
    ],
-   "abstract": "Threat actors are leveraging the ARTEX AI framework to automate the discovery of sensitive credentials, including machine keys and database passwords, on compromised ASP.NET servers. These activities persist even after initial exploitation, potentially allowing attackers to maintain access despite standard patching efforts.",
-   "why": "Automated post-exploitation discovery significantly accelerates data exfiltration and persistence, rendering traditional patching insufficient if backdoors or stolen credentials remain active.",
-   "action": "Audit server configurations for unauthorized persistence mechanisms and rotate all exposed machine keys and database credentials.",
-   "confidence": "high"
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
    "id": "db475f851375142c",
@@ -1026,7 +1188,7 @@
    "image": "https://image.theregister.com/?imageId=5316165&width=800",
    "published": "2026-12-11T15:48:14+00:00",
    "severity": "medium",
-   "heat": 30.52,
+   "heat": 24.44,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1044,10 +1206,66 @@
      "link": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143"
     }
    ],
-   "abstract": "Representative Jamie Raskin has accused FBI leadership of concealing a significant data breach involving the ShinyHunters hacking group. The incident reportedly compromised the personal information of over 100,000 individuals, marking the second major security failure disclosed within the agency this year.",
-   "why": "Government agencies remain high-value targets, and internal failures to disclose breaches undermine public trust and complicate incident response efforts.",
+   "abstract": "",
+   "why": "",
    "action": "",
-   "confidence": "medium"
+   "confidence": "low"
+  },
+  {
+   "id": "4d64bf9561c2cf8d",
+   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "kind": "security",
+   "tier": "security",
+   "image": null,
+   "published": "2026-12-13T15:00:00+00:00",
+   "severity": "info",
+   "heat": 23.59,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "TechCrunch Security",
+     "site": "techcrunch.com",
+     "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
+   "id": "ee9febba20f1564c",
+   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+   "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+   "kind": "security",
+   "tier": "security",
+   "image": null,
+   "published": "2026-12-13T15:26:13+00:00",
+   "severity": "info",
+   "heat": 23.51,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [
+    "Cloudflare"
+   ],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "site": "bleepingcomputer.com",
+     "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
    "id": "d2ceeede0576e6be",
@@ -1058,7 +1276,7 @@
    "image": "http://cms.therecord.media/uploads/passport_kit_formerly_convertkit_unsplash_5b58a920c0.jpg",
    "published": "2026-12-11T16:28:00+00:00",
    "severity": "medium",
-   "heat": 28.31,
+   "heat": 22.67,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1071,10 +1289,39 @@
      "link": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare"
     }
    ],
-   "abstract": "A security researcher successfully accessed the passport databases of six nations, exposing sensitive personal data belonging to high-profile individuals. The researcher publicly disclosed the flaws used to bypass authentication and retrieve restricted government documents.",
-   "why": "This highlights critical failures in government identity infrastructure and the potential for massive data exposure through insecure API endpoints.",
+   "abstract": "",
+   "why": "",
    "action": "",
-   "confidence": "high"
+   "confidence": "low"
+  },
+  {
+   "id": "bc6f88ee3a685571",
+   "title": "Is Amazon down or is it just your network? Here's how to check",
+   "link": "https://www.engadget.com/2339168/check-if-amazon-is-experiencing-issues/",
+   "kind": "tech",
+   "tier": "tech",
+   "image": "https://www.engadget.com/img/gallery/is-amazon-down-or-is-it-just-your-network-heres-how-to-check/l-intro-1796739618.jpg",
+   "published": "2026-12-13T21:45:00+00:00",
+   "severity": "info",
+   "heat": 22.53,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [
+    "Amazon"
+   ],
+   "sources": [
+    {
+     "name": "Engadget",
+     "site": "engadget.com",
+     "link": "https://www.engadget.com/2339168/check-if-amazon-is-experiencing-issues/"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
    "id": "5788999d8be2ccbc",
@@ -1085,7 +1332,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhN9cRaTx6vh_JP_bITu2uULVkXBLwy4Xb7a3ako_88v6p3hXJdGyFaI7o2WO8PmmIqjscywldQtvceCcNC8y24M1CWPDSXGA9K-1zZpWWCshN-FYm-fw59LSOSLoW6CJvVbjNsKjcCe9y1yBg57PtPFkueYQVdfwqtjaFIy2WPbkCYDoRXxQqcrAkhQ7I/s1600/pythin-json.jpg",
    "published": "2026-12-11T17:48:35+00:00",
    "severity": "info",
-   "heat": 28.12,
+   "heat": 22.52,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1105,10 +1352,37 @@
      "link": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"
     }
    ],
-   "abstract": "Researchers from OpenAI and Trail of Bits identified critical, unpatched vulnerabilities in the orjson Python library. These flaws allow attackers to execute arbitrary code, manipulate data parsing, and escalate privileges when processing untrusted JSON input.",
-   "why": "The library is widely used in high-performance Python applications, making it a significant supply chain risk for data processing pipelines.",
-   "action": "Monitor for and apply orjson security updates immediately upon release.",
-   "confidence": "high"
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
+   "id": "7a1aaebd3320a218",
+   "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+   "link": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+   "kind": "tech",
+   "tier": "tech",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308813126-500x500.jpg",
+   "published": "2026-12-13T12:05:14+00:00",
+   "severity": "info",
+   "heat": 22.33,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "Ars Technica",
+     "site": "arstechnica.com",
+     "link": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
    "id": "b639bf07d0081fe0",
@@ -1119,7 +1393,7 @@
    "image": null,
    "published": "2026-12-11T18:57:58+00:00",
    "severity": "medium",
-   "heat": 27.56,
+   "heat": 22.07,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1132,10 +1406,10 @@
      "link": "https://isc.sans.edu/diary/rss/33616"
     }
    ],
-   "abstract": "The SANS Internet Storm Center has downgraded its threat level to Green, indicating that the NemesIIS and IIS2Bleed vulnerabilities have reached a stable state. While these issues remain active, they no longer represent an escalating or immediate emergency for administrators.",
-   "why": "Security teams can shift from emergency response to standard maintenance for these specific IIS vulnerabilities.",
+   "abstract": "",
+   "why": "",
    "action": "",
-   "confidence": "high"
+   "confidence": "low"
   },
   {
    "id": "bee9ab83ba403439",
@@ -1146,7 +1420,7 @@
    "image": null,
    "published": "2026-12-11T12:00:14+00:00",
    "severity": "medium",
-   "heat": 27.39,
+   "heat": 21.94,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1159,10 +1433,10 @@
      "link": "https://isc.sans.edu/diary/rss/33608"
     }
    ],
-   "abstract": "Dr. Johannes Ullrich, the long-standing Director of the SANS Internet Storm Center, is retiring at the end of December 2026. His departure marks the end of a significant era for the organization and the broader cybersecurity community.",
-   "why": "The ISC is a critical resource for threat intelligence; leadership changes may impact the platform's operational focus and community influence.",
+   "abstract": "",
+   "why": "",
    "action": "",
-   "confidence": "high"
+   "confidence": "low"
   },
   {
    "id": "3dc86ab79ec490e7",
@@ -1173,7 +1447,7 @@
    "image": null,
    "published": "2026-12-11T17:09:20+00:00",
    "severity": "medium",
-   "heat": 27.29,
+   "heat": 21.86,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1186,10 +1460,10 @@
      "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/"
     }
    ],
-   "abstract": "German law enforcement authorities have dismantled the infrastructure associated with the Chaos ransomware operation. This action follows the earlier disruption of the BlackSuit group, with investigators confirming that the two ransomware entities were operationally linked.",
-   "why": "Understanding the connections between distinct ransomware brands helps security teams better map threat actor infrastructure and anticipate shifts in criminal tactics.",
+   "abstract": "",
+   "why": "",
    "action": "",
-   "confidence": "high"
+   "confidence": "low"
   },
   {
    "id": "e2abf1141dae7f55",
@@ -1200,7 +1474,7 @@
    "image": null,
    "published": "2026-12-11T13:37:02+00:00",
    "severity": "medium",
-   "heat": 27.13,
+   "heat": 21.73,
    "canada": true,
    "cves": [],
    "kev": [],
@@ -1216,10 +1490,10 @@
      "link": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1260"
     }
    ],
-   "abstract": "Microsoft has released security updates addressing vulnerabilities across multiple versions of Windows 10, Windows 11, and Windows Server. Administrators should review the specific build numbers provided in the advisory to ensure all affected systems are brought up to the latest patched versions.",
-   "why": "Unpatched Windows systems are primary targets for exploitation; applying these updates mitigates potential remote code execution or privilege escalation risks.",
-   "action": "Update Windows and Windows Server systems to the specified minimum build versions or higher.",
-   "confidence": "high"
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
    "id": "ee5320adac1c89b8",
@@ -1230,7 +1504,7 @@
    "image": null,
    "published": "2026-12-10T10:00:00+00:00",
    "severity": "high",
-   "heat": 26.78,
+   "heat": 21.45,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1243,52 +1517,10 @@
      "link": "https://www.infosecurity-magazine.com/news/ncsc-warning-critical-nemesiis/"
     }
    ],
-   "abstract": "A critical security vulnerability affecting the .NET Framework, identified as NemesIIS, is currently being actively exploited by malicious actors in real-world attacks.",
-   "why": "Exploitation of core framework vulnerabilities can lead to widespread remote code execution or system compromise across affected enterprise environments.",
+   "abstract": "",
+   "why": "",
    "action": "",
    "confidence": "low"
-  },
-  {
-   "id": "7553aa309634ed79",
-   "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-   "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-   "kind": "security",
-   "tier": "security",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMOr6jehw1pK_XX7qwVZsd0Vi2hEW5xCV26h0doz9OjyqmidNptrsqDGcIqsRJW2HK975kPdcg3YZFCwAzmZdkvDiOmBxKOeNZwoEBv5qcsrt31SYFeDjTfE803WHuTXUaVrOzDfvS6ChfjMBkTMe6UPL4Kp-Sv3r5_zMkyM42sy7VlXOGjjCLrVRryCcl/s1600/cobalt-popped.jpg",
-   "published": "2026-12-09T21:14:07+00:00",
-   "severity": "medium",
-   "heat": 26.49,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "site": "thehackernews.com",
-     "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
-    },
-    {
-     "name": "The Register Security",
-     "site": "theregister.com",
-     "link": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353"
-    },
-    {
-     "name": "Dark Reading",
-     "site": "darkreading.com",
-     "link": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack"
-    },
-    {
-     "name": "Infosecurity Magazine",
-     "site": "infosecurity-magazine.com",
-     "link": "https://www.infosecurity-magazine.com/news/cobalt-strike-returns-online-ai/"
-    }
-   ],
-   "abstract": "Fortra confirmed that a recent service disruption affecting Cobalt Strike, which forced the company to take download servers offline and revoke all active licenses, resulted from a cyberattack involving AI-driven tactics.",
-   "why": "The incident highlights the vulnerability of critical security tooling infrastructure to sophisticated, automated attacks that can disrupt global security operations.",
-   "action": "",
-   "confidence": "high"
   },
   {
    "id": "4de1312a6e4ea174",
@@ -1299,7 +1531,7 @@
    "image": null,
    "published": "2026-12-11T20:16:48+00:00",
    "severity": "medium",
-   "heat": 26.37,
+   "heat": 21.13,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1312,10 +1544,37 @@
      "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
     }
    ],
-   "abstract": "Ryanair confirmed that a security incident at its payment processing partner, APEXX, resulted in the unauthorized exposure of personal data belonging to roughly 500,000 customers. The airline is currently notifying affected individuals regarding the compromise of their payment-related information.",
-   "why": "Third-party vendor risk remains a critical attack vector, demonstrating how supply chain vulnerabilities can directly impact the security posture of downstream enterprise clients.",
+   "abstract": "",
+   "why": "",
    "action": "",
-   "confidence": "high"
+   "confidence": "low"
+  },
+  {
+   "id": "7576f24162a61003",
+   "title": "International Police Take Down Chaos Ransomware, Arrest 4",
+   "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt486b8a4a3c6780be/6b1c576a5d1fbe67bf6348a3/Handcuffs-Devonyu-Getty.jpg?width=720&quality=80&disable=upscale",
+   "published": "2026-12-11T21:13:30+00:00",
+   "severity": "medium",
+   "heat": 21.08,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "Dark Reading",
+     "site": "darkreading.com",
+     "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
    "id": "9c1670c01a95be81",
@@ -1326,7 +1585,7 @@
    "image": null,
    "published": "2026-12-10T12:00:00+00:00",
    "severity": "medium",
-   "heat": 26.16,
+   "heat": 20.95,
    "canada": false,
    "cves": [
     "CVE-2026-105819",
@@ -1346,10 +1605,10 @@
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05"
     }
    ],
-   "abstract": "Multiple critical vulnerabilities in Sunhillo Sureline versions prior to 9.1.5 allow unauthenticated attackers to execute arbitrary commands, access restricted directories, and exfiltrate data. These flaws include hard-coded credentials, path traversal, and command injection risks affecting transportation sector infrastructure.",
-   "why": "These high-severity flaws provide remote attackers full control over critical aviation surveillance equipment, posing significant risks to transportation system integrity.",
-   "action": "Update Sunhillo Sureline to version 9.1.5 or later immediately.",
-   "confidence": "high"
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
    "id": "8df47c6e1f14b2ae",
@@ -1360,7 +1619,7 @@
    "image": "http://cms.therecord.media/uploads/principal_sign_57c9b2d9d1.jpg",
    "published": "2026-12-11T21:02:00+00:00",
    "severity": "medium",
-   "heat": 26.05,
+   "heat": 20.87,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1373,10 +1632,40 @@
      "link": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers"
     }
    ],
-   "abstract": "Principal Financial Group has kept its customer-facing portals offline for over a week following a cyberattack detected on December 3. The company is currently working to restore access to retirement accounts for millions of affected users.",
-   "why": "Extended service outages at major financial institutions disrupt critical asset management and often indicate significant data integrity or availability compromises.",
+   "abstract": "",
+   "why": "",
    "action": "",
-   "confidence": "high"
+   "confidence": "low"
+  },
+  {
+   "id": "16825669975ff53c",
+   "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+   "kind": "security",
+   "tier": "advisory",
+   "image": null,
+   "published": "2026-12-10T12:00:00+00:00",
+   "severity": "medium",
+   "heat": 20.76,
+   "canada": false,
+   "cves": [
+    "CVE-2026-120992",
+    "CVE-2026-123004"
+   ],
+   "kev": [],
+   "epss": 0.013,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "CISA",
+     "site": "cisa.gov",
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
    "id": "5e6ed66deb37afcc",
@@ -1387,7 +1676,7 @@
    "image": null,
    "published": "2026-12-10T12:00:00+00:00",
    "severity": "medium",
-   "heat": 25.91,
+   "heat": 20.76,
    "canada": false,
    "cves": [
     "CVE-2026-129747",
@@ -1413,36 +1702,6 @@
    "confidence": "low"
   },
   {
-   "id": "16825669975ff53c",
-   "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
-   "kind": "security",
-   "tier": "advisory",
-   "image": null,
-   "published": "2026-12-10T12:00:00+00:00",
-   "severity": "medium",
-   "heat": 25.92,
-   "canada": false,
-   "cves": [
-    "CVE-2026-120992",
-    "CVE-2026-123004"
-   ],
-   "kev": [],
-   "epss": 0.013,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "CISA",
-     "site": "cisa.gov",
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
    "id": "3e6a960f865fa76a",
    "title": "Czech government shuts down IT systems to contain cyberattack",
    "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
@@ -1451,7 +1710,7 @@
    "image": null,
    "published": "2026-12-11T18:20:25+00:00",
    "severity": "medium",
-   "heat": 25.88,
+   "heat": 20.74,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1478,7 +1737,7 @@
    "image": null,
    "published": "2026-12-10T12:00:00+00:00",
    "severity": "medium",
-   "heat": 25.86,
+   "heat": 20.72,
    "canada": false,
    "cves": [
     "CVE-2026-126927",
@@ -1510,7 +1769,7 @@
    "image": null,
    "published": "2026-12-10T12:00:00+00:00",
    "severity": "medium",
-   "heat": 25.83,
+   "heat": 20.69,
    "canada": false,
    "cves": [
     "CVE-2026-142466"
@@ -1541,7 +1800,7 @@
    "image": null,
    "published": "2026-12-10T12:00:00+00:00",
    "severity": "medium",
-   "heat": 25.84,
+   "heat": 20.7,
    "canada": false,
    "cves": [
     "CVE-2026-130825",
@@ -1564,86 +1823,6 @@
    "confidence": "low"
   },
   {
-   "id": "ab5a942725c75eae",
-   "title": "Schneider Electric Oracle Java SE and OpenJDK",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
-   "kind": "security",
-   "tier": "advisory",
-   "image": null,
-   "published": "2026-12-08T12:00:00+00:00",
-   "severity": "high",
-   "heat": 25.48,
-   "canada": false,
-   "cves": [
-    "CVE-2026-113425",
-    "CVE-2026-114938",
-    "CVE-2026-121810",
-    "CVE-2026-123007",
-    "CVE-2026-123633",
-    "CVE-2026-123634"
-   ],
-   "kev": [],
-   "epss": 0.633,
-   "vendors": [
-    "Oracle"
-   ],
-   "sources": [
-    {
-     "name": "CISA",
-     "site": "cisa.gov",
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04"
-    },
-    {
-     "name": "CISA",
-     "site": "cisa.gov",
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07"
-    },
-    {
-     "name": "CISA",
-     "site": "cisa.gov",
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05"
-    },
-    {
-     "name": "CISA",
-     "site": "cisa.gov",
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "2a67482d8c89ecf2",
-   "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-   "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-   "kind": "security",
-   "tier": "security",
-   "image": null,
-   "published": "2026-12-10T23:15:51+00:00",
-   "severity": "medium",
-   "heat": 25.36,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [
-    "Fortinet"
-   ],
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "site": "bleepingcomputer.com",
-     "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
    "id": "b8d2019336fb97bc",
    "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
    "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
@@ -1652,7 +1831,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4dhElWlsI8S-oV7PwEsybVU0COLdQ0gVBDy8oyWXQXtCBpGhybSqIg6RAOv5GgPz7ReCaUceyYkFrZFT5jiVvLN53nRiMmCBrVT2c0HgCB6XXdsXC5kAAE4wvB6Dn7zpEFoRbTs_A1OC-DDo-SezT3oKy9L0cG2UZxMYtXcZ8ncQQykc5mtOnXe5Qurc/s1600/iphone-spyware.jpg",
    "published": "2026-12-11T07:19:57+00:00",
    "severity": "medium",
-   "heat": 24.83,
+   "heat": 19.89,
    "canada": true,
    "cves": [],
    "kev": [],
@@ -1679,7 +1858,7 @@
    "image": null,
    "published": "2026-12-11T07:04:46+00:00",
    "severity": "medium",
-   "heat": 24.77,
+   "heat": 19.84,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1706,7 +1885,7 @@
    "image": null,
    "published": "2026-12-12T15:16:54+00:00",
    "severity": "info",
-   "heat": 24.66,
+   "heat": 19.75,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1735,7 +1914,7 @@
    "image": "https://media.wired.com/photos/6b19cbf9ca618d1f3bf2decd/master/pass/Security_Exclusive-FlawsinPassportVisaandImmigratio-ezgif.com-video-to-gif-converter.gif",
    "published": "2026-12-11T11:00:59+00:00",
    "severity": "info",
-   "heat": 24.27,
+   "heat": 19.44,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1759,6 +1938,33 @@
    "confidence": "low"
   },
   {
+   "id": "3049ecb46af97488",
+   "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
+   "link": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
+   "kind": "security",
+   "tier": "security",
+   "image": null,
+   "published": "2026-12-11T12:15:28+00:00",
+   "severity": "medium",
+   "heat": 19.34,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "site": "securityweek.com",
+     "link": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
    "id": "2871dee3b19355ff",
    "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
    "link": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
@@ -1767,7 +1973,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGp3SpAEXgsgdjjfUaHLxKLfh2vE0Irquv4WGJ_xoBFoAVPryLJ9ZFZMxX0hptHkzN0SV8FW2KXPQ8EKLBooa7aGvee1yUX9e8o-j0JO58mmM445ibfuO9_cix2vmret4wF18mWFjvCUrzJ67qj2Z1aTXzhhn6pdipmyqJqkC0ofCeWLrjLtPfQO80xvnY/s1600/tday-dec.png",
    "published": "2026-12-10T18:07:02+00:00",
    "severity": "medium",
-   "heat": 24.13,
+   "heat": 19.33,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1796,7 +2002,7 @@
    "image": null,
    "published": "2026-12-11T15:25:18+00:00",
    "severity": "medium",
-   "heat": 23.78,
+   "heat": 19.05,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1815,33 +2021,6 @@
    "confidence": "low"
   },
   {
-   "id": "45b7d51f5c3cf2f8",
-   "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-   "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-   "kind": "security",
-   "tier": "security",
-   "image": null,
-   "published": "2026-12-12T14:10:19+00:00",
-   "severity": "info",
-   "heat": 23.7,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "site": "bleepingcomputer.com",
-     "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
    "id": "1221b6ac423178de",
    "title": "Researchers derailed AI cyberattacks with video games",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
@@ -1850,7 +2029,7 @@
    "image": null,
    "published": "2026-12-12T19:13:02+00:00",
    "severity": "info",
-   "heat": 23.7,
+   "heat": 18.99,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1871,6 +2050,33 @@
    "confidence": "low"
   },
   {
+   "id": "45b7d51f5c3cf2f8",
+   "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+   "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+   "kind": "security",
+   "tier": "security",
+   "image": null,
+   "published": "2026-12-12T14:10:19+00:00",
+   "severity": "info",
+   "heat": 18.99,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "site": "bleepingcomputer.com",
+     "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
    "id": "438868b7a10a763c",
    "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
    "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
@@ -1879,7 +2085,7 @@
    "image": "https://media.wired.com/photos/67925ac5052044c5d6f2eda1/master/pass/JENEASTERLY-DSC01886cl-3grn-4-2clcropsep.jpg",
    "published": "2026-12-12T13:00:00+00:00",
    "severity": "info",
-   "heat": 23.52,
+   "heat": 18.84,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1906,7 +2112,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPT7k8yS5OMgvCluVBPZJyngig97R_Z7IQBp7TV4i8pq1LoHTn9Sst6xjhFaZ8lqbCwiy8Ah3qoGB6RgSa-x1-clzr2LQXrRvuyBncnhVIGZ0d7aS0-oGKa3IVGI2zo4astoLdbOk1Zx7yaiwvm0gNmrZ7zG_ufNNT1HyhwNvRzAKBI29Y8UBOmruDiJA/s1600/windows-csharp.jpg",
    "published": "2026-12-12T09:44:28+00:00",
    "severity": "info",
-   "heat": 23.38,
+   "heat": 18.73,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1936,7 +2142,7 @@
    "image": null,
    "published": "2026-12-10T12:00:00+00:00",
    "severity": "medium",
-   "heat": 23.27,
+   "heat": 18.64,
    "canada": false,
    "cves": [
     "CVE-2026-125935"
@@ -1957,168 +2163,15 @@
    "confidence": "low"
   },
   {
-   "id": "ab18dea5b4d2c21a",
-   "title": "Fortinet security advisory (AV26-1256) – Update 1",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256",
-   "kind": "security",
-   "tier": "advisory",
+   "id": "42116994348513f6",
+   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+   "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+   "kind": "tech",
+   "tier": "tech",
    "image": null,
-   "published": "2026-12-10T18:27:30+00:00",
-   "severity": "medium",
-   "heat": 22.56,
-   "canada": true,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [
-    "Fortinet"
-   ],
-   "sources": [
-    {
-     "name": "Cyber Centre",
-     "site": "cyber.gc.ca",
-     "link": "https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "4939b7216228d009",
-   "title": "Avant Data Breach Impacts Close to 11 Million People",
-   "link": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
-   "kind": "security",
-   "tier": "security",
-   "image": null,
-   "published": "2026-12-11T11:54:55+00:00",
-   "severity": "medium",
-   "heat": 22.45,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "site": "securityweek.com",
-     "link": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "a1a2256693cab4e7",
-   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-   "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-   "kind": "security",
-   "tier": "security",
-   "image": null,
-   "published": "2026-12-09T00:42:14+00:00",
-   "severity": "high",
-   "heat": 22.21,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [
-    "Exchange",
-    "Microsoft",
-    "Windows"
-   ],
-   "sources": [
-    {
-     "name": "Krebs on Security",
-     "site": "krebsonsecurity.com",
-     "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "7aa071ff1ad1d5a2",
-   "title": "Atlassian security advisory (AV26-1258)",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/atlassian-security-advisory-av26-1258",
-   "kind": "security",
-   "tier": "advisory",
-   "image": null,
-   "published": "2026-12-10T15:35:23+00:00",
-   "severity": "medium",
-   "heat": 21.95,
-   "canada": true,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [
-    "Atlassian"
-   ],
-   "sources": [
-    {
-     "name": "Cyber Centre",
-     "site": "cyber.gc.ca",
-     "link": "https://cyber.gc.ca/en/alerts-advisories/atlassian-security-advisory-av26-1258"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "08837c445b2152c6",
-   "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
-   "link": "https://isc.sans.edu/diary/rss/33606",
-   "kind": "security",
-   "tier": "advisory",
-   "image": null,
-   "published": "2026-12-11T02:00:03+00:00",
-   "severity": "medium",
-   "heat": 21.93,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "SANS ISC",
-     "site": "isc.sans.edu",
-     "link": "https://isc.sans.edu/diary/rss/33606"
-    },
-    {
-     "name": "SANS ISC",
-     "site": "isc.sans.edu",
-     "link": "https://isc.sans.edu/diary/rss/33598"
-    },
-    {
-     "name": "SANS ISC",
-     "site": "isc.sans.edu",
-     "link": "https://isc.sans.edu/diary/rss/33590"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "7e09b95bc8f6c7dd",
-   "title": "Just Like Us: Baboons Love to Play Games on Touchscreens, Scientists Discover",
-   "link": "https://www.404media.co/just-like-us-baboons-love-to-play-games-on-touchscreens-scientists-discover/",
-   "kind": "security",
-   "tier": "security",
-   "image": null,
-   "published": "2026-12-12T12:00:00+00:00",
+   "published": "2026-12-12T21:18:38+00:00",
    "severity": "info",
-   "heat": 21.85,
+   "heat": 18.33,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -2126,121 +2179,9 @@
    "vendors": [],
    "sources": [
     {
-     "name": "404 Media",
-     "site": "404media.co",
-     "link": "https://www.404media.co/just-like-us-baboons-love-to-play-games-on-touchscreens-scientists-discover/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "eb9f99f2e292be02",
-   "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-   "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-   "kind": "security",
-   "tier": "security",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB0c1n3jza7Gj12G5r3LvSPBre5oa2CVFKTGzkEe7tDQuS7UsL5MNZgBqtm8NO4sOHS2X7QEF-Qm7SxsLS3rnVnHaMKzKS48C5kWrVzbWetJiVyBmlIFJayWiK_VeaZphL7jfJ7UOKjRq3yg3WCiSqNaO8SZpqlAQZx9je-q9eD2BvfVhroKo8i7t3DB3o/s1600/leger.png",
-   "published": "2026-12-12T11:48:35+00:00",
-   "severity": "info",
-   "heat": 21.81,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "site": "thehackernews.com",
-     "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "b274388757a09a59",
-   "title": "GitLab security advisory (AV26-1254)",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1254",
-   "kind": "security",
-   "tier": "advisory",
-   "image": null,
-   "published": "2026-12-10T14:36:21+00:00",
-   "severity": "medium",
-   "heat": 21.74,
-   "canada": true,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [
-    "Gitlab"
-   ],
-   "sources": [
-    {
-     "name": "Cyber Centre",
-     "site": "cyber.gc.ca",
-     "link": "https://cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1254"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "2c53f46bb35d5397",
-   "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
-   "link": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
-   "kind": "security",
-   "tier": "security",
-   "image": "http://cms.therecord.media/uploads/red_silk_927f94a0c5.jpg",
-   "published": "2026-12-11T18:55:00+00:00",
-   "severity": "info",
-   "heat": 21.49,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "The Record",
-     "site": "therecord.media",
-     "link": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "69d7bd5c165b96de",
-   "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-   "link": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-   "kind": "security",
-   "tier": "research",
-   "image": null,
-   "published": "2026-12-08T21:47:53+00:00",
-   "severity": "high",
-   "heat": 20.82,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [
-    "Microsoft"
-   ],
-   "sources": [
-    {
-     "name": "Cisco Talos",
-     "site": "blog.talosintelligence.com",
-     "link": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/"
+     "name": "Hacker News",
+     "site": "news.ycombinator.com",
+     "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
     }
    ],
    "abstract": "",
