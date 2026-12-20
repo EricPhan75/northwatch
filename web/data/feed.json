@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-19T17:28:41.977076+00:00",
+ "generated": "2026-12-20T17:35:34.408566+00:00",
  "counts": {
   "total": 60,
   "critical": 11,
   "high": 6,
-  "medium": 28,
-  "info": 15,
-  "canada": 14,
+  "medium": 26,
+  "info": 17,
+  "canada": 13,
   "kev": 11,
-  "security": 59,
-  "tech": 1
+  "security": 56,
+  "tech": 4
  },
  "sources": [
   {
@@ -221,7 +221,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1wku4uNlSdnjq802iR4T3QdaAru5PmduLCEgUYmxhhNXPIV-NMkn_loBn6_eCiBoBNgHJDEpZBBZTE7q80-bb9FnS2lrmR4OWvqwlbsPby4TwSbrDh03uUB20H7Y0nnktCnF0qSkGb1-DKh6rElIK4lEBAsXfrbYjjPQcgRwvPiQ0S_IYrY84h875t1mG/s1600/colab.jpg",
    "published": "2026-12-18T20:34:47+00:00",
    "severity": "critical",
-   "heat": 96.94,
+   "heat": 76.83,
    "canada": true,
    "cves": [
     "CVE-2022-0342",
@@ -234,9 +234,7 @@
     "CVE-2024-38474",
     "CVE-2025-4123",
     "CVE-2025-4388",
-    "CVE-2026-123903",
     "CVE-2026-133146",
-    "CVE-2026-142119",
     "CVE-2026-146857",
     "CVE-2026-146859",
     "CVE-2026-146868",
@@ -261,9 +259,7 @@
     "CVE-2024-38474",
     "CVE-2025-4123",
     "CVE-2025-4388",
-    "CVE-2026-123903",
     "CVE-2026-133146",
-    "CVE-2026-142119",
     "CVE-2026-146857",
     "CVE-2026-146859",
     "CVE-2026-146868",
@@ -281,8 +277,8 @@
    "vendors": [
     "Apache",
     "Apple",
-    "Google",
-    "Vmware"
+    "Fortinet",
+    "Google"
    ],
    "sources": [
     {
@@ -301,14 +297,14 @@
      "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
     },
     {
-     "name": "CISA",
-     "site": "cisa.gov",
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+     "name": "Cyber Centre",
+     "site": "cyber.gc.ca",
+     "link": "https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227"
     },
     {
      "name": "Cyber Centre",
      "site": "cyber.gc.ca",
-     "link": "https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227"
+     "link": "https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256"
     },
     {
      "name": "The Hacker News",
@@ -316,9 +312,9 @@
      "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
     }
    ],
-   "abstract": "Mitel has confirmed active exploitation of multiple vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance. CISA has added several of these flaws, including command injection and SQL injection vulnerabilities, to its Known Exploited Vulnerabilities catalog.",
-   "why": "These vulnerabilities are currently being exploited in the wild, posing a high risk of unauthorized access or system compromise.",
-   "action": "Update MiCollab to 10.3 HF1 or later and apply Mitel's latest hardening scripts immediately.",
+   "abstract": "Mitel has confirmed active exploitation of multiple vulnerabilities affecting MiCollab and MiVoice Business Solution Virtual Instance. CISA has added several of these flaws, including command injection and SQL injection vulnerabilities, to its Known Exploited Vulnerabilities catalog.",
+   "why": "These vulnerabilities allow for remote code execution and system compromise, posing a critical risk to enterprise communication infrastructure.",
+   "action": "Update MiCollab to 10.3 HF1 (10.3.0.105) and apply the latest Mitel hardening scripts immediately.",
    "confidence": "high"
   },
   {
@@ -330,7 +326,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEje9dG3vBGZAxqVueqx_a6oZ76LViPwb8Qg7CsqpG8TGLTKqAXSeaV3AV9FOPnkFErBW_bnZhyqidHQfrxl11XaWCmBO1a_f1B0CyQ0CVi_tcOvkKMvN-J4Hvh5TuBYl2G28jJ_2ud4LDWuhYFMwcTEchWah0tID9kPrLNVAuWEBvBI5RgNDQutrqtfq4E/s1600/Barracuda.jpg",
    "published": "2026-12-18T11:24:48+00:00",
    "severity": "critical",
-   "heat": 78.3,
+   "heat": 62.05,
    "canada": true,
    "cves": [
     "CVE-2026-151754"
@@ -362,9 +358,9 @@
      "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
     }
    ],
-   "abstract": "Barracuda has patched a critical command injection vulnerability, CVE-2026-151754, in its Email Security Gateway appliances. Attackers are actively exploiting this flaw to achieve root-level access, erase system logs, and establish persistent backdoors on compromised devices.",
-   "why": "This vulnerability allows unauthenticated remote code execution, granting attackers full control over email gateway infrastructure.",
-   "action": "Update Barracuda Email Security Gateway appliances to version 9.4.0.033 or later immediately.",
+   "abstract": "Barracuda has patched a critical command injection vulnerability in its Email Security Gateway appliances. Threat actors are actively exploiting this flaw to achieve root-level access, erase system logs, and establish persistent backdoors on compromised hardware.",
+   "why": "This vulnerability allows unauthenticated remote code execution, granting attackers full control over perimeter email infrastructure.",
+   "action": "Update Barracuda Email Security Gateway to version 9.4.0.033 or later immediately.",
    "confidence": "high"
   },
   {
@@ -376,7 +372,7 @@
    "image": "http://cms.therecord.media/uploads/hm_treasury_uk_8ea4a50221.jpg",
    "published": "2026-12-18T15:22:00+00:00",
    "severity": "critical",
-   "heat": 75.99,
+   "heat": 60.23,
    "canada": false,
    "cves": [
     "CVE-2017-10271"
@@ -395,21 +391,21 @@
      "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
     }
    ],
-   "abstract": "The UK's tax authority, HMRC, faced regulatory censure for failing to address a critical Oracle WebLogic vulnerability. This oversight left sensitive information belonging to millions of citizens exposed to potential exploitation for years without proper disclosure or remediation.",
-   "why": "Neglecting known, easily exploitable vulnerabilities in internet-facing infrastructure creates significant long-term risk for data exposure and unauthorized system access.",
-   "action": "Audit Oracle WebLogic deployments for CVE-2017-10271 and apply available patches immediately.",
+   "abstract": "The UK's tax authority, HMRC, faced regulatory censure for failing to address a critical, well-known vulnerability in Oracle WebLogic servers. This oversight left the personal information of millions of citizens exposed to potential exploitation for years without proper disclosure.",
+   "why": "It highlights the severe risks of failing to patch known vulnerabilities, leading to long-term data exposure and regulatory non-compliance.",
+   "action": "Audit Oracle WebLogic deployments for CVE-2017-10271 and apply all available security patches immediately.",
    "confidence": "high"
   },
   {
-   "id": "d8320cc8fccaf298",
-   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-   "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+   "id": "a1a8681a1a19c0a5",
+   "title": "Drupal security advisory (AV26-1276) – Update 1",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/drupal-security-advisory-av26-1276",
    "kind": "security",
-   "tier": "security",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge8to8zXeGoKdfrHHLWIioSRuXyY6DkgnFIzzZlXZatnsVqFecN9arXeTn03AWFEhn9dHY60Y9P8z96q4stK5Ceb7meWwf68-44mRbXoQPkwRoRx0ezCSSjDO0STiaIJ66OW-h3EuxxddEs2_Oydm9PBzIrR2LIlcFm9l57fghKLU9oYlyXSholVnxwr8/s1600/drupal-api.jpg",
+   "tier": "advisory",
+   "image": null,
    "published": "2026-12-18T11:04:15+00:00",
    "severity": "critical",
-   "heat": 74.21,
+   "heat": 55.08,
    "canada": true,
    "cves": [
     "CVE-2026-154269"
@@ -417,7 +413,7 @@
    "kev": [
     "CVE-2026-154269"
    ],
-   "epss": 0.016,
+   "epss": 0.017,
    "vendors": [
     "Anthropic"
    ],
@@ -428,18 +424,13 @@
      "link": "https://cyber.gc.ca/en/alerts-advisories/drupal-security-advisory-av26-1276"
     },
     {
-     "name": "The Hacker News",
-     "site": "thehackernews.com",
-     "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
-    },
-    {
      "name": "SecurityWeek",
      "site": "securityweek.com",
      "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
     }
    ],
-   "abstract": "A critical information disclosure vulnerability in Drupal's JSON:API module is currently being exploited in the wild. The flaw allows unauthenticated attackers to access restricted site data. CISA has added the vulnerability to its Known Exploited Vulnerabilities catalog.",
-   "why": "Active exploitation of a core module vulnerability poses a significant risk of unauthorized data exposure for Drupal-based web applications.",
+   "abstract": "Drupal core is vulnerable to an information disclosure flaw in its JSON:API module, identified as CVE-2026-154269. Unauthenticated attackers are actively exploiting this issue to access restricted data, leading CISA to add the vulnerability to its Known Exploited Vulnerabilities catalog.",
+   "why": "Active exploitation of a critical information disclosure vulnerability in a widely used CMS poses a significant risk to data confidentiality.",
    "action": "Update Drupal core to versions 10.6.24, 11.4.15, 11.5.1, or 12.0.1 immediately.",
    "confidence": "high"
   },
@@ -452,7 +443,7 @@
    "image": null,
    "published": "2026-12-18T20:29:38+00:00",
    "severity": "critical",
-   "heat": 69.07,
+   "heat": 54.74,
    "canada": true,
    "cves": [
     "CVE-2026-152070",
@@ -485,7 +476,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPJc81fzYeD-ugzaWDxjhbMFiuJ2wLTcL_GD7HnYWsJa_X1diFzdxM_tTQce6m9jZPBm51zZkPd7Qe4Nc0mjTaLaCZli3KiKacpwHkGIYyDeBShnReqcq_rkbanqxhBMq8Ik7uoQ2JosX9AgDAxmLLiUcIol3tR9PXtCtZRkN8KfQ8sApOQOaphqIBgek/s1600/cisco-score.jpg",
    "published": "2026-12-17T23:32:20+00:00",
    "severity": "critical",
-   "heat": 67.4,
+   "heat": 53.42,
    "canada": true,
    "cves": [
     "CVE-2026-131524"
@@ -515,7 +506,7 @@
     }
    ],
    "abstract": "Cisco has confirmed active exploitation of a critical, CVSS 10.0 vulnerability in its Secure Firewall ASA and FTD software. The flaw resides in the VPN web server component, enabling unauthenticated remote attackers to execute arbitrary code with root-level privileges.",
-   "why": "This vulnerability allows full system compromise without authentication, posing an immediate risk to perimeter security for organizations using Cisco VPN services.",
+   "why": "This critical remote code execution vulnerability allows full system compromise and is currently being leveraged by threat actors in the wild.",
    "action": "Update Cisco Secure Firewall ASA and FTD software to the latest patched versions immediately.",
    "confidence": "high"
   },
@@ -528,7 +519,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgadBeBfpJcI_A3-4oKb_nEPO5_l5w3Tn5rm4vo234lwCWjFbo0LD_YEpDFRA-LYgAWQkkW94HaTzZexeZ83uJEFnKyYjXUsX8C-IZAla1CSL6uS_Uv1HJ3DdRTdaPT-My7OHSpOGQ8ObZpt20NgmCARMyY_dsfIX-ruTK0C-BGCzHvBUWKYBtFL7LxFpBw/s1600/ping-drupal.jpg",
    "published": "2026-12-18T08:56:08+00:00",
    "severity": "critical",
-   "heat": 59.09,
+   "heat": 46.86,
    "canada": false,
    "cves": [
     "CVE-2026-133146"
@@ -536,7 +527,7 @@
    "kev": [
     "CVE-2026-133146"
    ],
-   "epss": 0.024,
+   "epss": 0.027,
    "vendors": [],
    "sources": [
     {
@@ -545,9 +536,9 @@
      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
     }
    ],
-   "abstract": "CISA has updated its Known Exploited Vulnerabilities catalog to include three critical security flaws affecting Ping Identity PingAM, Barracuda Email Security Gateway, and Drupal Core. These additions confirm that attackers are actively leveraging these specific vulnerabilities in real-world campaigns.",
-   "why": "Active exploitation of these products indicates they are high-value targets for initial access, requiring immediate prioritization of patching efforts.",
-   "action": "Patch PingAM, Barracuda ESG, and Drupal Core installations immediately.",
+   "abstract": "CISA has updated its Known Exploited Vulnerabilities catalog to include three critical security flaws currently being leveraged in the wild. The affected products include Ping Identity PingAM, Barracuda Email Security Gateway, and Drupal Core, with one vulnerability carrying a CVSS score of 9.5.",
+   "why": "Active exploitation of these vulnerabilities indicates they are high-priority targets for threat actors seeking initial access or remote code execution.",
+   "action": "Review CISA KEV catalog and patch PingAM, Barracuda ESG, and Drupal instances immediately.",
    "confidence": "high"
   },
   {
@@ -559,7 +550,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3fOj-YnV9sy8CJ8T8i8MyN-KRti0-PFMUxq2s9QA3_VKmsRHOabRgrn2ikkOE63E_5zSH-yBLukKVMbZDZ3khgjSbVBLBjZ12G1bSUGZ9wk_q0de6I_Z3NluLpiCZ7V_cozchu14TQ6gtfJSgrEnAGg08m4FHskAVihbVsLWMWzSO8I8-nkjwGt23wGu-/s1600/fortinet.jpg",
    "published": "2026-12-17T05:16:22+00:00",
    "severity": "critical",
-   "heat": 57.69,
+   "heat": 45.72,
    "canada": false,
    "cves": [
     "CVE-2026-142383"
@@ -583,9 +574,9 @@
      "link": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115"
     }
    ],
-   "abstract": "Attackers are actively exploiting a critical path traversal vulnerability in Fortinet's FortiWeb GUI. The flaw allows unauthenticated remote actors to bypass security controls and execute administrative commands, with evidence suggesting backdoors may persist even after applying the vendor-provided patches.",
-   "why": "This high-severity flaw grants full administrative control, and the potential for persistent backdoors complicates remediation efforts beyond simple patching.",
-   "action": "Patch FortiWeb immediately and audit systems for unauthorized administrative accounts or persistent backdoors.",
+   "abstract": "Attackers are actively exploiting a critical path traversal vulnerability in Fortinet's FortiWeb GUI. The flaw allows unauthenticated remote actors to bypass security controls and execute administrative commands, with reports indicating that malicious backdoors may persist even after applying the vendor's official security patches.",
+   "why": "This vulnerability grants full administrative control to remote attackers and exhibits persistence mechanisms that complicate remediation efforts.",
+   "action": "Update FortiWeb to the latest patched version and audit systems for unauthorized administrative accounts.",
    "confidence": "high"
   },
   {
@@ -597,7 +588,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcJ8ypOYeo6lACE6nPmlJg-Y4CI51o3FsCUnKNppUcoLOIEvBxjCNkPi6ccGybwRi0tT26lotpHr1QFbqm74wtsYc7UeFfBQFk-08PgGKGthPOk0pBKFnbT0T8AAcfKpG0KBisueErFcu5TwKjZQoZ1cN6y01YYFZGq5OJDlbGlxTSXU7tpNpR4N64-IpP/s1600/servicenow-ai.jpg",
    "published": "2026-12-18T13:21:53+00:00",
    "severity": "high",
-   "heat": 55.0,
+   "heat": 43.59,
    "canada": true,
    "cves": [
     "CVE-2026-138442",
@@ -631,54 +622,9 @@
      "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
     }
    ],
-   "abstract": "ServiceNow has released patches for the AI Platform to address three vulnerabilities, including a critical sandbox escape flaw, CVE-2026-138442, which is currently being exploited in the wild. Separately, Broadcom issued updates for multiple VMware products to resolve thirteen vulnerabilities, including several critical remote code execution…",
+   "abstract": "ServiceNow has addressed three vulnerabilities in its AI Platform, including a critical sandbox escape flaw, CVE-2026-138442, which is currently being exploited in the wild. Separately, Broadcom issued patches for 13 vulnerabilities across various VMware products, several of which allow arbitrary code execution.",
    "why": "Active exploitation of a critical sandbox escape in ServiceNow poses a significant risk to enterprise infrastructure and data integrity.",
    "action": "Update ServiceNow AI Platform and VMware products to the latest available versions immediately.",
-   "confidence": "high"
-  },
-  {
-   "id": "803a3ef1aab7b332",
-   "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
-   "link": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
-   "kind": "security",
-   "tier": "security",
-   "image": "https://image.theregister.com/?imageId=5263225&width=800",
-   "published": "2026-12-16T18:28:33+00:00",
-   "severity": "critical",
-   "heat": 54.64,
-   "canada": true,
-   "cves": [
-    "CVE-2026-123903",
-    "CVE-2026-123910"
-   ],
-   "kev": [
-    "CVE-2026-123903"
-   ],
-   "epss": 0.856,
-   "vendors": [
-    "Fortinet",
-    "Vmware"
-   ],
-   "sources": [
-    {
-     "name": "Cyber Centre",
-     "site": "cyber.gc.ca",
-     "link": "https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256"
-    },
-    {
-     "name": "Cyber Centre",
-     "site": "cyber.gc.ca",
-     "link": "https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1203"
-    },
-    {
-     "name": "The Register Security",
-     "site": "theregister.com",
-     "link": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
-    }
-   ],
-   "abstract": "Fortinet and VMware have released updates addressing multiple critical vulnerabilities across their product lines. Notably, one Fortinet flaw is confirmed as actively exploited and has been added to CISA's Known Exploited Vulnerabilities catalog, while another is seeing active exploitation in the wild.",
-   "why": "These vulnerabilities are currently being exploited by threat actors, posing a significant risk of unauthorized access or system compromise to affected infrastructure.",
-   "action": "Patch Fortinet and VMware appliances immediately according to the latest vendor security advisories.",
    "confidence": "high"
   },
   {
@@ -690,7 +636,7 @@
    "image": null,
    "published": "2026-12-18T08:00:00+00:00",
    "severity": "high",
-   "heat": 53.62,
+   "heat": 42.49,
    "canada": false,
    "cves": [
     "CVE-2026-98432"
@@ -707,9 +653,48 @@
      "link": "https://projectzero.google/2026/12/linux-ip-concurrency.html"
     }
    ],
-   "abstract": "Researchers identified a method to trigger race conditions in the Linux kernel TCP stack by leveraging Receive-Side Scaling alongside IP fragmentation. This technique forces concurrent packet processing, potentially exposing vulnerabilities in how the kernel handles fragmented traffic for established TCP connections.",
-   "why": "This reveals a novel vector for exploiting kernel-level race conditions, complicating the security posture of high-performance network services.",
+   "abstract": "Researchers identified a new method to trigger a race condition in the Linux kernel's TCP stack. By leveraging Receive-Side Scaling alongside IP fragmentation, attackers can force concurrent packet processing, potentially exposing vulnerabilities previously associated only with Multipath TCP configurations.",
+   "why": "This reveals a broader attack surface for kernel-level race conditions, impacting the reliability and security of high-performance network processing in Linux environments.",
    "action": "",
+   "confidence": "high"
+  },
+  {
+   "id": "803a3ef1aab7b332",
+   "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+   "link": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://image.theregister.com/?imageId=5263225&width=800",
+   "published": "2026-12-16T14:41:48+00:00",
+   "severity": "critical",
+   "heat": 41.75,
+   "canada": true,
+   "cves": [
+    "CVE-2026-123903",
+    "CVE-2026-123910"
+   ],
+   "kev": [
+    "CVE-2026-123903"
+   ],
+   "epss": 0.856,
+   "vendors": [
+    "Vmware"
+   ],
+   "sources": [
+    {
+     "name": "Cyber Centre",
+     "site": "cyber.gc.ca",
+     "link": "https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1203"
+    },
+    {
+     "name": "The Register Security",
+     "site": "theregister.com",
+     "link": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
+    }
+   ],
+   "abstract": "VMware has issued updates for multiple vCenter versions to address critical vulnerabilities. One of these flaws, CVE-2026-123903, is officially confirmed as being actively exploited, while reports suggest CVE-2026-123910 is also currently under attack in the wild.",
+   "why": "Active exploitation of vCenter infrastructure poses a severe risk of unauthorized access and potential full system compromise for enterprise environments.",
+   "action": "Update vCenter instances to the latest patched versions immediately.",
    "confidence": "high"
   },
   {
@@ -721,7 +706,7 @@
    "image": null,
    "published": "2026-12-17T12:19:47+00:00",
    "severity": "critical",
-   "heat": 50.47,
+   "heat": 40.0,
    "canada": true,
    "cves": [
     "CVE-2026-58072",
@@ -742,8 +727,8 @@
      "link": "https://cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777"
     }
    ],
-   "abstract": "Veeam has addressed critical vulnerabilities in its ONE and Service Provider Console products. Both flaws are currently being actively exploited in the wild and have been added to CISA's Known Exploited Vulnerabilities catalog, necessitating immediate attention from administrators.",
-   "why": "These vulnerabilities are confirmed to be under active exploitation, posing a significant risk of unauthorized access or compromise to backup infrastructure.",
+   "abstract": "Veeam has addressed critical vulnerabilities in its ONE and Service Provider Console products. Both CVE-2026-58072 and CVE-2026-58073 are confirmed to be under active exploitation and have been added to CISA’s Known Exploited Vulnerabilities catalog.",
+   "why": "These flaws are actively being leveraged by threat actors to compromise backup infrastructure, which is a high-value target for ransomware operators.",
    "action": "Update Veeam ONE to version 13.1.0.7034 or later and Service Provider Console to 9.3.0.35057 Update 1.",
    "confidence": "high"
   },
@@ -756,7 +741,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRgiJ31s_mFRow_oefACK3zkL8DMPMtD9kkcgQnfRGXzIoE-B7Xls8CzWefpbnQdOkMjvJwfLBO7nJgqk_QgoJeZF_1cenZswlpuStQPq5YdDl2vi_FdWCZAbuO6CbKVATzbW3j5w_v3oahc1WSG0twk00J4jvgfyKkxxpdMhmMfskEJwIesiaaQq4fH4/s1600/1PASS.jpg",
    "published": "2026-12-18T14:31:09+00:00",
    "severity": "medium",
-   "heat": 46.54,
+   "heat": 36.89,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -787,49 +772,9 @@
      "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
     }
    ],
-   "abstract": "A 1Password developer was compromised via malware disguised as a job interview process. Attackers stole a GitHub CLI OAuth token, enabling unauthorized access to internal repositories and the exfiltration of customer data.",
-   "why": "It highlights the effectiveness of social engineering against developers and the risks associated with personal device usage for corporate access.",
+   "abstract": "A 1Password employee was compromised after downloading malware disguised as a job interview task. Attackers used the resulting access to steal a GitHub CLI OAuth token, enabling unauthorized data exfiltration and attempts to inject malicious code into the company's software repositories.",
+   "why": "This highlights the danger of social engineering targeting developers to bypass corporate authentication and compromise software supply chains.",
    "action": "",
-   "confidence": "high"
-  },
-  {
-   "id": "d0b6930b6246aa5a",
-   "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-   "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-   "kind": "security",
-   "tier": "security",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGpmyzpZyNcGiLDkBYMkaN6kEH9F7bV9PVlaW5qnR2uEbzAVM35yelmO4WLp3HLTXSQcP7WYtQ0F0FWClLQMJBTW3Seqgd2dnIw6CbAFF6UGeuLj8NR6TbhWi7QNhzAkdscYsqeHg_BXe8fHGr7RB5zW8Pz1MeKINdNSobhcv-v-wCz9ALAhX1QwWsDpQ/s1600/redis-breach.jpg",
-   "published": "2026-12-18T20:56:56+00:00",
-   "severity": "medium",
-   "heat": 42.2,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [
-    "Github",
-    "Linux"
-   ],
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "site": "thehackernews.com",
-     "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
-    },
-    {
-     "name": "Hacker News",
-     "site": "news.ycombinator.com",
-     "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"
-    },
-    {
-     "name": "Infosecurity Magazine",
-     "site": "infosecurity-magazine.com",
-     "link": "https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/"
-    }
-   ],
-   "abstract": "Attackers compromised two Redis employee GitHub accounts to inject malicious workflows into nine repositories. The unauthorized access allowed the intruders to extract secrets, including the private key used for signing official Linux software packages, and potentially access customer backup data.",
-   "why": "Compromised signing keys undermine the integrity of software supply chains, potentially allowing attackers to distribute malicious updates to downstream users.",
-   "action": "Verify the integrity of Redis packages and monitor for unauthorized build artifacts.",
    "confidence": "high"
   },
   {
@@ -841,7 +786,7 @@
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf5004f9252f1e292/6b256e54f200c919803a77de/peeking_over_the_edge_of_a_cliff-DNY59-GettyImages-158759380.jpg?width=720&quality=80&disable=upscale",
    "published": "2026-12-18T18:38:26+00:00",
    "severity": "high",
-   "heat": 41.55,
+   "heat": 32.93,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -856,9 +801,9 @@
      "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack"
     }
    ],
-   "abstract": "CISA has added critical vulnerabilities affecting Cisco and Barracuda edge hardware to its Known Exploited Vulnerabilities catalog. Threat actors are actively leveraging these flaws to compromise perimeter infrastructure, necessitating immediate remediation to prevent unauthorized network access.",
-   "why": "Active exploitation of edge devices provides attackers with a direct foothold into internal networks, bypassing traditional perimeter defenses.",
-   "action": "Apply vendor-supplied security patches to all affected Cisco and Barracuda edge devices immediately.",
+   "abstract": "CISA has added critical vulnerabilities affecting Cisco and Barracuda edge appliances to its Known Exploited Vulnerabilities catalog. Threat actors are actively leveraging these flaws to compromise perimeter infrastructure, necessitating immediate remediation to prevent unauthorized network access.",
+   "why": "Active exploitation of edge devices provides attackers with a direct foothold into corporate networks, bypassing traditional perimeter defenses.",
+   "action": "Patch or replace affected Cisco and Barracuda edge devices immediately.",
    "confidence": "high"
   },
   {
@@ -870,7 +815,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6C_sZ2CzzYizrj3pXzfsG56pdn_O9BNXwI8LtgFoCEuSK_lqoWII3akszeDsuZ4xD4L_O_Vr5Btw0xpiSPsEbdUhpPXVdpH640En2yV-0dVMKQpSCxkySJ_9G9WHQPygmhU6Y94oTZgBAqpu2S0NN0Ve1yl2NPD0RI5KMTgfpGTyHwQg8QLFosGDH5uzT/s1600/whm.jpg",
    "published": "2026-12-19T12:58:06+00:00",
    "severity": "info",
-   "heat": 40.11,
+   "heat": 31.79,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -895,9 +840,9 @@
      "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
     }
    ],
-   "abstract": "Acronis has confirmed active exploitation of two high-severity local privilege escalation vulnerabilities within its cPanel and WHM backup plugin for Linux. Attackers are leveraging these flaws to elevate access levels on compromised hosting servers.",
-   "why": "These vulnerabilities allow attackers with low-privileged access to escalate to higher permissions, potentially compromising the entire hosting environment.",
-   "action": "Update the Acronis Backup plugin for cPanel and WHM to version 1.9.3.1039 or later.",
+   "abstract": "Acronis has confirmed active exploitation of two high-severity local privilege escalation vulnerabilities within its cPanel and WHM backup plugin for Linux. Attackers are leveraging these flaws to elevate access from low-privileged accounts on compromised hosting servers.",
+   "why": "These vulnerabilities allow attackers to escalate privileges on hosting infrastructure, potentially leading to full server compromise and unauthorized access to sensitive backup data.",
+   "action": "Update the Acronis Backup plugin for cPanel and WHM to build 1.9.3.1039 or later.",
    "confidence": "high"
   },
   {
@@ -909,7 +854,7 @@
    "image": "http://cms.therecord.media/uploads/orlen_gas_station_pexels_merwak_raw_29e9335c01.jpg",
    "published": "2026-12-18T20:12:09+00:00",
    "severity": "medium",
-   "heat": 38.69,
+   "heat": 30.67,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -927,8 +872,8 @@
      "link": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
     }
    ],
-   "abstract": "Polish energy corporations Orlen and Tauron are managing the fallout from significant cyberattacks. Orlen experienced widespread operational disruptions at its European gas stations, while Tauron is currently investigating a potential data breach within its systems.",
-   "why": "Large-scale infrastructure providers are increasingly targeted, highlighting systemic risks to energy distribution and the potential for cascading operational failures.",
+   "abstract": "Polish energy companies Orlen and Tauron are managing significant cyber incidents. Orlen reported operational disruptions affecting its extensive network of European gas stations, while Tauron is currently investigating a potential data breach within its systems.",
+   "why": "Large-scale infrastructure providers are increasingly targeted, highlighting the risk of operational downtime and sensitive data exposure in the energy sector.",
    "action": "",
    "confidence": "high"
   },
@@ -941,13 +886,13 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcqHX1P09VevLqWKIONCkdJwc3Bf-TqlEAvOkLlFQdi4EFg1ql9nEZcKtoTwSrrMLO5rVRVE2Buu9GX7DzxIW9C7HHpIOyFn3PsUMwX_zKtzAR6KrSQ54M5ov1j-pr8iw0W_Q-q3Pb6Sd7sOCddc7q59se5NLFki-IN0Pn5k4QvgsopVyLFgSK3zPqt-x1/s1600/sonicwall-flaws.png",
    "published": "2026-12-18T09:16:32+00:00",
    "severity": "medium",
-   "heat": 38.47,
+   "heat": 30.6,
    "canada": false,
    "cves": [
     "CVE-2026-152654"
    ],
    "kev": [],
-   "epss": 0.009,
+   "epss": 0.019,
    "vendors": [
     "Sonicwall"
    ],
@@ -963,9 +908,9 @@
      "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
     }
    ],
-   "abstract": "SonicWall has disclosed a critical authentication bypass vulnerability, CVE-2026-152654, affecting the management API of its SMA 1000 Series appliances. The flaw carries a CVSS score of 9.8 and is reportedly being exploited by attackers in the wild.",
-   "why": "Unauthenticated access to management APIs allows remote attackers to compromise network security appliances, potentially leading to full system takeover and lateral movement.",
-   "action": "Apply the latest security patches for SonicWall SMA 1000 Series appliances immediately.",
+   "abstract": "SonicWall has issued patches for a critical authentication bypass vulnerability in its SMA 1000 Series appliances. The flaw, located in the management REST API, is reportedly being exploited by attackers in the wild to gain unauthorized access.",
+   "why": "Exploitation of management interfaces allows attackers to bypass authentication, potentially leading to full device compromise and lateral movement within the network.",
+   "action": "Update SonicWall SMA 1000 Series firmware to the latest version immediately.",
    "confidence": "high"
   },
   {
@@ -977,7 +922,7 @@
    "image": null,
    "published": "2026-12-18T19:01:14+00:00",
    "severity": "medium",
-   "heat": 37.9,
+   "heat": 30.04,
    "canada": true,
    "cves": [
     "CVE-2025-33021",
@@ -1028,16 +973,70 @@
      "name": "Cyber Centre",
      "site": "cyber.gc.ca",
      "link": "https://cyber.gc.ca/en/alerts-advisories/mozilla-security-advisory-av26-1268"
-    },
-    {
-     "name": "Cyber Centre",
-     "site": "cyber.gc.ca",
-     "link": "https://cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1265"
     }
    ],
-   "abstract": "SonicWall has released security patches for its SMA 1000 series appliances to address an authentication bypass vulnerability in the management API, and for its Email Security products to resolve multiple flaws within the Capture ATP console.",
-   "why": "Authentication bypass vulnerabilities in edge appliances provide attackers with direct, unauthorized access to administrative functions and internal network segments.",
-   "action": "Update SonicWall SMA 1000 series to 12.4.3-04052 and Email Security appliances to 10.0.37.8833.",
+   "abstract": "SonicWall has released security updates for its SMA 1000 series appliances to address an authentication bypass vulnerability in the management API. Additionally, patches are available for various Email Security models to fix multiple flaws within the Capture ATP console.",
+   "why": "Authentication bypass vulnerabilities in edge appliances allow unauthenticated attackers to gain administrative control over critical network infrastructure.",
+   "action": "Update SMA 1000 series to 12.4.3-04052 and Email Security appliances to 10.0.37.8833.",
+   "confidence": "high"
+  },
+  {
+   "id": "d01a38becf658f0f",
+   "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+   "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltecb7c262cbfa9b05/64f171cf2263b30895ad2627/race_car-James_Forrester-Alamy.jpg?width=720&quality=80&disable=upscale",
+   "published": "2026-12-18T20:11:56+00:00",
+   "severity": "medium",
+   "heat": 29.95,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "NCSC UK",
+     "site": "ncsc.gov.uk",
+     "link": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography"
+    },
+    {
+     "name": "Dark Reading",
+     "site": "darkreading.com",
+     "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans"
+    }
+   ],
+   "abstract": "Security executives are expediting transitions to post-quantum cryptographic standards due to emerging threats. Organizations are struggling to balance this urgent migration with the need to maintain operational stability and avoid breaking existing infrastructure during the complex transition process.",
+   "why": "Quantum computing advancements threaten current encryption standards, necessitating a long-term strategy to protect sensitive data against future decryption capabilities.",
+   "action": "",
+   "confidence": "high"
+  },
+  {
+   "id": "4c1e91f01a2ec832",
+   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "kind": "security",
+   "tier": "security",
+   "image": null,
+   "published": "2026-12-20T15:26:44+00:00",
+   "severity": "info",
+   "heat": 29.93,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "site": "bleepingcomputer.com",
+     "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
+    }
+   ],
+   "abstract": "A cybercriminal received a 100-month prison sentence for collaborating with Russian state-sponsored actors to infiltrate and sabotage American oil and gas infrastructure systems.",
+   "why": "This highlights the ongoing risk of state-aligned threat actors leveraging criminal proxies to target critical infrastructure and industrial control systems.",
+   "action": "",
    "confidence": "high"
   },
   {
@@ -1049,7 +1048,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9uSxZETlJKJ4XxQSsAbyIv5p9LBD_-Q3iB4kAzNlbUrhBRDHIhFwRRDNGY84Z2TwDWdpgfuM4SD3QnTwzfSH4kAt0lWcjW4txdffoyBbEX0PIllTIf5TJzgaIravdzyIHN2NLrU3g9Bz-Gvmj9DYyOYsm2iTWZxT-HIElJ3Aa_h4JTUeA0eHTWwvLT8fe/s1600/sap-flaw.jpg",
    "published": "2026-12-16T10:24:02+00:00",
    "severity": "critical",
-   "heat": 37.65,
+   "heat": 29.84,
    "canada": false,
    "cves": [
     "CVE-2026-120017"
@@ -1068,21 +1067,21 @@
      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
     }
    ],
-   "abstract": "Threat actors are actively exploiting a critical authentication bypass vulnerability in SAP NetWeaver AS ABAP and the ABAP Platform. Tracked as CVE-2026-120017, this flaw allows unauthenticated attackers to gain unauthorized access to sensitive system functions and privileged accounts.",
-   "why": "The vulnerability carries a maximum CVSS score of 10.0 and is currently being weaponized in the wild against enterprise environments.",
+   "abstract": "Threat actors are actively exploiting a critical authentication bypass vulnerability in SAP NetWeaver AS ABAP and the ABAP Platform. Tracked as CVE-2026-120017, this flaw allows unauthenticated attackers to compromise privileged accounts within affected SAP environments.",
+   "why": "The vulnerability carries a maximum CVSS score of 10.0 and is currently being leveraged in real-world attacks against enterprise systems.",
    "action": "Apply the latest security patches provided by SAP immediately.",
    "confidence": "high"
   },
   {
-   "id": "da5dc26b98a40bde",
-   "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
-   "link": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+   "id": "e31a255f46a91cf2",
+   "title": "Senate approves FISA renewal, sending it to Trump",
+   "link": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
    "kind": "security",
    "tier": "security",
-   "image": "http://cms.therecord.media/uploads/Screenshot_2026_12_18_at_11_22_20_9111280f93.png",
-   "published": "2026-12-18T11:26:00+00:00",
-   "severity": "medium",
-   "heat": 35.04,
+   "image": "http://cms.therecord.media/uploads/capitol_congress_a241a30d9b.jpg",
+   "published": "2026-12-20T16:43:00+00:00",
+   "severity": "info",
+   "heat": 27.22,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1092,16 +1091,11 @@
     {
      "name": "The Record",
      "site": "therecord.media",
-     "link": "https://therecord.media/british-brands-report-wave-of-christmas-breaches"
-    },
-    {
-     "name": "Infosecurity Magazine",
-     "site": "infosecurity-magazine.com",
-     "link": "https://www.infosecurity-magazine.com/news/retailers-cyber-incidents-christmas/"
+     "link": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump"
     }
    ],
-   "abstract": "Over twenty major UK retailers have reported security breaches within the last ten days. These incidents, which appear linked to shared technology service providers, have exposed sensitive customer information ranging from residential addresses to private medical prescription details.",
-   "why": "Supply chain vulnerabilities remain a critical risk, as a single compromised vendor can simultaneously impact multiple high-profile organizations.",
+   "abstract": "The U.S. Senate has passed the reauthorization of Section 702 of the Foreign Intelligence Surveillance Act. The legislation now moves to the President for a final signature, extending the government's authority to conduct warrantless surveillance on foreign targets.",
+   "why": "This law significantly impacts privacy and data collection practices, influencing how tech companies handle government requests for user information.",
    "action": "",
    "confidence": "high"
   },
@@ -1114,7 +1108,7 @@
    "image": null,
    "published": "2026-12-18T18:53:07+00:00",
    "severity": "medium",
-   "heat": 31.91,
+   "heat": 25.29,
    "canada": true,
    "cves": [],
    "kev": [],
@@ -1127,10 +1121,10 @@
      "link": "https://cyber.gc.ca/en/alerts-advisories/spring-security-advisory-av26-1288"
     }
    ],
-   "abstract": "Multiple Spring ecosystem components, including Spring AI, Data Elasticsearch, Data Integration, Data Framework, Cloud Commons, and LDAP, are affected by newly disclosed vulnerabilities. Administrators should review the official Spring security advisories to identify specific impacts and required version updates for their environments.",
-   "why": "Unpatched vulnerabilities in widely used Java frameworks can lead to remote code execution or data exposure in enterprise applications.",
-   "action": "Update affected Spring components to the latest patched versions listed in the official advisory.",
-   "confidence": "high"
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
    "id": "59b4dba18a1f665e",
@@ -1141,7 +1135,7 @@
    "image": null,
    "published": "2026-12-18T18:43:28+00:00",
    "severity": "medium",
-   "heat": 31.86,
+   "heat": 25.25,
    "canada": true,
    "cves": [],
    "kev": [],
@@ -1164,21 +1158,21 @@
      "link": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1271"
     }
    ],
-   "abstract": "Google has released security updates for the Chrome desktop browser across Windows, macOS, and Linux to address multiple vulnerabilities. Users are advised to update their installations to version 159.0.8154.112 or later to mitigate potential security risks.",
-   "why": "Unpatched browser vulnerabilities are primary vectors for remote code execution and system compromise.",
-   "action": "Update Chrome to version 159.0.8154.112 or higher.",
-   "confidence": "high"
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
-   "id": "f0c924e34cbdbc7f",
-   "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
-   "link": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+   "id": "9b26e0db57448aee",
+   "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+   "link": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
    "kind": "security",
    "tier": "security",
-   "image": "http://cms.therecord.media/uploads/david_trinks_Vvh_9ooe_EZ_0_unsplash_b2cf67bd03.jpg",
-   "published": "2026-12-18T14:20:00+00:00",
+   "image": "http://cms.therecord.media/uploads/kirsten_davies_billington_2026_aab4faaf40.jpg",
+   "published": "2026-12-20T16:22:00+00:00",
    "severity": "info",
-   "heat": 31.1,
+   "heat": 24.76,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1188,18 +1182,40 @@
     {
      "name": "The Record",
      "site": "therecord.media",
-     "link": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front"
-    },
-    {
-     "name": "Infosecurity Magazine",
-     "site": "infosecurity-magazine.com",
-     "link": "https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/"
+     "link": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns"
     }
    ],
-   "abstract": "The FBI identified a North Korean threat actor, TraderTraitor, using a fraudulent entity called CITA Lab to target blockchain developers. The group lures victims into fake job interviews and technical assessments to deploy malware onto their systems.",
-   "why": "This campaign demonstrates sophisticated social engineering tactics targeting technical staff to gain initial access to cryptocurrency organizations.",
+   "abstract": "",
+   "why": "",
    "action": "",
-   "confidence": "high"
+   "confidence": "low"
+  },
+  {
+   "id": "d8320cc8fccaf298",
+   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge8to8zXeGoKdfrHHLWIioSRuXyY6DkgnFIzzZlXZatnsVqFecN9arXeTn03AWFEhn9dHY60Y9P8z96q4stK5Ceb7meWwf68-44mRbXoQPkwRoRx0ezCSSjDO0STiaIJ66OW-h3EuxxddEs2_Oydm9PBzIrR2LIlcFm9l57fghKLU9oYlyXSholVnxwr8/s1600/drupal-api.jpg",
+   "published": "2026-12-17T07:14:15+00:00",
+   "severity": "high",
+   "heat": 24.69,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "site": "thehackernews.com",
+     "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
    "id": "3f7cfb7c7d371236",
@@ -1210,7 +1226,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP4onPvPKbVn75Lyv9xAyoRqoyUyKE6xdLH4Lx0iK6JUzKbQPzZ78oueCtxMJ2yvlyy842D908kIuE0rPmD2SLaE4DLKkDtTWvNLGVSG9Z_zhkX5teQq100RGlgnRjejw8CHCTu77ja7PLtURU3ITWdV8_GxLNxsngiyY4NwxPOkm8F5IaO4c0Ijms2-9e/s1600/click.jpg",
    "published": "2026-12-18T17:45:31+00:00",
    "severity": "medium",
-   "heat": 30.69,
+   "heat": 24.32,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1223,10 +1239,10 @@
      "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
     }
    ],
-   "abstract": "Attackers are distributing a new Rust-based backdoor, SUOMIRAT, through ClickFix social engineering campaigns. The malware is delivered via compromised WordPress sites and the KongTuke traffic distribution system, utilizing a loader that injects the agent directly into memory to evade detection.",
-   "why": "This campaign demonstrates evolving delivery techniques using browser-based social engineering to bypass security controls and deploy memory-resident payloads.",
+   "abstract": "",
+   "why": "",
    "action": "",
-   "confidence": "high"
+   "confidence": "low"
   },
   {
    "id": "9f5a42575fc3ec95",
@@ -1237,7 +1253,7 @@
    "image": null,
    "published": "2026-12-17T12:30:00+00:00",
    "severity": "high",
-   "heat": 30.66,
+   "heat": 24.3,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1252,10 +1268,10 @@
      "link": "https://www.infosecurity-magazine.com/news/google-gemini-titanium-ai-model/"
     }
    ],
-   "abstract": "Google introduced Gemini Titanium, a specialized AI model engineered for cybersecurity tasks. The company reports that the system has already identified more than 100 zero-day vulnerabilities within essential internet infrastructure.",
-   "why": "Automated vulnerability discovery at scale represents a significant shift in how defenders and attackers identify and exploit critical software weaknesses.",
+   "abstract": "",
+   "why": "",
    "action": "",
-   "confidence": "medium"
+   "confidence": "low"
   },
   {
    "id": "bb93fc4ee0883d89",
@@ -1266,7 +1282,7 @@
    "image": null,
    "published": "2026-12-18T13:56:34+00:00",
    "severity": "medium",
-   "heat": 30.52,
+   "heat": 24.19,
    "canada": true,
    "cves": [
     "CVE-2026-142106"
@@ -1303,10 +1319,10 @@
      "link": "https://cyber.gc.ca/en/alerts-advisories/apache-software-foundation-security-advisory-av26-1280"
     }
    ],
-   "abstract": "Node.js has released security updates to address a critical vulnerability impacting the JSON.parse function. Users should upgrade to version 26.15.1 or later to mitigate potential risks associated with this flaw.",
-   "why": "Critical vulnerabilities in core parsing functions can lead to remote code execution or denial of service attacks.",
-   "action": "Update Node.js to version 26.15.1 or newer.",
-   "confidence": "high"
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
    "id": "f2bf7c7ca86faf41",
@@ -1317,7 +1333,7 @@
    "image": null,
    "published": "2026-12-18T22:41:27+00:00",
    "severity": "medium",
-   "heat": 30.18,
+   "heat": 23.92,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1330,10 +1346,10 @@
      "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
     }
    ],
-   "abstract": "Quest Diagnostics reported a data breach impacting 2.45 million patients. The incident involved unauthorized access to systems, resulting in the exposure of sensitive personal and medical records belonging to individuals who utilized the company's laboratory services.",
-   "why": "Large-scale healthcare data leaks facilitate targeted phishing, medical identity theft, and long-term fraud risks for the affected patient population.",
+   "abstract": "",
+   "why": "",
    "action": "",
-   "confidence": "high"
+   "confidence": "low"
   },
   {
    "id": "7df030751b5ec488",
@@ -1344,7 +1360,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNMW-beVII0kTPHxj2akIKs61ym1efpm7LdG3nnn-2EXtRdM76IAvuwpzR0LQQU1k4dsPzLdZJ_nv4Vu-I6VeEbBibl5ZjFYzdzjYLY90Y8BryPPZJP3erA5NMLKR04VC4ePcPBfFqMtuPno5sY5ld4kh8GRzKFhvgeszob-odDUTf7AMx58xbXjluTVU/s1600/wechat-exploit.png",
    "published": "2026-12-17T22:02:00+00:00",
    "severity": "info",
-   "heat": 30.15,
+   "heat": 23.9,
    "canada": true,
    "cves": [],
    "kev": [],
@@ -1370,10 +1386,37 @@
      "link": "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501"
     }
    ],
-   "abstract": "Citizen Lab researchers identified a zero-click exploit targeting WeChat for Android, attributed to the spyware vendor Candiru. The vulnerability allowed remote code execution via a malicious friend request, requiring no user interaction beyond opening the application. Tencent addressed the security flaws last October.",
-   "why": "This incident highlights the evolving threat of commercial spyware vendors leveraging sophisticated exploit chains against widely used messaging platforms.",
+   "abstract": "",
+   "why": "",
    "action": "",
-   "confidence": "high"
+   "confidence": "low"
+  },
+  {
+   "id": "d79cdbe81e4a2a56",
+   "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+   "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+   "kind": "security",
+   "tier": "security",
+   "image": null,
+   "published": "2026-12-20T11:00:00+00:00",
+   "severity": "info",
+   "heat": 23.79,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "site": "securityweek.com",
+     "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
    "id": "dd53c142f6d7bf42",
@@ -1384,7 +1427,7 @@
    "image": null,
    "published": "2026-12-19T15:17:34+00:00",
    "severity": "info",
-   "heat": 29.92,
+   "heat": 23.72,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1397,39 +1440,10 @@
      "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
     }
    ],
-   "abstract": "Konami confirmed a security breach involving its Konami Style online store. Unauthorized access to legacy systems exposed personal information for approximately 2.24 million user accounts, with some records dating as far back as 2003.",
-   "why": "Large-scale exposure of historical user data increases the risk of credential stuffing and targeted phishing campaigns against long-term customers.",
+   "abstract": "",
+   "why": "",
    "action": "",
-   "confidence": "high"
-  },
-  {
-   "id": "6094a408a0c15d60",
-   "title": "Siemens Private Mendix Platform",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
-   "kind": "security",
-   "tier": "advisory",
-   "image": null,
-   "published": "2026-12-15T12:00:00+00:00",
-   "severity": "high",
-   "heat": 29.12,
-   "canada": false,
-   "cves": [
-    "CVE-2026-114938"
-   ],
-   "kev": [],
-   "epss": 0.727,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "CISA",
-     "site": "cisa.gov",
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09"
-    }
-   ],
-   "abstract": "Siemens Private Mendix Platform is vulnerable to a critical heap-based buffer overflow in its underlying OpenJDK HotSpot JVM. An unauthenticated remote attacker could exploit this flaw to corrupt memory or execute arbitrary code on affected systems.",
-   "why": "The vulnerability allows remote code execution, posing a significant risk to critical infrastructure environments where this platform is deployed.",
-   "action": "Update Siemens Private Mendix Platform to version 2.8.2 or later.",
-   "confidence": "high"
+   "confidence": "low"
   },
   {
    "id": "bb877131d17d087f",
@@ -1440,7 +1454,7 @@
    "image": null,
    "published": "2026-12-17T12:00:00+00:00",
    "severity": "medium",
-   "heat": 29.07,
+   "heat": 23.05,
    "canada": false,
    "cves": [
     "CVE-2026-147761"
@@ -1455,10 +1469,40 @@
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08"
     }
    ],
-   "abstract": "The Tozed Kangwei ZLT X300 and X300A 5G CPE routers contain a critical command injection vulnerability in the TR-069 client daemon. Attackers can exploit this flaw to execute arbitrary system commands by sending malicious input to the device.",
-   "why": "Remote code execution on network infrastructure devices allows attackers to intercept traffic, pivot into internal networks, or establish persistent backdoors.",
-   "action": "Update firmware to a version beyond V7.0.0.0 or restrict access to the TR-069 management interface.",
-   "confidence": "high"
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
+   "id": "414861fa06cf944b",
+   "title": "What is the meaning of a blue dot next to an Android text message?",
+   "link": "https://www.engadget.com/2345352/what-blue-dot-on-android-texts-means/",
+   "kind": "tech",
+   "tier": "tech",
+   "image": "https://www.engadget.com/img/gallery/what-is-the-meaning-of-a-blue-dot-next-to-an-android-text-message/l-intro-1796827204.jpg",
+   "published": "2026-12-20T13:15:00+00:00",
+   "severity": "info",
+   "heat": 22.97,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [
+    "Android",
+    "Google"
+   ],
+   "sources": [
+    {
+     "name": "Engadget",
+     "site": "engadget.com",
+     "link": "https://www.engadget.com/2345352/what-blue-dot-on-android-texts-means/"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
    "id": "0f2ed5b9666dd614",
@@ -1469,7 +1513,7 @@
    "image": null,
    "published": "2026-12-17T12:00:00+00:00",
    "severity": "medium",
-   "heat": 28.99,
+   "heat": 22.98,
    "canada": false,
    "cves": [
     "CVE-2026-144285"
@@ -1484,10 +1528,10 @@
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06"
     }
    ],
-   "abstract": "Netis Systems MW5360 routers running firmware version V1.0.1.7563 or earlier contain an undocumented, hidden function in the web management interface. This flaw allows unauthenticated remote attackers to execute arbitrary commands, gain administrative control, and disrupt network traffic.",
-   "why": "The vulnerability carries a critical CVSS score of 10, providing a direct path for remote attackers to compromise network infrastructure.",
-   "action": "Replace or decommission affected Netis MW5360 routers immediately.",
-   "confidence": "high"
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
    "id": "f55ad5cd998fa802",
@@ -1498,7 +1542,7 @@
    "image": null,
    "published": "2026-12-17T12:00:00+00:00",
    "severity": "medium",
-   "heat": 28.95,
+   "heat": 22.95,
    "canada": false,
    "cves": [
     "CVE-2026-147700"
@@ -1513,10 +1557,10 @@
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"
     }
    ],
-   "abstract": "The Lantronix EDS5000 device server firmware contains a vulnerability where the unauthenticated dsrcts_server service allows attackers to create or overwrite files with arbitrary content. This flaw stems from improper link resolution during file operations within the root-privileged service.",
-   "why": "Unauthenticated access to root-privileged file operations on critical infrastructure hardware enables remote code execution or system configuration tampering.",
-   "action": "Update EDS5000 firmware to version 2.3.0.1R1 or later.",
-   "confidence": "high"
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
    "id": "1dee270ca712a07d",
@@ -1527,7 +1571,7 @@
    "image": null,
    "published": "2026-12-17T12:00:00+00:00",
    "severity": "medium",
-   "heat": 28.95,
+   "heat": 22.95,
    "canada": false,
    "cves": [
     "CVE-2026-134905",
@@ -1543,10 +1587,10 @@
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07"
     }
    ],
-   "abstract": "Tenda HG15 AX1500 Wi-Fi VoIP ONT devices contain critical vulnerabilities involving hard-coded administrative credentials and hidden functionality. Exploitation allows unauthorized actors to achieve full administrative control, modify firewall configurations, and activate a root-level telnet service.",
-   "why": "These flaws provide trivial remote access to network infrastructure, potentially allowing attackers to intercept traffic or pivot into internal environments.",
-   "action": "Update Tenda HG15 firmware to a version beyond 4.0.0-260302.",
-   "confidence": "high"
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
    "id": "2953cf3dbc3396bf",
@@ -1557,7 +1601,7 @@
    "image": null,
    "published": "2026-12-17T12:00:00+00:00",
    "severity": "medium",
-   "heat": 28.94,
+   "heat": 22.94,
    "canada": false,
    "cves": [
     "CVE-2026-149932",
@@ -1577,10 +1621,10 @@
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09"
     }
    ],
-   "abstract": "Multiple critical vulnerabilities in Tycon Systems TPDIN-SC48-20 V3 firmware allow unauthorized relay control, credential theft, denial-of-service, and remote code execution. The flaws stem from hard-coded credentials, missing authentication, and improper cryptographic verification.",
-   "why": "These flaws impact critical infrastructure sectors and allow full device compromise, posing significant risks to operational technology environments.",
-   "action": "Update TPDIN-SC48-20 V3 switch board firmware to version 3.2.0 or later.",
-   "confidence": "high"
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
    "id": "ea5b4978a794cbec",
@@ -1591,7 +1635,7 @@
    "image": null,
    "published": "2026-12-17T12:00:00+00:00",
    "severity": "medium",
-   "heat": 28.93,
+   "heat": 22.93,
    "canada": false,
    "cves": [
     "CVE-2026-134590",
@@ -1621,39 +1665,10 @@
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
     }
    ],
-   "abstract": "Multiple critical vulnerabilities in the DPS Telecom NetGuardian832-G5, ranging from version 5.0B through 5.6I.0093, allow remote attackers to achieve full device compromise. Flaws include buffer overflows, authentication bypasses, and insecure credential storage, carrying a CVSS score of 9.8.",
-   "why": "These vulnerabilities provide attackers with complete control over critical infrastructure monitoring hardware, facilitating unauthorized access and potential network disruption.",
-   "action": "Update NetGuardian832-G5 firmware to a version beyond 5.6I.0093.",
-   "confidence": "high"
-  },
-  {
-   "id": "0b45e1f95ce7d1d2",
-   "title": "LPD-MAX LPD-503",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
-   "kind": "security",
-   "tier": "advisory",
-   "image": null,
-   "published": "2026-12-17T12:00:00+00:00",
-   "severity": "medium",
-   "heat": 28.94,
-   "canada": false,
-   "cves": [
-    "CVE-2026-123793"
-   ],
-   "kev": [],
-   "epss": 0.009,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "CISA",
-     "site": "cisa.gov",
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04"
-    }
-   ],
-   "abstract": "The LPD-MAX LPD-503 industrial device contains a critical vulnerability allowing unauthenticated attackers to access and alter network and Modbus configurations via its web interface. The manufacturer has not provided a fix or responded to coordination efforts regarding this flaw.",
-   "why": "Unprotected Modbus configurations in critical infrastructure environments pose significant risks of unauthorized process manipulation and operational disruption.",
+   "abstract": "",
+   "why": "",
    "action": "",
-   "confidence": "high"
+   "confidence": "low"
   },
   {
    "id": "58e0f1a22027ed87",
@@ -1664,7 +1679,7 @@
    "image": null,
    "published": "2026-12-17T12:00:00+00:00",
    "severity": "medium",
-   "heat": 28.93,
+   "heat": 22.93,
    "canada": false,
    "cves": [
     "CVE-2026-147536"
@@ -1679,10 +1694,39 @@
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
     }
    ],
-   "abstract": "Crebri Technologies ERP contains a critical vulnerability allowing unauthenticated attackers to intercept password reset tokens. This flaw enables full account takeover for any user. The vendor has not provided a patch or a plan to address this security defect.",
-   "why": "The lack of a fix for this critical authentication bypass leaves all deployments of this ERP software permanently exposed to account hijacking.",
+   "abstract": "",
+   "why": "",
    "action": "",
-   "confidence": "high"
+   "confidence": "low"
+  },
+  {
+   "id": "0b45e1f95ce7d1d2",
+   "title": "LPD-MAX LPD-503",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+   "kind": "security",
+   "tier": "advisory",
+   "image": null,
+   "published": "2026-12-17T12:00:00+00:00",
+   "severity": "medium",
+   "heat": 22.94,
+   "canada": false,
+   "cves": [
+    "CVE-2026-123793"
+   ],
+   "kev": [],
+   "epss": 0.009,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "CISA",
+     "site": "cisa.gov",
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
    "id": "5947cea23992d20f",
@@ -1693,7 +1737,7 @@
    "image": null,
    "published": "2026-12-17T12:00:00+00:00",
    "severity": "medium",
-   "heat": 28.9,
+   "heat": 22.91,
    "canada": false,
    "cves": [
     "CVE-2026-146833"
@@ -1708,10 +1752,10 @@
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03"
     }
    ],
-   "abstract": "Inductive Automation Ignition versions 8.3.0 through 8.3.10 contain an authorization flaw. Authenticated Vision client users can perform unauthorized database write operations, even if they lack the necessary permissions to access those specific database connections.",
-   "why": "This vulnerability allows unauthorized data modification within industrial control systems, potentially impacting critical infrastructure operations.",
-   "action": "Update Ignition Gateway to a version beyond 8.3.10.",
-   "confidence": "high"
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
    "id": "b361d2655869deac",
@@ -1722,7 +1766,7 @@
    "image": null,
    "published": "2026-12-17T12:00:00+00:00",
    "severity": "medium",
-   "heat": 28.88,
+   "heat": 22.9,
    "canada": false,
    "cves": [
     "CVE-2026-125131",
@@ -1738,10 +1782,10 @@
      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01"
     }
    ],
-   "abstract": "OFFIS DCMTK versions prior to 3.6.9 and 3.7.1 contain vulnerabilities involving out-of-bounds reads and improper resource management. Remote, unauthenticated attackers can exploit these flaws to trigger memory leaks or induce denial-of-service conditions within the DICOM toolkit.",
-   "why": "These vulnerabilities impact critical healthcare infrastructure, potentially disrupting medical imaging systems through resource exhaustion or memory corruption.",
-   "action": "Update OFFIS DCMTK to version 3.6.9 or 3.7.1 or later.",
-   "confidence": "high"
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
    "id": "cbc26c00e41a1c54",
@@ -1752,7 +1796,7 @@
    "image": null,
    "published": "2026-12-17T12:00:00+00:00",
    "severity": "medium",
-   "heat": 28.86,
+   "heat": 22.88,
    "canada": false,
    "cves": [
     "CVE-2026-155310",
@@ -1768,10 +1812,39 @@
      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02"
     }
    ],
-   "abstract": "Oxford Instruments Imaris Viewer versions 11.01 and earlier contain two vulnerabilities involving an uninitialized pointer and an out-of-bounds read. These flaws could allow a remote attacker to execute arbitrary code or access sensitive information if a user opens a malicious file.",
-   "why": "Arbitrary code execution in software used within healthcare environments poses significant risks to data integrity and system availability.",
-   "action": "Update to the latest version of Imaris Viewer immediately.",
-   "confidence": "high"
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
+   "id": "62b034af33f4d232",
+   "title": "DNS TXT Staging",
+   "link": "https://www.youtube.com/shorts/qgrZ2Em2sp8",
+   "kind": "tech",
+   "tier": "video",
+   "image": "https://i2.ytimg.com/vi/qgrZ2Em2sp8/hqdefault.jpg",
+   "published": "2026-12-20T17:02:48+00:00",
+   "severity": "info",
+   "heat": 22.13,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [
+    "Google"
+   ],
+   "sources": [
+    {
+     "name": "John Hammond",
+     "site": "youtube.com",
+     "link": "https://www.youtube.com/shorts/qgrZ2Em2sp8"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
    "id": "f595eb2636fcbbf5",
@@ -1782,7 +1855,7 @@
    "image": null,
    "published": "2026-12-19T15:26:32+00:00",
    "severity": "info",
-   "heat": 27.6,
+   "heat": 21.88,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1799,10 +1872,72 @@
      "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
     }
    ],
-   "abstract": "Malicious actors are hijacking GitHub issue threads for popular AI projects like Claude Code and OpenAI Codex. They post deceptive comments containing fake troubleshooting scripts that, when executed via PowerShell, infect developer systems with credential-stealing malware.",
-   "why": "Attackers are weaponizing trusted developer workflows to deliver payloads, bypassing traditional perimeter defenses by targeting the human element in open-source collaboration.",
-   "action": "Audit and restrict execution of untrusted PowerShell commands found in public repository issue trackers.",
-   "confidence": "high"
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
+   "id": "d0b6930b6246aa5a",
+   "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+   "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGpmyzpZyNcGiLDkBYMkaN6kEH9F7bV9PVlaW5qnR2uEbzAVM35yelmO4WLp3HLTXSQcP7WYtQ0F0FWClLQMJBTW3Seqgd2dnIw6CbAFF6UGeuLj8NR6TbhWi7QNhzAkdscYsqeHg_BXe8fHGr7RB5zW8Pz1MeKINdNSobhcv-v-wCz9ALAhX1QwWsDpQ/s1600/redis-breach.jpg",
+   "published": "2026-12-17T14:00:00+00:00",
+   "severity": "medium",
+   "heat": 21.77,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [
+    "Github",
+    "Linux"
+   ],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "site": "thehackernews.com",
+     "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
+    },
+    {
+     "name": "Infosecurity Magazine",
+     "site": "infosecurity-magazine.com",
+     "link": "https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
+   "id": "bf7e826993dd83fe",
+   "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+   "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+   "kind": "tech",
+   "tier": "tech",
+   "image": null,
+   "published": "2026-12-19T21:26:42+00:00",
+   "severity": "info",
+   "heat": 21.54,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "site": "techcrunch.com",
+     "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
    "id": "f23de44869f1aeda",
@@ -1813,7 +1948,7 @@
    "image": null,
    "published": "2026-12-18T10:20:40+00:00",
    "severity": "medium",
-   "heat": 26.79,
+   "heat": 21.24,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1826,10 +1961,10 @@
      "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
     }
    ],
-   "abstract": "Deloitte confirmed that a security breach occurring in September resulted in the unauthorized exfiltration of payroll records belonging to approximately 390,000 staff members.",
-   "why": "Large-scale exposure of sensitive payroll and personal identifiable information increases the risk of targeted phishing and identity theft against employees.",
+   "abstract": "",
+   "why": "",
    "action": "",
-   "confidence": "high"
+   "confidence": "low"
   },
   {
    "id": "8d286c5d2a39445b",
@@ -1840,7 +1975,7 @@
    "image": null,
    "published": "2026-12-16T03:00:29+00:00",
    "severity": "high",
-   "heat": 26.43,
+   "heat": 20.95,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1853,10 +1988,10 @@
      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
     }
    ],
-   "abstract": "Automated AI-driven attack platforms are accelerating cyber intrusions by identifying and exploiting long-standing security vulnerabilities. Rather than relying on novel zero-day exploits, attackers are successfully leveraging these tools to rapidly uncover and capitalize on existing technical debt and unpatched infrastructure.",
-   "why": "AI tools lower the barrier to entry for threat actors, enabling them to weaponize known weaknesses at scale and speed.",
+   "abstract": "",
+   "why": "",
    "action": "",
-   "confidence": "high"
+   "confidence": "low"
   },
   {
    "id": "45e0d3d1be6cfedd",
@@ -1867,7 +2002,7 @@
    "image": "https://media.wired.com/photos/6b25bd962bdb6e6f9d6ba7c1/master/pass/Kernel-Panic-Data-Exposure-Risk-Security.jpg",
    "published": "2026-12-19T13:00:00+00:00",
    "severity": "info",
-   "heat": 26.29,
+   "heat": 20.84,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1880,10 +2015,10 @@
      "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/"
     }
    ],
-   "abstract": "International authorities have launched investigations into systemic vulnerabilities within border control systems that exposed sensitive traveler data. Despite the severity of these leaks, government agencies have failed to inform impacted individuals regarding the potential compromise of their personal information.",
-   "why": "Widespread exposure of travel records creates significant risks for identity theft, surveillance, and targeted exploitation of high-profile or vulnerable individuals.",
+   "abstract": "",
+   "why": "",
    "action": "",
-   "confidence": "high"
+   "confidence": "low"
   },
   {
    "id": "231abe09ebeb70a0",
@@ -1894,7 +2029,7 @@
    "image": null,
    "published": "2026-12-18T01:04:20+00:00",
    "severity": "medium",
-   "heat": 25.92,
+   "heat": 20.55,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1921,7 +2056,7 @@
    "image": "https://i2.ytimg.com/vi/Yrqz8l8H77Q/hqdefault.jpg",
    "published": "2026-12-19T15:00:25+00:00",
    "severity": "info",
-   "heat": 25.63,
+   "heat": 20.32,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1960,7 +2095,7 @@
    "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/12_Cloud_cybersecurity_research_Overview_1920x900-4.jpg",
    "published": "2026-12-18T15:00:21+00:00",
    "severity": "medium",
-   "heat": 25.61,
+   "heat": 20.31,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1987,7 +2122,7 @@
    "image": null,
    "published": "2026-12-18T19:54:51+00:00",
    "severity": "info",
-   "heat": 25.47,
+   "heat": 20.2,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -2014,7 +2149,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMNIKsQhDTBTXvkjeRrwjB1ck4STFE_OFaTrIaBLU7aCP6LmUbb7F663JFcrjZQ4k8kQtqgHadsKnZHjrWo2GLeqrsRrgqanuXoFFTFSwsVEwNT7CHGoHeg6lGQbm_kxalhdK3XKZlGFtaI0S8VYPr4H_CD9el8QjfzqRZSP3fTqtMLUMNBYzQjkl_MIU/s1600/germany-malware.jpg",
    "published": "2026-12-17T17:32:37+00:00",
    "severity": "info",
-   "heat": 25.38,
+   "heat": 20.13,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -2048,7 +2183,7 @@
    "image": null,
    "published": "2026-12-18T03:05:10+00:00",
    "severity": "medium",
-   "heat": 24.77,
+   "heat": 19.64,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -2069,11 +2204,6 @@
      "name": "SANS ISC",
      "site": "isc.sans.edu",
      "link": "https://isc.sans.edu/diary/rss/33630"
-    },
-    {
-     "name": "SANS ISC",
-     "site": "isc.sans.edu",
-     "link": "https://isc.sans.edu/diary/rss/33624"
     }
    ],
    "abstract": "",
@@ -2090,7 +2220,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwoo4Wap-jwbcwy1IStNORHtrjfliSjkLrvdKoOZqfdkJCcMMbxAtjht0QEt5aD-3CUw2cKFgQEBGR6_UJ0ECE_K2mygff9o5wnkkaTnDz9jfM7lhGJ2dwfjHj3xP-L7TEESsFHNb7ighp6pICPDj66UMQeHl5hNmIVOgTJzFyHXQi8HUpidty6rS0w0E/s1600/muse-agen.png",
    "published": "2026-12-19T06:57:04+00:00",
    "severity": "info",
-   "heat": 24.71,
+   "heat": 19.59,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -2120,7 +2250,7 @@
    "image": null,
    "published": "2026-12-19T02:45:00+00:00",
    "severity": "info",
-   "heat": 24.6,
+   "heat": 19.5,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -2131,183 +2261,6 @@
      "name": "TechCrunch Security",
      "site": "techcrunch.com",
      "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "0626fba356de2718",
-   "title": "Dog and Human Behavior Come From the Same Genes, Scientists Discover",
-   "link": "https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/",
-   "kind": "security",
-   "tier": "security",
-   "image": null,
-   "published": "2026-12-19T12:00:00+00:00",
-   "severity": "info",
-   "heat": 24.43,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "404 Media",
-     "site": "404media.co",
-     "link": "https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "13cb8a387c28fb83",
-   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-   "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-   "kind": "security",
-   "tier": "security",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEnnE3VvH4Yt7-WCjIAVqwZ6T3Icwt2YtA_UTmLp-SSQZGBy2e8bpgphQNjvAvkKD2ILV1dlk2TEpthB24ONd1ubFVThhb_Gke2PV5EYHt0QN0_NjoNVf7YRw-cq75JaNuCA-l5qi2vlZ2CZOTCvCfu12Xf1SM0lDkh0z8LhhZz2RizHi9tqPZ-aPHDcU/s1600/usdept.jpg",
-   "published": "2026-12-17T15:34:00+00:00",
-   "severity": "info",
-   "heat": 24.41,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "site": "thehackernews.com",
-     "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
-    },
-    {
-     "name": "The Register Security",
-     "site": "theregister.com",
-     "link": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "6e2189de4b3e3205",
-   "title": "Never-before-seen cyberweapon used in US water system attacks",
-   "link": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
-   "kind": "security",
-   "tier": "security",
-   "image": "https://image.theregister.com/?imageId=5294407&width=800",
-   "published": "2026-12-19T10:39:00+00:00",
-   "severity": "info",
-   "heat": 24.39,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "The Register Security",
-     "site": "theregister.com",
-     "link": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "84af5212a824d861",
-   "title": "2026-029: Critical Vulnerability in Keycloak",
-   "link": "https://cert.europa.eu/publications/security-advisories/2026-029/",
-   "kind": "security",
-   "tier": "advisory",
-   "image": null,
-   "published": "2026-12-17T11:31:50+00:00",
-   "severity": "medium",
-   "heat": 24.3,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "CERT-EU",
-     "site": "cert.europa.eu",
-     "link": "https://cert.europa.eu/publications/security-advisories/2026-029/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "dd4a2b337bcf4ba6",
-   "title": "Microsoft security advisory – December 2026 monthly rollup (AV26-1243) – Update 2",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-december-2026-monthly-rollup-av26-1243",
-   "kind": "security",
-   "tier": "advisory",
-   "image": null,
-   "published": "2026-12-17T12:15:06+00:00",
-   "severity": "medium",
-   "heat": 24.23,
-   "canada": true,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [
-    "Android",
-    "Azure",
-    "Entra",
-    "Exchange"
-   ],
-   "sources": [
-    {
-     "name": "Cyber Centre",
-     "site": "cyber.gc.ca",
-     "link": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-december-2026-monthly-rollup-av26-1243"
-    },
-    {
-     "name": "Cyber Centre",
-     "site": "cyber.gc.ca",
-     "link": "https://cyber.gc.ca/en/alerts-advisories/sap-security-advisory-november-2026-monthly-rollup-av26-1137"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "c4a250f127c45188",
-   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
-   "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
-   "kind": "security",
-   "tier": "security",
-   "image": null,
-   "published": "2026-12-19T12:24:27+00:00",
-   "severity": "info",
-   "heat": 24.14,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "site": "securityweek.com",
-     "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/"
     }
    ],
    "abstract": "",
