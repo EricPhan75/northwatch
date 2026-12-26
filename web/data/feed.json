@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-25T19:14:23.272786+00:00",
+ "generated": "2026-12-26T17:55:32.536225+00:00",
  "counts": {
   "total": 60,
   "critical": 2,
-  "high": 6,
+  "high": 5,
   "medium": 24,
-  "info": 28,
-  "canada": 7,
+  "info": 29,
+  "canada": 5,
   "kev": 2,
   "security": 57,
   "tech": 3
@@ -221,7 +221,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiccndprJOyMDa3BrHE-Cs9_U9-k6j-BcCb8noZVao6gX0kzdOhBfi4TFTQYALxXlmSY9UxH5-QM1jvuPyQGWsYhi9pHJcrWRbXKRrI3F-facr8NsEbAwkvBj_Mhke88I11NOXjsZ5VI3u3LhntpLiuD-GSvvmG3AcKoTP9ZoSErIR6zWaEJKqG26KF3BRo/s1600/dv.jpg",
    "published": "2026-12-24T12:34:14+00:00",
    "severity": "critical",
-   "heat": 85.95,
+   "heat": 69.04,
    "canada": false,
    "cves": [
     "CVE-2026-125615",
@@ -270,8 +270,8 @@
      "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
     }
    ],
-   "abstract": "CISA has added six vulnerabilities affecting Quantum CatDV Server and Six Apart Movable Type to its Known Exploited Vulnerabilities catalog. These flaws, which include authentication bypass and command injection, are currently being actively exploited in the wild.",
-   "why": "These vulnerabilities allow attackers to gain administrative control or execute arbitrary commands, posing a high risk of system compromise.",
+   "abstract": "CISA has added six vulnerabilities affecting Quantum CatDV Server and Six Apart Movable Type to its Known Exploited Vulnerabilities catalog. These flaws, which include authentication bypass and command injection, are currently being leveraged by attackers in the wild.",
+   "why": "These vulnerabilities allow unauthorized administrative access and remote code execution, posing a critical risk to server integrity and data confidentiality.",
    "action": "Apply the latest security patches for Quantum CatDV Server and Six Apart Movable Type immediately.",
    "confidence": "high"
   },
@@ -284,7 +284,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz_wp6YBKMmPFAlc5eY-ARBE8WqhQZfFZbLPD79F-ICwpld3yoKvdQLNRiQViVNnacc-spyF9dgHw5S2iTuONAyDifHff5Svq6KYrcGpdov-dX3-HhafdHhg46LpVhwERN7eMPXHXqFVEBvC2mLuCUV0IwsAAyC8BvaoB0OYBK1AbE466nA032X4tlkb5O/s1600/papercut-hacks.jpg",
    "published": "2026-12-24T16:02:30+00:00",
    "severity": "high",
-   "heat": 52.6,
+   "heat": 42.25,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -305,8 +305,74 @@
     }
    ],
    "abstract": "PaperCut reports that attackers are leveraging AI-driven, multi-stage exploit chains to compromise internet-facing NG and MF print management servers. The company is currently investigating these zero-day vulnerabilities following intelligence provided by security researchers and Anthropic.",
-   "why": "Automated, AI-assisted exploitation of edge infrastructure significantly lowers the barrier for attackers to chain complex vulnerabilities and achieve remote code execution.",
-   "action": "Restrict access to PaperCut management interfaces to trusted internal networks immediately.",
+   "why": "Automated, AI-assisted exploitation of edge infrastructure significantly lowers the barrier for attackers to chain complex vulnerabilities into successful remote code execution.",
+   "action": "Restrict access to PaperCut management interfaces to internal networks and monitor for unauthorized server activity.",
+   "confidence": "high"
+  },
+  {
+   "id": "89c144aa7398d08f",
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinwm3y8LfpqK5yBdVrADlCuclNW6CMaQg_ThVBlHm4eMBPbGTuIcS7RPZGAVA3dGkWgGnYVsfC-u8YnBgorEJaY8enRkAuddQ88W0bdneXefLTA_bXqtevEIM2ira0MwjSK89ksAFxOWJpRSzKWQ2fTJAWuVm7Tav0n2HTSNuX7eW0ZMyoREYJhjqZ8Wk/s1600/COINBASE.jpg",
+   "published": "2026-12-26T15:32:34+00:00",
+   "severity": "info",
+   "heat": 38.59,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [
+    "Exchange"
+   ],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "site": "bleepingcomputer.com",
+     "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+    },
+    {
+     "name": "The Hacker News",
+     "site": "thehackernews.com",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+    }
+   ],
+   "abstract": "Coinbase confirmed that attackers exploited a deposit processing vulnerability on Christmas Day, resulting in the theft of corporate funds. The exchange stated that the flaw has been remediated and emphasized that customer accounts and assets remained secure throughout the incident.",
+   "why": "Exploits targeting core financial transaction logic pose significant risks to platform integrity and corporate liquidity, even when customer funds are isolated.",
+   "action": "",
+   "confidence": "high"
+  },
+  {
+   "id": "90da9cebf1c7fbfa",
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTelDWq9y4przbxE0Hw7powLII86BiEoAtNCkhy7eNEZ3VjeVB3tXHrSL98glQ3miIvvv8jyXM6mU9EMTrMmpKYBZLXXkrDjKeySOlBIC-dtabKtXGJVNdLoBgWfMTJKPT0sp99WICESP1d87anpzH8P33eRgzVA77yz_-T-L597YBLGX94T1kk8j2_w4J/s1600/1000132634.png",
+   "published": "2026-12-26T06:46:11+00:00",
+   "severity": "medium",
+   "heat": 38.34,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "site": "thehackernews.com",
+     "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+    },
+    {
+     "name": "Infosecurity Magazine",
+     "site": "infosecurity-magazine.com",
+     "link": "https://www.infosecurity-magazine.com/news/jscrambler-webrtc-card-skimmer/"
+    }
+   ],
+   "abstract": "Australian retailer Supré confirmed that a digital skimming attack compromised the payment information of over 32,000 customers. The malicious code operated on the checkout page for six weeks, utilizing WebRTC to exfiltrate data while bypassing standard network logging and security policies.",
+   "why": "The use of WebRTC for data exfiltration demonstrates an evolving technique to evade traditional web security controls and monitoring tools.",
+   "action": "",
    "confidence": "high"
   },
   {
@@ -318,7 +384,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1600/apple-iphone.jpg",
    "published": "2026-12-22T19:30:48+00:00",
    "severity": "critical",
-   "heat": 46.84,
+   "heat": 37.64,
    "canada": true,
    "cves": [
     "CVE-2026-138442",
@@ -328,7 +394,7 @@
     "CVE-2026-138442",
     "CVE-2026-145459"
    ],
-   "epss": 0.031,
+   "epss": 0.033,
    "vendors": [
     "Apple"
    ],
@@ -349,21 +415,61 @@
      "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
     }
    ],
-   "abstract": "CISA has added two actively exploited vulnerabilities to its KEV catalog: a flaw in the ServiceNow AI Platform and a critical MobileBackup issue in Apple products, including iOS, macOS, and Safari, which enables arbitrary code execution via malicious SQLite databases.",
+   "abstract": "CISA has added two critical vulnerabilities to its Known Exploited Vulnerabilities catalog: a flaw in the ServiceNow AI platform and a remote code execution vulnerability in Apple's MobileBackup component, which affects a wide range of iOS, macOS, and related Apple software versions.",
    "why": "Both vulnerabilities are confirmed to be under active exploitation, posing a significant risk of unauthorized access or code execution in enterprise and consumer environments.",
    "action": "Update ServiceNow instances and all Apple devices to the latest available security patches immediately.",
    "confidence": "high"
   },
   {
-   "id": "0bdc250ceaea2aed",
-   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-   "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "id": "f0878969f46e93cc",
+   "title": "Grafana security advisory (AV26-1303)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1303",
+   "kind": "security",
+   "tier": "advisory",
+   "image": null,
+   "published": "2026-12-24T15:39:41+00:00",
+   "severity": "high",
+   "heat": 35.79,
+   "canada": true,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [
+    "Linux",
+    "Windows"
+   ],
+   "sources": [
+    {
+     "name": "Cyber Centre",
+     "site": "cyber.gc.ca",
+     "link": "https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1303"
+    },
+    {
+     "name": "Cyber Centre",
+     "site": "cyber.gc.ca",
+     "link": "https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1297"
+    },
+    {
+     "name": "Cyber Centre",
+     "site": "cyber.gc.ca",
+     "link": "https://cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293"
+    }
+   ],
+   "abstract": "Multiple security advisories have been issued for Grafana, TeamViewer, and Trellix HX. Notably, Trellix HX appliances are currently facing active exploitation in the wild, while Grafana faces a remote code execution risk stemming from memory corruption within its SQL expressions feature.",
+   "why": "Active exploitation of Trellix HX and potential RCE in Grafana pose significant risks to infrastructure integrity and data confidentiality.",
+   "action": "Update Grafana, TeamViewer, and Trellix HX to the latest patched versions immediately.",
+   "confidence": "high"
+  },
+  {
+   "id": "ada30f1d438aafba",
+   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
    "kind": "security",
    "tier": "security",
    "image": null,
-   "published": "2026-12-25T11:12:12+00:00",
+   "published": "2026-12-26T16:49:38+00:00",
    "severity": "medium",
-   "heat": 43.98,
+   "heat": 35.78,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -373,16 +479,11 @@
     {
      "name": "BleepingComputer",
      "site": "bleepingcomputer.com",
-     "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
-    },
-    {
-     "name": "Hacker News",
-     "site": "news.ycombinator.com",
-     "link": "https://japan.kfc.co.jp/news_release/8208"
+     "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
     }
    ],
-   "abstract": "KFC Japan confirmed a data breach involving a third-party analytics provider, potentially compromising the personal details of approximately 17.45 million mobile application users. The unauthorized access originated through the external service rather than KFC's internal infrastructure.",
-   "why": "Supply chain vulnerabilities remain a critical vector for large-scale data exfiltration, highlighting the risks associated with third-party data processing dependencies.",
+   "abstract": "Orlando Health experienced significant IT outages following a cyberattack involving the ARTEX AI-powered platform. The healthcare provider was forced to disconnect systems to contain the incident and mitigate the impact of the unauthorized activity.",
+   "why": "The use of AI-driven tools in cyberattacks highlights an evolving threat landscape for healthcare infrastructure and sensitive patient data protection.",
    "action": "",
    "confidence": "high"
   },
@@ -395,7 +496,7 @@
    "image": null,
    "published": "2026-12-24T12:19:04+00:00",
    "severity": "high",
-   "heat": 42.04,
+   "heat": 33.76,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -408,8 +509,8 @@
      "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
     }
    ],
-   "abstract": "ScyllaDB confirmed a security breach after an attacker leveraged a zero-day vulnerability to infiltrate their production, development, and CI/CD environments. The unauthorized access resulted in the exposure of internal source code and customer data.",
-   "why": "Compromised CI/CD pipelines and source code repositories present significant supply chain risks and potential for further downstream exploitation.",
+   "abstract": "ScyllaDB confirmed a security breach after an attacker leveraged a zero-day exploit to infiltrate their production, development, and CI/CD infrastructure. The unauthorized access resulted in the exposure of internal source code and sensitive customer information.",
+   "why": "Compromised CI/CD pipelines and source code repositories pose significant supply chain risks and potential long-term persistence for attackers within cloud environments.",
    "action": "",
    "confidence": "high"
   },
@@ -422,7 +523,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s1600/mongodb.jpg",
    "published": "2026-12-24T09:49:51+00:00",
    "severity": "medium",
-   "heat": 39.09,
+   "heat": 31.39,
    "canada": false,
    "cves": [
     "CVE-2026-155101"
@@ -442,8 +543,8 @@
      "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
     }
    ],
-   "abstract": "MongoDB disclosed a critical vulnerability in Ops Manager, tracked as CVE-2026-155101, that allows unauthenticated attackers to reset passwords for any local account, including the Global Owner. This flaw is particularly dangerous in default configurations where self-registration is enabled.",
-   "why": "Unauthorized access to the Global Owner account grants an attacker complete control over the database management infrastructure.",
+   "abstract": "MongoDB disclosed a critical vulnerability in Ops Manager, tracked as CVE-2026-155101, that allows unauthenticated attackers to reset passwords for any local user, including the Global Owner account, by exploiting the default self-registration feature.",
+   "why": "This flaw grants full administrative control over the management console, potentially leading to complete compromise of the underlying database infrastructure.",
    "action": "Update MongoDB Ops Manager to the latest patched version immediately.",
    "confidence": "high"
   },
@@ -456,13 +557,13 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipJvg9ggeYUo1SSVDPKswXUZ1WUXkFghf4rViix2nxDVCGORDjIODzJeDMGQEXSrekAgRXq683Ty0iEfpZ1kC4gYpmFwu4zW8cLoD_5h7ZYx2MSjaCXRnAu3QU7NEZ1PeVFWinpe6DiBMA8jC7_93Iyzjk8vLns0kVOvjP-G4Erx-wabVujz7AWXKX72g/s1600/iphone-drop.jpg",
    "published": "2026-12-25T06:53:34+00:00",
    "severity": "medium",
-   "heat": 38.71,
+   "heat": 31.14,
    "canada": false,
    "cves": [
     "CVE-2026-114015"
    ],
    "kev": [],
-   "epss": 0.011,
+   "epss": 0.015,
    "vendors": [
     "Apple"
    ],
@@ -473,9 +574,9 @@
      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
     }
    ],
-   "abstract": "A vulnerability in iOS AirDrop allows attackers in close proximity to spoof device ownership and force-open malicious PDF files without user interaction. This bypasses existing contact-only reception restrictions, potentially facilitating unauthorized file execution on vulnerable Apple devices.",
-   "why": "This flaw enables zero-click remote code execution or unauthorized file access, significantly increasing the risk of proximity-based exploitation.",
-   "action": "Update to iOS 27.3.1 immediately.",
+   "abstract": "A vulnerability in iOS AirDrop allowed nearby attackers to spoof device ownership and force the automatic opening of malicious PDF files. This bypasses user interaction requirements, even when restricted to contact-only reception settings.",
+   "why": "This flaw enables remote code execution or unauthorized file access via proximity, bypassing standard iOS security boundaries for AirDrop transfers.",
+   "action": "Update to iOS 27.3.1.",
    "confidence": "high"
   },
   {
@@ -487,7 +588,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVK0zyY9GSDqx0bid0-4NSPt2RghJwRvOMjOyKQDOVYkIV0TxUvc86dydg7N-4ajv0mY07FpYtom6bqPoMBZIJBHWmtka2HTD3Zryk8FkUkYhkI7qI4P_hzhqga-Dbe00-zRa8nRqo9w822VEDTu334nC9v29QrFyfen0s19VVGQ-L6iK-ZMqOPOD8VjBp/s1600/linux-backdoor.jpg",
    "published": "2026-12-25T15:21:32+00:00",
    "severity": "info",
-   "heat": 35.75,
+   "heat": 28.71,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -508,10 +609,10 @@
      "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
     }
    ],
-   "abstract": "Google researchers identified a malicious backdoor embedded in Debian's Anacron package since late 2024. The compromise allows attackers with low-level system access to execute arbitrary payloads with root privileges, impacting versions 2.3-46 through 2.3-53 across Debian, Ubuntu, and Kali Linux distributions.",
-   "why": "This represents a supply chain compromise in a core system utility, enabling local privilege escalation for attackers already present on a host.",
-   "action": "Update Anacron to a patched version immediately and audit systems for unauthorized cron job modifications.",
-   "confidence": "high"
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
    "id": "e24ba72ff7ed0afa",
@@ -522,7 +623,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg",
    "published": "2026-12-25T18:28:52+00:00",
    "severity": "medium",
-   "heat": 35.13,
+   "heat": 28.21,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -535,8 +636,37 @@
      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
     }
    ],
-   "abstract": "Threat actors hijacked an OPNsense firewall belonging to an Indonesian university to orchestrate a massive scanning campaign. The infrastructure targeted over 351,000 WordPress sites, likely searching for vulnerabilities or misconfigurations to facilitate further exploitation.",
-   "why": "Compromised institutional infrastructure is frequently repurposed as a proxy for malicious activity, complicating attribution and bypassing standard IP-based reputation filters.",
+   "abstract": "Researchers discovered a threat actor leveraging an Indonesian university's OPNsense firewall to launch a massive scanning campaign against WordPress sites. The operation targeted over 351,000 domains, utilizing the compromised network infrastructure to mask the origin of the malicious traffic.",
+   "why": "Attackers are increasingly hijacking legitimate, high-reputation institutional infrastructure to bypass security filters and conduct large-scale reconnaissance against web applications.",
+   "action": "",
+   "confidence": "high"
+  },
+  {
+   "id": "a4d4eb3922960949",
+   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+   "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+   "kind": "security",
+   "tier": "security",
+   "image": null,
+   "published": "2026-12-26T14:31:40+00:00",
+   "severity": "info",
+   "heat": 27.24,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [
+    "Linux"
+   ],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "site": "bleepingcomputer.com",
+     "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/"
+    }
+   ],
+   "abstract": "The final Kali Linux release of the year, version 2026.4, is now available. This update integrates GNOME 51, expands NetHunter compatibility to include smartwatches, and adds five new security testing utilities alongside general system maintenance patches.",
+   "why": "Security professionals rely on Kali for penetration testing; keeping the toolset and environment current ensures compatibility with modern targets and infrastructure.",
    "action": "",
    "confidence": "high"
   },
@@ -549,7 +679,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixtVS-S8PMc0nVQ04Htqshse1AlakB-hd0dax2NEHLVX5CsB-_l0Be57NO_PdTdC12VvJym4NyjjNBAkoJjUHI-2nmewYOOVKDwi7s2RLDRQeeTgeonzbR3HEZKEXHM2Xu6yQgxRGh7J_OtR2GdCG8GCIud-3nnX1zas4sYtiCeuqwCDnUwZ4er4obSk/s1600/windows-smb.jpg",
    "published": "2026-12-24T16:48:25+00:00",
    "severity": "info",
-   "heat": 33.68,
+   "heat": 27.05,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -575,8 +705,8 @@
      "link": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418"
     }
    ],
-   "abstract": "Microsoft has disclosed an unpatched vulnerability in the SMB protocol affecting Windows 11 and Windows Server. The flaw involves the AES-GMAC signing algorithm, potentially allowing unauthorized actors to intercept, modify, or delete files within a network session without requiring valid credentials.",
-   "why": "This flaw undermines the integrity of network file sharing, enabling remote attackers to manipulate sensitive data without authentication.",
+   "abstract": "Microsoft has disclosed an unpatched vulnerability in the SMB protocol affecting Windows 11 and Windows Server. The flaw involves improper AES-GMAC signing, allowing unauthorized actors to intercept, modify, or delete files within a network session without requiring valid authentication credentials.",
+   "why": "This flaw permits remote file manipulation and unauthorized access, bypassing critical integrity protections within the SMB file-sharing protocol.",
    "action": "Disable SMB signing or restrict SMB traffic to trusted networks until a patch is released.",
    "confidence": "high"
   },
@@ -589,7 +719,7 @@
    "image": null,
    "published": "2026-12-25T12:33:46+00:00",
    "severity": "medium",
-   "heat": 33.56,
+   "heat": 26.95,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -605,49 +735,10 @@
      "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/"
     }
    ],
-   "abstract": "Recent security reports highlight a diverse range of threats, including a cyber incident at the USPS, Chinese state-sponsored espionage targeting media outlets, and the MOTT.ADB botnet actively exploiting Android devices. Additionally, Polish energy infrastructure has faced recent hacking attempts.",
-   "why": "The MOTT.ADB botnet poses a direct risk to Android device integrity, while state-sponsored espionage remains a critical threat to organizational communications.",
+   "abstract": "Recent security reports highlight a diverse range of threats, including a cyber incident at the USPS, Chinese espionage targeting media outlets, and the emergence of the MOTT.ADB botnet actively compromising Android devices.",
+   "why": "The MOTT.ADB botnet demonstrates evolving mobile malware tactics, while state-sponsored espionage and critical infrastructure attacks remain persistent threats to organizational security.",
    "action": "",
    "confidence": "medium"
-  },
-  {
-   "id": "7b6a2727435335d8",
-   "title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
-   "link": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
-   "kind": "security",
-   "tier": "tech",
-   "image": "https://www.engadget.com/img/gallery/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/l-intro-1798116179.jpg",
-   "published": "2026-12-24T13:45:26+00:00",
-   "severity": "info",
-   "heat": 33.46,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [
-    "Meta"
-   ],
-   "sources": [
-    {
-     "name": "TechCrunch Security",
-     "site": "techcrunch.com",
-     "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
-    },
-    {
-     "name": "The Verge",
-     "site": "theverge.com",
-     "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
-    },
-    {
-     "name": "Engadget",
-     "site": "engadget.com",
-     "link": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/"
-    }
-   ],
-   "abstract": "A Dutch court has prohibited Meta from selling its smart glasses in the Netherlands. The ruling centers on privacy concerns, specifically noting that the devices lack adequate measures to protect bystanders from unauthorized recording, thereby violating GDPR requirements regarding data processing.",
-   "why": "This highlights increasing regulatory scrutiny over wearable recording devices and the legal risks associated with non-consensual data collection in public spaces.",
-   "action": "",
-   "confidence": "high"
   },
   {
    "id": "cde9df20e81ea5dd",
@@ -658,7 +749,7 @@
    "image": null,
    "published": "2026-12-25T10:15:10+00:00",
    "severity": "medium",
-   "heat": 32.91,
+   "heat": 26.43,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -671,21 +762,21 @@
      "link": "https://isc.sans.edu/diary/rss/33654"
     }
    ],
-   "abstract": "Wireshark has introduced a new distribution statistics feature, providing users with additional analytical capabilities for examining network traffic patterns and data trends directly within the application.",
-   "why": "Enhanced traffic analysis tools improve the ability of security analysts to identify anomalies and baseline network behavior more effectively.",
+   "abstract": "Wireshark has introduced a new distribution statistics feature, providing users with additional analytical capabilities for examining network traffic patterns and data frequency within captured packets.",
+   "why": "Enhanced traffic analysis tools improve the ability to identify anomalies and baseline network behavior during incident response or threat hunting.",
    "action": "",
-   "confidence": "high"
+   "confidence": "low"
   },
   {
-   "id": "d4b7e7c996affb42",
-   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+   "id": "b9394972bca77a48",
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
    "kind": "security",
    "tier": "security",
-   "image": null,
-   "published": "2026-12-23T09:34:17+00:00",
-   "severity": "high",
-   "heat": 32.72,
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheMNP5LewRTk4Xo0fvRFyiThkCXcvLZelq8rsqFeC6dgBneXbYqmjkgaC1IS0dnIJ0xYAP542TZjkxNkMNzKqd10OwYySQUhAhJf66QYeCQLFHiNgJaCmBEN0p1ip8l6iAneSmauYCeePZiW954DGn-uNe_fZDNyTOOUQfa4yPRCestTfv9y9UMEBSnLJw/s1600/nexi.jpg",
+   "published": "2026-12-26T08:47:44+00:00",
+   "severity": "info",
+   "heat": 25.78,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -693,15 +784,15 @@
    "vendors": [],
    "sources": [
     {
-     "name": "BleepingComputer",
-     "site": "bleepingcomputer.com",
-     "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+     "name": "The Hacker News",
+     "site": "thehackernews.com",
+     "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
     }
    ],
-   "abstract": "ServiceNow has issued an urgent advisory regarding a critical zero-day vulnerability within its AI Platform. The flaw is currently being leveraged by malicious actors in active exploitation campaigns, necessitating immediate attention from administrators to secure their instances against unauthorized access.",
-   "why": "Active exploitation of enterprise AI infrastructure poses a significant risk of data exfiltration and unauthorized system manipulation.",
-   "action": "Apply the latest security patches provided by ServiceNow immediately.",
-   "confidence": "high"
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
    "id": "d888781c5acce011",
@@ -712,7 +803,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYVVMKV3BW5gdqSApL-NrHTGZ2vYMWhWORGAk02NGkVl5Ia8HYcDY5jA-AbCh5kAwd2mJ8tm1U9bUZW25L1OF7p9cNf-lQH4uoGnUJ3AJvM4PvSfHDfEEQjH-Gr58KEWP5OSgWyHcNZL8iYryieXb_jfc0ziqGX_mjleL-geco5YXZuc0FC3HekgaNSjxK/s1600/trellix.jpg",
    "published": "2026-12-24T09:24:16+00:00",
    "severity": "medium",
-   "heat": 31.43,
+   "heat": 25.24,
    "canada": false,
    "cves": [
     "CVE-2026-107101"
@@ -733,6 +824,33 @@
    "confidence": "low"
   },
   {
+   "id": "c160a64b505c7ac1",
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha71F6gEIq3KLJzbk5w4PMcjDpVN5Dx6Lf_dwRSQZfAg-78sWmGbcYJdefTaZXK70mWMKnATdcLr0WIwnetOghUVFI3lL1WRd7lrTomhy59uT5__oADJLWPXEv5mbVo7wyMzHBIDYGACCKrZlp3WLGZyz_aFJCdD3sgv02YSgYPxIS1nOdsJaGvbTPTr5H/s1600/1000132574.png",
+   "published": "2026-12-25T22:10:54+00:00",
+   "severity": "info",
+   "heat": 24.6,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "site": "thehackernews.com",
+     "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
    "id": "f8b1c924be2bd481",
    "title": "MongoDB security advisory (AV26-1301)",
    "link": "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1301",
@@ -741,7 +859,7 @@
    "image": null,
    "published": "2026-12-23T19:33:12+00:00",
    "severity": "medium",
-   "heat": 30.63,
+   "heat": 24.6,
    "canada": true,
    "cves": [
     "CVE-2026-125632",
@@ -777,37 +895,37 @@
      "link": "https://cyber.gc.ca/en/alerts-advisories/samba-security-advisory-av26-1295"
     }
    ],
-   "abstract": "The Canadian Cyber Centre issued alerts regarding critical vulnerabilities in MongoDB Ops Manager, various PHP versions, and HPE Integrated Lights-Out (iLO) firmware. These flaws could potentially allow unauthorized access or system compromise, necessitating immediate review of vendor security bulletins for remediation paths.",
-   "why": "Unpatched infrastructure components like iLO and database management tools are primary targets for lateral movement and persistent access within enterprise environments.",
-   "action": "Update MongoDB Ops Manager, PHP, and HPE iLO firmware to the latest patched versions.",
-   "confidence": "high"
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
-   "id": "f0878969f46e93cc",
-   "title": "Grafana security advisory (AV26-1303)",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1303",
+   "id": "a9e8daf45114eae8",
+   "title": "Scientists Discover ‘Giant Ring’ In Space That Defies the Laws of the Universe",
+   "link": "https://www.404media.co/scientists-discover-giant-ring-in-space-that-defies-the-laws-of-the-universe/",
    "kind": "security",
-   "tier": "advisory",
+   "tier": "security",
    "image": null,
-   "published": "2026-12-24T15:39:41+00:00",
-   "severity": "medium",
-   "heat": 30.42,
-   "canada": true,
+   "published": "2026-12-26T13:00:00+00:00",
+   "severity": "info",
+   "heat": 24.56,
+   "canada": false,
    "cves": [],
    "kev": [],
    "epss": 0.0,
    "vendors": [],
    "sources": [
     {
-     "name": "Cyber Centre",
-     "site": "cyber.gc.ca",
-     "link": "https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1303"
+     "name": "404 Media",
+     "site": "404media.co",
+     "link": "https://www.404media.co/scientists-discover-giant-ring-in-space-that-defies-the-laws-of-the-universe/"
     }
    ],
-   "abstract": "Grafana has released security updates for both OSS and Enterprise editions to address a remote code execution vulnerability stemming from memory corruption within SQL expressions. Affected versions span multiple release branches, including the 12.4, 13.0, 13.1, 13.2, 13.3, and 13.4 series.",
-   "why": "Remote code execution vulnerabilities in data visualization platforms pose significant risks to internal infrastructure and sensitive data access.",
-   "action": "Update Grafana OSS or Enterprise to the latest patched versions immediately.",
-   "confidence": "high"
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
    "id": "213f4ab6d70fa2ca",
@@ -818,7 +936,7 @@
    "image": null,
    "published": "2026-12-23T20:56:29+00:00",
    "severity": "medium",
-   "heat": 30.42,
+   "heat": 24.43,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -836,10 +954,10 @@
      "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/"
     }
    ],
-   "abstract": "Casio disclosed that a security incident at their third-party vendor, Yotpo, resulted in the unauthorized exposure of over 1.35 million customer records. The breach highlights ongoing risks associated with supply chain dependencies and external service provider data management.",
-   "why": "Third-party breaches remain a primary vector for credential harvesting and phishing campaigns targeting your organization's user base.",
+   "abstract": "",
+   "why": "",
    "action": "",
-   "confidence": "high"
+   "confidence": "low"
   },
   {
    "id": "eab026da4636101f",
@@ -850,7 +968,7 @@
    "image": null,
    "published": "2026-12-24T15:29:26+00:00",
    "severity": "medium",
-   "heat": 30.37,
+   "heat": 24.4,
    "canada": true,
    "cves": [],
    "kev": [],
@@ -863,39 +981,10 @@
      "link": "https://cyber.gc.ca/en/alerts-advisories/tanium-security-advisory-av26-1302"
     }
    ],
-   "abstract": "Tanium has released security updates addressing multiple vulnerabilities across its product suite, including Cloud Workloads, Endpoint Configuration, Enforce, Patch, Reveal, Tanium Server, TanOS, Threat Response, and Comply. Administrators should review the advisory to identify affected versions and apply the necessary patches.",
-   "why": "Unpatched vulnerabilities in endpoint management infrastructure can be exploited to gain unauthorized administrative control over managed assets across an entire enterprise network.",
-   "action": "Update all listed Tanium components to the specified secure versions or later.",
-   "confidence": "high"
-  },
-  {
-   "id": "89c144aa7398d08f",
-   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-   "kind": "security",
-   "tier": "security",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinwm3y8LfpqK5yBdVrADlCuclNW6CMaQg_ThVBlHm4eMBPbGTuIcS7RPZGAVA3dGkWgGnYVsfC-u8YnBgorEJaY8enRkAuddQ88W0bdneXefLTA_bXqtevEIM2ira0MwjSK89ksAFxOWJpRSzKWQ2fTJAWuVm7Tav0n2HTSNuX7eW0ZMyoREYJhjqZ8Wk/s1600/COINBASE.jpg",
-   "published": "2026-12-25T17:19:21+00:00",
-   "severity": "info",
-   "heat": 30.01,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [
-    "Exchange"
-   ],
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "site": "thehackernews.com",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
-    }
-   ],
-   "abstract": "Coinbase confirmed that attackers exploited a flaw in its deposit processing mechanism to siphon a minor portion of corporate funds. The exchange stated that the vulnerability is resolved and emphasized that customer accounts and internal systems remained secure throughout the incident.",
-   "why": "Financial processing logic errors in high-value exchanges represent significant systemic risks, even when limited to corporate holdings rather than user assets.",
+   "abstract": "",
+   "why": "",
    "action": "",
-   "confidence": "high"
+   "confidence": "low"
   },
   {
    "id": "ae09608f5ff70189",
@@ -906,7 +995,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGcwDxb6QWsP2-HgWeC8ocda224r38JJNJEy54e9qhWOEcyFyWUQlziY_JnwbSKFMhD-_SZmuhGf4pZRk_z1EGboeFdGptVLb4mbaH-NA-Tslp_jDSrKqy_G3W2N2kwqkWZ6avjdw5KRjMGyi4ZUFEmX2VMfDE1sMaiXizQB8gvQ0m35zgHAFHSntHugJw/s1600/chrome-passwords.jpg",
    "published": "2026-12-25T10:01:01+00:00",
    "severity": "info",
-   "heat": 29.44,
+   "heat": 23.65,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -921,10 +1010,10 @@
      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
     }
    ],
-   "abstract": "The Lazarus Group has deployed a modernized iteration of the BLINDINGCAN backdoor. This rewritten variant, recently observed targeting a Japanese system, incorporates advanced cryptographic protocols including X25519 and ChaCha20, while maintaining its original command-and-control structure to facilitate data exfiltration and credential theft.",
-   "why": "This indicates an active evolution of North Korean state-sponsored tooling, specifically targeting browser-stored credentials to facilitate lateral movement and further espionage.",
+   "abstract": "",
+   "why": "",
    "action": "",
-   "confidence": "high"
+   "confidence": "low"
   },
   {
    "id": "b75fc4cc58400706",
@@ -935,7 +1024,7 @@
    "image": null,
    "published": "2026-12-23T14:00:00+00:00",
    "severity": "high",
-   "heat": 29.16,
+   "heat": 23.42,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -948,10 +1037,37 @@
      "link": "https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/"
     }
    ],
-   "abstract": "CISA has mandated that federal agencies remediate a critical ServiceNow vulnerability by December 25. Beyond applying the necessary patches, organizations are required to conduct thorough forensic investigations to determine if the flaw was exploited by malicious actors prior to the update.",
-   "why": "This directive highlights the severity of the vulnerability and the high risk of active exploitation targeting enterprise service management platforms.",
-   "action": "Apply the latest ServiceNow security patches immediately and audit systems for signs of unauthorized access.",
-   "confidence": "high"
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
+   "id": "0bdc250ceaea2aed",
+   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+   "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "kind": "security",
+   "tier": "security",
+   "image": null,
+   "published": "2026-12-24T14:00:43+00:00",
+   "severity": "medium",
+   "heat": 23.39,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "site": "bleepingcomputer.com",
+     "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
   },
   {
    "id": "ffab61f442dd4d1c",
@@ -962,7 +1078,7 @@
    "image": null,
    "published": "2026-12-24T20:35:45+00:00",
    "severity": "medium",
-   "heat": 29.09,
+   "heat": 23.37,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -975,10 +1091,10 @@
      "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
     }
    ],
-   "abstract": "NHG Health in Singapore reported a significant data breach exposing the personal information of 1.1 million individuals. Officials suggest the attackers leveraged artificial intelligence to facilitate the intrusion, marking a concerning evolution in how threat actors target sensitive medical databases.",
-   "why": "The use of AI in large-scale healthcare breaches indicates a shift toward more sophisticated, automated exploitation techniques against critical infrastructure.",
+   "abstract": "",
+   "why": "",
    "action": "",
-   "confidence": "high"
+   "confidence": "low"
   },
   {
    "id": "4e3d83064b283916",
@@ -989,7 +1105,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1600/ms365-deamon.jpg",
    "published": "2026-12-24T09:00:00+00:00",
    "severity": "info",
-   "heat": 28.98,
+   "heat": 23.28,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1010,528 +1126,34 @@
      "link": "https://www.infosecurity-magazine.com/news/demon-cookies-fake-adobe-sign/"
     }
    ],
-   "abstract": "A new adversary-in-the-middle phishing kit dubbed Demon Cookies is targeting Microsoft 365 users. The campaign uses fraudulent Adobe Sign notifications to redirect victims to a malicious portal, capturing session tokens to bypass multi-factor authentication protections.",
-   "why": "This kit demonstrates how attackers effectively circumvent MFA by intercepting session cookies in real-time, rendering traditional authentication factors insufficient.",
-   "action": "",
-   "confidence": "high"
-  },
-  {
-   "id": "8ed83f51eafdf5bb",
-   "title": "Trellix security advisory (AV26-1293)",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
-   "kind": "security",
-   "tier": "advisory",
-   "image": null,
-   "published": "2026-12-22T14:16:57+00:00",
-   "severity": "high",
-   "heat": 27.69,
-   "canada": true,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "Cyber Centre",
-     "site": "cyber.gc.ca",
-     "link": "https://cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293"
-    }
-   ],
-   "abstract": "Trellix has disclosed critical vulnerabilities affecting its HX and HX-DMZ appliances. The company confirmed that at least one of these security flaws is currently being actively exploited by malicious actors in the wild.",
-   "why": "Active exploitation of security appliances provides attackers with a high-value foothold for lateral movement and network persistence.",
-   "action": "Update Trellix HX and HX-DMZ appliances to version 10.0.5 or 5.3.3 immediately.",
-   "confidence": "high"
-  },
-  {
-   "id": "6a2f2ad436db6b45",
-   "title": "Financial services giant Voya discloses data breach affecting advisors",
-   "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-   "kind": "security",
-   "tier": "security",
-   "image": null,
-   "published": "2026-12-23T10:40:05+00:00",
-   "severity": "medium",
-   "heat": 27.55,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "site": "bleepingcomputer.com",
-     "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
-    },
-    {
-     "name": "SecurityWeek",
-     "site": "securityweek.com",
-     "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/"
-    }
-   ],
    "abstract": "",
    "why": "",
    "action": "",
    "confidence": "low"
   },
   {
-   "id": "f5c85fb931b06532",
-   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-   "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+   "id": "cca13ec831814188",
+   "title": "You’ll Need to Update Your Phone More Often Now",
+   "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
    "kind": "security",
    "tier": "security",
-   "image": null,
-   "published": "2026-12-24T08:59:53+00:00",
+   "image": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg",
+   "published": "2026-12-26T10:00:00+00:00",
    "severity": "info",
-   "heat": 27.39,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [
-    "Palo Alto"
-   ],
-   "sources": [
-    {
-     "name": "TechCrunch Security",
-     "site": "techcrunch.com",
-     "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
-    },
-    {
-     "name": "SecurityWeek",
-     "site": "securityweek.com",
-     "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "81ab2af2103da570",
-   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-   "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-   "kind": "security",
-   "tier": "security",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuZv_Vw8WsU21XLRTAXnt8GLdDb3j9ln9Qs5GCPPuLR2wQWbeRxhoyMh9rBhqYz65Md_gPVHucgVeeCgk-zmyV2f3aWXd6cd2XbALPIe5xa-CTbdMsBfVwjAebkU_x4l451Xwm03CeONGPzUY24OkNqdkDg2zpxyCLm-6e-v1h_NC9WdolKsmvAiDN3l-A/s1600/oss-scanner.jpg",
-   "published": "2026-12-24T06:29:15+00:00",
-   "severity": "info",
-   "heat": 26.03,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [
-    "Anthropic"
-   ],
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "site": "thehackernews.com",
-     "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
-    },
-    {
-     "name": "SecurityWeek",
-     "site": "securityweek.com",
-     "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "f0fa9ca0537fe05e",
-   "title": "Christmas Open Thread: What Is Your Family Using AI For?",
-   "link": "https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/",
-   "kind": "security",
-   "tier": "security",
-   "image": null,
-   "published": "2026-12-25T17:24:22+00:00",
-   "severity": "info",
-   "heat": 25.3,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "404 Media",
-     "site": "404media.co",
-     "link": "https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "27073030255c6fe8",
-   "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
-   "kind": "security",
-   "tier": "security",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt4f98794fe3a1b909/6b2ae46b01ac5459c81462af/handcuffs_on_keyboard_Rani_Nurlaela_Desandi_Gatty.jpg?width=720&quality=80&disable=upscale",
-   "published": "2026-12-22T22:27:55+00:00",
-   "severity": "medium",
-   "heat": 25.21,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [
-    "Google"
-   ],
-   "sources": [
-    {
-     "name": "Krebs on Security",
-     "site": "krebsonsecurity.com",
-     "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
-    },
-    {
-     "name": "Dark Reading",
-     "site": "darkreading.com",
-     "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "e0673355fb327aed",
-   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-   "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-   "kind": "security",
-   "tier": "security",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg",
-   "published": "2026-12-25T15:53:47+00:00",
-   "severity": "info",
-   "heat": 24.93,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "site": "thehackernews.com",
-     "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "ab2a602c9b0b1b08",
-   "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
-   "link": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
-   "kind": "security",
-   "tier": "security",
-   "image": "https://image.theregister.com/?imageId=5318137&width=800",
-   "published": "2026-12-22T12:18:08+00:00",
-   "severity": "high",
-   "heat": 24.9,
+   "heat": 23.21,
    "canada": false,
    "cves": [],
    "kev": [],
    "epss": 0.0,
    "vendors": [
     "Apple",
-    "Openai"
+    "Google"
    ],
    "sources": [
     {
-     "name": "The Register Security",
-     "site": "theregister.com",
-     "link": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "97f72a19083b70a4",
-   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-   "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-   "kind": "security",
-   "tier": "security",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg",
-   "published": "2026-12-25T09:15:38+00:00",
-   "severity": "info",
-   "heat": 24.84,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "site": "thehackernews.com",
-     "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "c5dd11cfe3088a4f",
-   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-   "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-   "kind": "security",
-   "tier": "security",
-   "image": null,
-   "published": "2026-12-23T16:43:29+00:00",
-   "severity": "medium",
-   "heat": 24.32,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [
-    "Cloudflare"
-   ],
-   "sources": [
-    {
-     "name": "TechCrunch Security",
-     "site": "techcrunch.com",
-     "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "9e677b04d0be08e2",
-   "title": "Adobe security advisory (AV26-1300)",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300",
-   "kind": "security",
-   "tier": "advisory",
-   "image": null,
-   "published": "2026-12-23T15:53:14+00:00",
-   "severity": "medium",
-   "heat": 24.18,
-   "canada": true,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [
-    "Adobe"
-   ],
-   "sources": [
-    {
-     "name": "Cyber Centre",
-     "site": "cyber.gc.ca",
-     "link": "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "352d4106f9cba2b6",
-   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-   "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-   "kind": "security",
-   "tier": "security",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg",
-   "published": "2026-12-25T06:09:38+00:00",
-   "severity": "info",
-   "heat": 24.11,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [
-    "Linux"
-   ],
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "site": "thehackernews.com",
-     "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "0754c253199f9fae",
-   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
-   "link": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
-   "kind": "security",
-   "tier": "security",
-   "image": "http://cms.therecord.media/uploads/Omaha_Neb_fce974a5cc.jpg",
-   "published": "2026-12-23T20:00:00+00:00",
-   "severity": "medium",
-   "heat": 24.02,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "The Record",
-     "site": "therecord.media",
-     "link": "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "eddce57f8f85b865",
-   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-   "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-   "kind": "security",
-   "tier": "security",
-   "image": null,
-   "published": "2026-12-23T17:40:49+00:00",
-   "severity": "medium",
-   "heat": 23.92,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "site": "bleepingcomputer.com",
-     "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "bbafc4e6bd923696",
-   "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
-   "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
-   "kind": "security",
-   "tier": "security",
-   "image": "http://cms.therecord.media/uploads/Moneygram_envoi_dargent_96e6bf4288.jpg",
-   "published": "2026-12-23T21:25:00+00:00",
-   "severity": "medium",
-   "heat": 23.83,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "The Record",
-     "site": "therecord.media",
-     "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "c61199643eed1223",
-   "title": "Found a backdoor on my NixOS laptop",
-   "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-   "kind": "tech",
-   "tier": "tech",
-   "image": null,
-   "published": "2026-12-25T14:59:10+00:00",
-   "severity": "info",
-   "heat": 23.66,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "Hacker News",
-     "site": "news.ycombinator.com",
-     "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "631e03dd2bad5661",
-   "title": "TeamViewer security advisory (AV26-1297)",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1297",
-   "kind": "security",
-   "tier": "advisory",
-   "image": null,
-   "published": "2026-12-23T12:58:44+00:00",
-   "severity": "medium",
-   "heat": 23.52,
-   "canada": true,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [
-    "Linux",
-    "Windows"
-   ],
-   "sources": [
-    {
-     "name": "Cyber Centre",
-     "site": "cyber.gc.ca",
-     "link": "https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1297"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "b818d4dd1419e292",
-   "title": "Game marketplace itch.io discloses data breach affecting early users",
-   "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-   "kind": "security",
-   "tier": "security",
-   "image": null,
-   "published": "2026-12-23T13:54:39+00:00",
-   "severity": "medium",
-   "heat": 23.07,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "site": "bleepingcomputer.com",
-     "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
+     "name": "WIRED Security",
+     "site": "wired.com",
+     "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/"
     }
    ],
    "abstract": "",
@@ -1567,6 +1189,468 @@
    "confidence": "low"
   },
   {
+   "id": "f5c85fb931b06532",
+   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+   "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+   "kind": "security",
+   "tier": "security",
+   "image": null,
+   "published": "2026-12-24T08:59:53+00:00",
+   "severity": "info",
+   "heat": 22.01,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [
+    "Palo Alto"
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch Security",
+     "site": "techcrunch.com",
+     "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+    },
+    {
+     "name": "SecurityWeek",
+     "site": "securityweek.com",
+     "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
+   "id": "81ab2af2103da570",
+   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuZv_Vw8WsU21XLRTAXnt8GLdDb3j9ln9Qs5GCPPuLR2wQWbeRxhoyMh9rBhqYz65Md_gPVHucgVeeCgk-zmyV2f3aWXd6cd2XbALPIe5xa-CTbdMsBfVwjAebkU_x4l451Xwm03CeONGPzUY24OkNqdkDg2zpxyCLm-6e-v1h_NC9WdolKsmvAiDN3l-A/s1600/oss-scanner.jpg",
+   "published": "2026-12-24T06:29:15+00:00",
+   "severity": "info",
+   "heat": 20.92,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [
+    "Anthropic"
+   ],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "site": "thehackernews.com",
+     "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+    },
+    {
+     "name": "SecurityWeek",
+     "site": "securityweek.com",
+     "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
+   "id": "f0fa9ca0537fe05e",
+   "title": "Christmas Open Thread: What Is Your Family Using AI For?",
+   "link": "https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/",
+   "kind": "security",
+   "tier": "security",
+   "image": null,
+   "published": "2026-12-25T17:24:22+00:00",
+   "severity": "info",
+   "heat": 20.34,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "404 Media",
+     "site": "404media.co",
+     "link": "https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
+   "id": "27073030255c6fe8",
+   "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt4f98794fe3a1b909/6b2ae46b01ac5459c81462af/handcuffs_on_keyboard_Rani_Nurlaela_Desandi_Gatty.jpg?width=720&quality=80&disable=upscale",
+   "published": "2026-12-22T22:27:55+00:00",
+   "severity": "medium",
+   "heat": 20.26,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [
+    "Google"
+   ],
+   "sources": [
+    {
+     "name": "Krebs on Security",
+     "site": "krebsonsecurity.com",
+     "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
+    },
+    {
+     "name": "Dark Reading",
+     "site": "darkreading.com",
+     "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
+   "id": "e0673355fb327aed",
+   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg",
+   "published": "2026-12-25T15:53:47+00:00",
+   "severity": "info",
+   "heat": 20.04,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "site": "thehackernews.com",
+     "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
+   "id": "ab2a602c9b0b1b08",
+   "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
+   "link": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://image.theregister.com/?imageId=5318137&width=800",
+   "published": "2026-12-22T12:18:08+00:00",
+   "severity": "high",
+   "heat": 20.02,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [
+    "Apple",
+    "Openai"
+   ],
+   "sources": [
+    {
+     "name": "The Register Security",
+     "site": "theregister.com",
+     "link": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
+   "id": "97f72a19083b70a4",
+   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+   "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg",
+   "published": "2026-12-25T09:15:38+00:00",
+   "severity": "info",
+   "heat": 19.97,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "site": "thehackernews.com",
+     "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
+   "id": "b10eee39ed43a75b",
+   "title": "Ask HN: What fiction books have you been reading in 2026?",
+   "link": "https://news.ycombinator.com/item?id=51053147",
+   "kind": "tech",
+   "tier": "tech",
+   "image": null,
+   "published": "2026-12-25T19:53:20+00:00",
+   "severity": "info",
+   "heat": 19.94,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "Hacker News",
+     "site": "news.ycombinator.com",
+     "link": "https://news.ycombinator.com/item?id=51053147"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
+   "id": "c5dd11cfe3088a4f",
+   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+   "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "kind": "security",
+   "tier": "security",
+   "image": null,
+   "published": "2026-12-23T16:43:29+00:00",
+   "severity": "medium",
+   "heat": 19.55,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [
+    "Cloudflare"
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch Security",
+     "site": "techcrunch.com",
+     "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
+   "id": "9e677b04d0be08e2",
+   "title": "Adobe security advisory (AV26-1300)",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300",
+   "kind": "security",
+   "tier": "advisory",
+   "image": null,
+   "published": "2026-12-23T15:53:14+00:00",
+   "severity": "medium",
+   "heat": 19.44,
+   "canada": true,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [
+    "Adobe"
+   ],
+   "sources": [
+    {
+     "name": "Cyber Centre",
+     "site": "cyber.gc.ca",
+     "link": "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
+   "id": "352d4106f9cba2b6",
+   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+   "kind": "security",
+   "tier": "security",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg",
+   "published": "2026-12-25T06:09:38+00:00",
+   "severity": "info",
+   "heat": 19.38,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [
+    "Linux"
+   ],
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "site": "thehackernews.com",
+     "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
+   "id": "0754c253199f9fae",
+   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+   "link": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+   "kind": "security",
+   "tier": "security",
+   "image": "http://cms.therecord.media/uploads/Omaha_Neb_fce974a5cc.jpg",
+   "published": "2026-12-23T20:00:00+00:00",
+   "severity": "medium",
+   "heat": 19.31,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "The Record",
+     "site": "therecord.media",
+     "link": "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
+   "id": "eddce57f8f85b865",
+   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+   "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "kind": "security",
+   "tier": "security",
+   "image": null,
+   "published": "2026-12-23T17:40:49+00:00",
+   "severity": "medium",
+   "heat": 19.23,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "site": "bleepingcomputer.com",
+     "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
+   "id": "bbafc4e6bd923696",
+   "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+   "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+   "kind": "security",
+   "tier": "security",
+   "image": "http://cms.therecord.media/uploads/Moneygram_envoi_dargent_96e6bf4288.jpg",
+   "published": "2026-12-23T21:25:00+00:00",
+   "severity": "medium",
+   "heat": 19.16,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "The Record",
+     "site": "therecord.media",
+     "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
+   "id": "5bc7e765c6c5f9ad",
+   "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
+   "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
+   "kind": "security",
+   "tier": "research",
+   "image": null,
+   "published": "2026-12-25T22:01:41+00:00",
+   "severity": "info",
+   "heat": 18.95,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "Schneier on Security",
+     "site": "schneier.com",
+     "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
+   "id": "b818d4dd1419e292",
+   "title": "Game marketplace itch.io discloses data breach affecting early users",
+   "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+   "kind": "security",
+   "tier": "security",
+   "image": null,
+   "published": "2026-12-23T13:54:39+00:00",
+   "severity": "medium",
+   "heat": 18.54,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "site": "bleepingcomputer.com",
+     "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
    "id": "e6213f203961e8da",
    "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
    "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
@@ -1575,7 +1659,7 @@
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt3ea4bf53df491872/6b2c0084758653914faf9566/WordPress_home_page-inbj-GettyImages-458239301.jpg?width=720&quality=80&disable=upscale",
    "published": "2026-12-23T17:05:31+00:00",
    "severity": "medium",
-   "heat": 22.06,
+   "heat": 17.73,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1602,7 +1686,7 @@
    "image": "http://cms.therecord.media/uploads/fidelity_international_logo_50bcaf9a66.jpg",
    "published": "2026-12-23T16:30:00+00:00",
    "severity": "medium",
-   "heat": 21.75,
+   "heat": 17.48,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1629,7 +1713,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaYXd2E1EcP8_1r5lOWK0Ju6qGo_Q7Be2_BqYeI96O0JtIdzmKlLxWD0qcIZdzTfaB9Oc7-E7RpQa8IlRbylpmKrmXz_w7nbczXdacm45U7gwJtKKO14vWCPeryNsPwC3LmYJUvDSj0RhJ_ol1WCcOQt7PjSwl_HNv8jpdufvjiGJNv-8nP1exU_NVrFZz/s1600/payment-skimmer.jpg",
    "published": "2026-12-24T14:09:37+00:00",
    "severity": "info",
-   "heat": 21.28,
+   "heat": 17.1,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1656,7 +1740,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgedg8ykBoqnn0qPRnIXEJmTrq3u_WXwrjYSUB7-65yawtiIkvBOTkbojHlQ_91Li0yX14ktlxyOGTFLEQHCAg8tXVQluHDcgigRg-KsZYFmia3uNwyBCaHHGkf8AwZtk7FP8XXlN6XDN2A4dLJs6ciWjkF-OUpKAjL-Ca33UqSt1D5jNiQ4cuv2A7CPuDc/s1600/thday.png",
    "published": "2026-12-24T14:06:20+00:00",
    "severity": "info",
-   "heat": 21.26,
+   "heat": 17.09,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1677,25 +1761,27 @@
    "confidence": "low"
   },
   {
-   "id": "de6aba71d115d679",
-   "title": "Anacron was backdoored, what now",
-   "link": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+   "id": "ee648ce0942bf243",
+   "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+   "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
    "kind": "tech",
    "tier": "tech",
    "image": null,
-   "published": "2026-12-25T03:05:17+00:00",
+   "published": "2026-12-24T12:34:55+00:00",
    "severity": "info",
-   "heat": 21.1,
+   "heat": 17.02,
    "canada": false,
    "cves": [],
    "kev": [],
    "epss": 0.0,
-   "vendors": [],
+   "vendors": [
+    "Meta"
+   ],
    "sources": [
     {
-     "name": "Hacker News",
-     "site": "news.ycombinator.com",
-     "link": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/"
+     "name": "The Verge",
+     "site": "theverge.com",
+     "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
     }
    ],
    "abstract": "",
@@ -1712,7 +1798,7 @@
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt5e71d7a5bb01a524/673ca1e63b1c941581463a36/Breach_(1800)_Anthony_Brown_Alamy.jpg?width=720&quality=80&disable=upscale",
    "published": "2026-12-24T14:00:33+00:00",
    "severity": "info",
-   "heat": 20.94,
+   "heat": 16.83,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1739,7 +1825,7 @@
    "image": null,
    "published": "2026-12-24T12:25:47+00:00",
    "severity": "info",
-   "heat": 20.63,
+   "heat": 16.58,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1758,6 +1844,33 @@
    "confidence": "low"
   },
   {
+   "id": "00e330a8dc9f0b0e",
+   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+   "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+   "kind": "security",
+   "tier": "security",
+   "image": null,
+   "published": "2026-12-23T09:15:10+00:00",
+   "severity": "medium",
+   "heat": 16.44,
+   "canada": false,
+   "cves": [],
+   "kev": [],
+   "epss": 0.0,
+   "vendors": [],
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "site": "securityweek.com",
+     "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/"
+    }
+   ],
+   "abstract": "",
+   "why": "",
+   "action": "",
+   "confidence": "low"
+  },
+  {
    "id": "148d684ced81d1e9",
    "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
    "link": "https://isc.sans.edu/diary/rss/33650",
@@ -1766,7 +1879,7 @@
    "image": null,
    "published": "2026-12-23T08:24:03+00:00",
    "severity": "medium",
-   "heat": 20.35,
+   "heat": 16.35,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1777,21 +1890,6 @@
      "name": "SANS ISC",
      "site": "isc.sans.edu",
      "link": "https://isc.sans.edu/diary/rss/33650"
-    },
-    {
-     "name": "SANS ISC",
-     "site": "isc.sans.edu",
-     "link": "https://isc.sans.edu/diary/rss/33652"
-    },
-    {
-     "name": "SANS ISC",
-     "site": "isc.sans.edu",
-     "link": "https://isc.sans.edu/diary/rss/33646"
-    },
-    {
-     "name": "SANS ISC",
-     "site": "isc.sans.edu",
-     "link": "https://isc.sans.edu/diary/rss/33642"
     }
    ],
    "abstract": "",
@@ -1808,7 +1906,7 @@
    "image": null,
    "published": "2026-12-23T18:33:14+00:00",
    "severity": "info",
-   "heat": 20.12,
+   "heat": 16.17,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1835,7 +1933,7 @@
    "image": "https://i2.ytimg.com/vi/Eu8ik80iX3I/hqdefault.jpg",
    "published": "2026-12-24T15:00:03+00:00",
    "severity": "info",
-   "heat": 20.0,
+   "heat": 16.08,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1864,41 +1962,6 @@
    "confidence": "low"
   },
   {
-   "id": "dfc95b7439e7db3d",
-   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-   "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-   "kind": "security",
-   "tier": "security",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPD4tmTaKxjqo0k9Bs1qsvnZ3KwNogv_NjET0N-ArjmlHTxExFoPkqa8SuZMdD1foI0TMaaZMBPxdlrRHRKB8p7Dl0SJNmVR-TLz3ZM4evfg7eSM2_-Kdu-GmtN1MXoDP8Hua4c1TBFsv6EjRz5F1Xw1UfYNf1T1tvdLzpxnG99nxqPYyc-iNCiGg_rII/s1600/ivanti-down.jpg",
-   "published": "2026-12-23T10:00:00+00:00",
-   "severity": "info",
-   "heat": 19.98,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [
-    "Ivanti",
-    "Microsoft"
-   ],
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "site": "thehackernews.com",
-     "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
-    },
-    {
-     "name": "Infosecurity Magazine",
-     "site": "infosecurity-magazine.com",
-     "link": "https://www.infosecurity-magazine.com/news/ivanti-takes-itsm-service-offline/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
    "id": "43f16e6a81425dc9",
    "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
    "link": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323",
@@ -1907,7 +1970,7 @@
    "image": "https://image.theregister.com/?imageId=5318327&width=800",
    "published": "2026-12-24T13:30:00+00:00",
    "severity": "info",
-   "heat": 19.56,
+   "heat": 15.73,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1934,7 +1997,7 @@
    "image": null,
    "published": "2026-12-24T14:01:00+00:00",
    "severity": "info",
-   "heat": 19.43,
+   "heat": 15.62,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1961,7 +2024,7 @@
    "image": null,
    "published": "2026-12-24T14:00:00+00:00",
    "severity": "info",
-   "heat": 19.43,
+   "heat": 15.62,
    "canada": false,
    "cves": [],
    "kev": [],
@@ -1974,87 +2037,6 @@
      "name": "404 Media",
      "site": "404media.co",
      "link": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "5d6d007f96a13f71",
-   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-   "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-   "kind": "security",
-   "tier": "security",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1600/hug-ai.jpg",
-   "published": "2026-12-24T09:24:19+00:00",
-   "severity": "info",
-   "heat": 19.17,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "site": "thehackernews.com",
-     "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "ebb75d44fa760a2f",
-   "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
-   "link": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
-   "kind": "security",
-   "tier": "security",
-   "image": "http://cms.therecord.media/uploads/pentagon_dod_sign_88f707b288.jpg",
-   "published": "2026-12-24T15:00:00+00:00",
-   "severity": "info",
-   "heat": 19.09,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "The Record",
-     "site": "therecord.media",
-     "link": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking"
-    }
-   ],
-   "abstract": "",
-   "why": "",
-   "action": "",
-   "confidence": "low"
-  },
-  {
-   "id": "519f96845a143a8e",
-   "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-   "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-   "kind": "security",
-   "tier": "security",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtjMgB804LMD9LuSIROkCFxhZGRnpEpfcoT_hcxV4OxoHV3TS3-VT3tzOBpNFTLuXN3Ae9eSnoBsf9FZinijGidlQIr7SvsdO8gGtXW2dZy-Id5pLRfzvODnt-jiRjFMuusfPQUR4fG_ey_H2jdGA2U3ueYpZWqbEhy6J79QMXSsFzTpsvRpJ4c5HcsCpr/s1600/news-iphone.jpg",
-   "published": "2026-12-23T11:41:17+00:00",
-   "severity": "info",
-   "heat": 18.83,
-   "canada": false,
-   "cves": [],
-   "kev": [],
-   "epss": 0.0,
-   "vendors": [],
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "site": "thehackernews.com",
-     "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
     }
    ],
    "abstract": "",
